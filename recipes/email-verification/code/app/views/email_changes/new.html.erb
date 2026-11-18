@@ -1,0 +1,11 @@
+<%= tag.div(flash[:alert], style: "color:red") if flash[:alert] %>
+<%= tag.div(flash[:notice], style: "color:green") if flash[:notice] %>
+
+<h1>Change email address</h1>
+
+<p>Your current address is <%= @user.email_address %>. Until you confirm the new one, you keep signing in with your current address.</p>
+
+<%= form_with url: email_changes_path do |form| %>
+  <%= form.email_field :email_address, required: true, autofocus: true, autocomplete: "email", placeholder: "Enter your new email address" %><br>
+  <%= form.submit "Send confirmation link" %>
+<% end %>

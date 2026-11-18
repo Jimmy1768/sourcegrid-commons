@@ -1,0 +1,13 @@
+<%= tag.div(flash[:alert], style: "color:red") if flash[:alert] %>
+<%= tag.div(flash[:notice], style: "color:green") if flash[:notice] %>
+
+<h1>Check your email</h1>
+
+<p>We sent a confirmation link to <%= @user.unconfirmed_email.presence || @user.email_address %>.</p>
+<p>Open that link to confirm your address and continue into the app.</p>
+
+<%= form_with url: email_verifications_path, method: :post do |form| %>
+  <%= form.submit "Resend confirmation email" %>
+<% end %>
+
+<p><%= link_to "Change email address", new_email_change_path %></p>

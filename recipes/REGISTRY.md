@@ -76,10 +76,10 @@ of a Recipe, never copied as a list.
 | passwordless | magic-link sign-in by email | 3 | — | open source |
 | two-factor | TOTP second factor with recovery codes | 2 | — | rotp; Bullet Train's shape |
 | user-kinds | kinds of users with what each may see | 1 | built | his |
-| profile-settings | profile, email change with confirmation, password change, sessions and devices | 1 | — | Rails; Jumpstart's shape |
+| profile-settings | profile, password change, sessions and devices; builds on email-verification and puts its change-address page in settings | 1 | — | Rails; Jumpstart's shape |
 | account-export-delete | export my data; delete my account (GDPR) | 2 | — | open source |
 | api-sign-in | token sign-in for mobile-app and callers (fits api-service) | 2 | built | Rails; Combatives-Rails |
-| email-verification | confirm the address at sign-up and on change, resend | 1 | — | Rails; Pegasus and Jumpstart name it |
+| email-verification | confirm the address at sign-up and on change, resend | 1 | built | Rails; Pegasus and Jumpstart name it |
 | impersonation | an admin signs in as a user, logged and reversible | 2 | — | Jumpstart and Pegasus name it |
 
 ### B2. Organizations and access
@@ -270,6 +270,6 @@ enforcement landscape is.
 
 ## Counts
 
-Built: 11 of 112 rows (three bases, eight features). Draft: 1. None: 100. By tier: 16, 38, 58; of the eleven built, three are tier 1, six tier 2 and two tier 3. Which
+Built: 12 of 112 rows (three bases, nine features). Draft: 1. None: 99. By tier: 16, 38, 58; of the twelve built, four are tier 1, six tier 2 and two tier 3. Which
 rows are built, and in what order, follows his word and the Workshop's users' projects;
 the registry only says what exists and what does not.
