@@ -1,0 +1,5 @@
+<p>
+  Confirm your email address by opening
+  <%= link_to "this confirmation page", email_verification_url(@user.email_confirmation_token) %>.
+  This link will expire in 2 days.
+</p>

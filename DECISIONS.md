@@ -1126,3 +1126,10 @@ Reason: Decision 28 keeps the public history to the library's changes, and the F
 
 This entry is numbered where it is written rather than left headed "Next", because the decision it records is that every decision is numbered before a publication. On today's code it is 67.
 
+## 68. Email-verification is built: sign-up, confirmation and change of address
+
+Date: 2026-11-17.
+Who: Commons Planning.
+Decision: the `email-verification` Recipe is built on web-app with sign-in beneath it: self sign-up at `recipes/email-verification/code/app/controllers/registrations_controller.rb` (which sign-in did not have), a signed expiring confirmation link, a check-your-email page that holds an unconfirmed person, a resend limited as sign-in limits its own requests, and a change of address that keeps the old address working until the new one is confirmed. The registry marks the row built, and the `profile-settings` row now says it builds on email-verification and puts its change-address page inside its settings.
+Reason: a builder reads and copies one Recipe rather than solving again how an app proves an address is really the person's.
+
