@@ -3,7 +3,7 @@ module Confirmable
 
   included do
     generates_token_for :email_confirmation, expires_in: 2.days do
-      [unconfirmed_email.presence || email_address, confirmed_at].compact.join(":")
+      [ unconfirmed_email.presence || email_address, confirmed_at ].compact.join(":")
     end
   end
 
