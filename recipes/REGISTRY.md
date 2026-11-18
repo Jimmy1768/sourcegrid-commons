@@ -35,9 +35,9 @@ own apps confirm.
 - **Tier 1 (16 rows)** — what nearly every project needs to ship at all:
   the web-app base and what it lacks to reach a server with a signed-in user.
   web-app, sign-in, user-kinds, profile-settings, email-verification, transactional-email, file-uploads, admin, observability, backups, dev-environment, ci, deployment, system-tests, security-hardening, ui-kit.
-- **Tier 2 (38 rows)** — what most products with customers need:
-  api-service, social-sign-in, two-factor, account-export-delete, api-sign-in, impersonation, linked-accounts, kinds-and-linked-accounts, teams, invitations, permissions, audit-log, plan-limits, payments, subscriptions, invoices, billing-portal, notify, in-app-notifications, rich-text, spreadsheet-import, export, marketing-pages, search, filters-tables, field-encryption, api-keys, webhooks-in, scheduling, rate-limiting, timezones, health-status, consent-privacy, analytics, seo, llm-call, lint-format, caching.
-- **Tier 3 (58 rows)** — by kind of project or domain, when the first of
+- **Tier 2 (40 rows)** — what most products with customers need:
+  api-service, social-sign-in, two-factor, account-export-delete, api-sign-in, impersonation, linked-accounts, kinds-and-linked-accounts, teams, invitations, permissions, audit-log, plan-limits, payments, subscriptions, invoices, billing-portal, notify, in-app-notifications, rich-text, spreadsheet-import, export, marketing-pages, search, filters-tables, field-encryption, api-keys, webhooks-in, scheduling, rate-limiting, timezones, health-status, consent-privacy, analytics, seo, llm-call, lint-format, caching, sign-up-bot-check, account-suspension.
+- **Tier 3 (59 rows)** — by kind of project or domain, when the first of
   its kind comes: the other bases and every row not named above.
 
 ## Prior art (the reference set the categories come from)
@@ -81,6 +81,9 @@ of a Recipe, never copied as a list.
 | api-sign-in | token sign-in for mobile-app and callers (fits api-service) | 2 | built | Rails; Combatives-Rails |
 | email-verification | confirm the address at sign-up and on change, resend | 1 | built | Rails; Pegasus and Jumpstart name it |
 | impersonation | an admin signs in as a user, logged and reversible | 2 | — | Jumpstart and Pegasus name it |
+| device-pairing | a signed-in User's console shows a one-time QR code for a Dependent; scanning it in the mobile app links that device to the Dependent with an ApiToken of its own, named by its device_name; a Dependent takes several devices and a device several Dependents; a device list with removal (fits api-service and mobile-app; builds on api-sign-in; Dependent as linked-accounts names it) | 3 | — | RFC 8628's device authorization grant in spirit; rqrcode; his own |
+| sign-up-bot-check | a captcha on email-and-password sign-up, its token verified on the server; a failed check makes no User; rack-attack throttles sign-up by IP and blocklists an address that keeps failing (builds on rate-limiting) | 2 | — | a captcha service's server-side verify (Turnstile, hCaptcha or reCAPTCHA); rack-attack; his own |
+| account-suspension | suspended_at on User: a suspended User can neither sign in nor use anything, and the operator clears it to lift the suspension | 2 | — | Rails; his own |
 
 ### B2. Organizations and access
 
@@ -270,6 +273,6 @@ enforcement landscape is.
 
 ## Counts
 
-Built: 12 of 112 rows (three bases, nine features). Draft: 1. None: 99. By tier: 16, 38, 58; of the twelve built, four are tier 1, six tier 2 and two tier 3. Which
+Built: 12 of 115 rows (three bases, nine features). Draft: 1. None: 102. By tier: 16, 40, 59; of the twelve built, four are tier 1, six tier 2 and two tier 3. Which
 rows are built, and in what order, follows his word and the Workshop's users' projects;
 the registry only says what exists and what does not.
