@@ -1133,3 +1133,16 @@ Who: the Director, whose word it was to build the Recipe; placed by Commons Plan
 Decision: the `email-verification` Recipe is built on web-app with sign-in beneath it: self sign-up at `recipes/email-verification/code/app/controllers/registrations_controller.rb` (which sign-in did not have), a signed expiring confirmation link, a check-your-email page that holds an unconfirmed person, a resend limited as sign-in limits its own requests, and a change of address that keeps the old address working until the new one is confirmed. The registry marks the row built, and the `profile-settings` row now says it builds on email-verification and puts its change-address page inside its settings.
 Reason: a builder reads and copies one Recipe rather than solving again how an app proves an address is really the person's.
 
+## 69. Recipes are written from what his products build
+
+Date: 2026-11-18
+Who: the Director ("yes"), sent by Workspace Recovery; placed by Commons Planning.
+Decision:
+- When one of his products builds a piece that a Recipe row names, or a useful piece no row names yet, Commons Planning writes it as a Recipe from that code made generic, once it has landed and works in the product. A piece no row names gets its row first.
+- The first three, from Gridpath, enter as rows: device-pairing, sign-up-bot-check and account-suspension. Each is written when its piece has landed in that product and works.
+- device-pairing is not qr-codes. qr-codes makes a code for a record; device-pairing links a device to a Dependent with its own ApiToken.
+- What goes to the commons is the generic version, a template, never the product's exact code. Whatever is the product's own (its seats, learners, the Tutor, its words and screens) becomes a generic name the next project renames, as a Recipe's "Generic names" section says.
+- The generic names are the words a model reaches for first: each framework's own (Rails' User, Session and Current; Expo's), the common libraries' (rack-attack's throttle and blocklist), and the names the commons' Recipes already use (Dependent from linked-accounts, device_name from api-sign-in). Code built from a Recipe and code a model writes fresh then meet without renaming.
+- linked-accounts fits web-app and device-pairing fits api-service, so how Dependent reaches api-service is settled when device-pairing is written.
+- A Recipe's own text names no repository. A row's source names the open-source practice first and "his own" second.
+Reason: Recipes are built on real need. His own builds are real needs, with code that already works, and each one shortens the next project's start.
