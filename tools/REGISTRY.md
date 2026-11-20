@@ -6,7 +6,7 @@ reads, and Skills, how a role does its work. Each entry here is a document
 and never the tool's code. What a tool may reach is held by the kernel, not
 by this file. MCP is one way a tool arrives, not the category: a tool named
 here may arrive by an MCP server, a CLI, or both. The first entry is REA,
-entered on the Director's word of 2026-10-23 (`DECISIONS.md` 32). Status is `entered` (its document is at `tools/<id>/README.md`) or `—` (a row only, no document yet).
+entered on the Director's word of 2026-10-23. Status is `entered` (its document is at `tools/<id>/README.md`) or `—` (a row only, no document yet).
 
 | tool | arrives by | licence | status | source | what it is |
 | --- | --- | --- | --- | --- | --- |

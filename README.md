@@ -64,7 +64,7 @@ app, Rails, server-rendered; API service, Rails without screens; mobile app,
 Expo; rich screens, React on the Rails back end; browser extension,
 TypeScript; automation and data reports, Python; static site, a static site
 generator; the web-app base Rails 8 on PostgreSQL (corrected on
-2026-10-12, `DECISIONS.md` 22). The first Recipes are what
+2026-10-12). The first Recipes are what
 his first Workshop project needs: a Rails web app with sign-in, kinds of
 users and linked accounts; then spreadsheet import.
 
@@ -83,8 +83,7 @@ mixed or unclear licensing is pointed at only, and
 `THIRD_PARTY_NOTICES.md` holds the rule in full. The five
 adapted from mattpocock/skills (MIT) were received from the Operator
 Blueprint on 2026-10-12, content-identical, with `THIRD_PARTY_NOTICES.md`
-beside them; the kernel reads them from here once its commons reader lands
-(`DECISIONS.md` 14).
+beside them; the kernel reads them from here once its commons reader lands.
 
 ## tools/
 
@@ -96,8 +95,7 @@ the commons. The first entry is REA.
 ## Layout
 
 Set by Commons Planning on 2026-10-12, on the Director's "i don't know.
-these are infra questions." Each choice and its reason is in
-`DECISIONS.md`.
+these are infra questions."
 
 - `recipes/<id>/`: one folder per Recipe, flat, its kind stated inside.
   `README.md`, whose first line is the one line the kernel's index tells;
@@ -114,15 +112,12 @@ these are infra questions." Each choice and its reason is in
   built or not.
 - `tools/<id>/README.md`: one entry per tool, a document, never the tool's
   code.
-- `DECISIONS.md`: each decision with its date, who made it and its reason,
-  the Director's words quoted. Where a Recipe's code was taken from is
-  recorded there, never in the Recipe.
+- Sources: where a Recipe's code or a Skill comes from is written in its registry row's source, never in the Recipe itself.
 - `ops/protocol/`: the session protocol and work mode, received from the
   workspace; `repo_context.md`, this repository's own.
 - `CLAUDE.md`: the session rules every lane reads before anything else.
 - Plans are not kept here. Each lives on a branch of its own on the
-  Director's machine until its work lands as one commit (`DECISIONS.md`
-  28).
+  Director's machine until its work lands as one commit.
 
 Named a commons, not a library, on 2026-10-12: "library" already means a
 code dependency in the documents and the registry; a commons is shared

@@ -11,7 +11,7 @@ in the Workshop, as a Mandate on the commons, on his word or when a
 Blueprint being built needs it, never by a Control session (his rule,
 2026-10-23). This file was
 drafted by Workspace Strategy on his "write the registry frame" and entered
-here by Commons Planning (`DECISIONS.md` 29).
+here by Commons Planning.
 
 ## What the registry is
 

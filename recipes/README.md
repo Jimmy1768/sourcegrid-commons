@@ -12,8 +12,7 @@ while writing the spec, and the spec names the Recipes a build uses, as many
 as it needs. The builder adapts what it reads; it does not paste it in: "each
 Delegate will use excel-sheet differently, that's why they do not
 direct-copy the code — it's a read, which is the boost."
-The reviewer reads none: its standard stays the Map's checks and the spec
-(`DECISIONS.md` 19).
+The reviewer reads none: its standard stays the Map's checks and the spec.
 
 The size test: if the builder would have to write code rather than adapt
 it, the Recipe is too small.
