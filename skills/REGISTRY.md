@@ -1926,7 +1926,7 @@ No source yet.
 | brand-kit-print-collateral | builder | — | sickn33/agentic-awesome-skills business/brand-kit-print-collateral | designs brand print collateral from the brand kit |
 | design-theme-guide | builder | — | sickn33/agentic-awesome-skills business/design-theme-guide | writes a visual design theme guide |
 | logo-image-design | builder | — | sickn33/agentic-awesome-skills business/logo-image-design | designs logos and image assets |
-| presentation-deck | builder | — | sickn33/agentic-awesome-skills business/presentation-deck | builds presentation decks to a visual standard |
+| presentation-deck | builder | — | sickn33/agentic-awesome-skills business/presentation-deck; Owl-Listener/designer-skills designer-toolkit/skills/presentation-deck | builds presentation decks to a visual standard |
 | product-design | builder | — | sickn33/agentic-awesome-skills business/product-design | designs product visuals, user flows and accessibility |
 | product-inventor | builder | — | sickn33/agentic-awesome-skills business/product-inventor | invents a product across thinking and interface craft |
 | product-design-harness | builder | — | sickn33/agentic-awesome-skills product/product-design-harness | harnesses product design work end to end |
@@ -1956,6 +1956,116 @@ No source yet.
 | ux-design | builder | — | Donchitos/Claude-Code-Game-Studios skills/ux-design | one screen, flow or HUD spec written section by section |
 | ux-review | reviewer | — | Donchitos/Claude-Code-Game-Studios skills/ux-review | a UX spec, HUD design or pattern library checked for accessibility, fit with the design documents and readiness |
 | motionmaxxing | builder | — | Tejashmakwana/Motionmaxxing | the craft of motion design: a brand captured, a visual world built from it, and timing taken frame by frame from professional motion pieces, rendered locally from plain HTML with no outside service |
+| design-critique | reviewer | — | Owl-Listener/designer-skills design-ops/skills/design-critique | runs a structured team critique of a design, with the rules for feedback |
+| design-debt-audit | reviewer | — | Owl-Listener/designer-skills design-ops/skills/design-debt-audit | finds and ranks the design inconsistencies a product has accumulated |
+| design-impact-reporting | aide | — | Owl-Listener/designer-skills design-ops/skills/design-impact-reporting | reports what design contributed in the language stakeholders use |
+| design-qa-checklist | reviewer | — | Owl-Listener/designer-skills design-ops/skills/design-qa-checklist | checks a build against the design it was specified from |
+| design-review-process | aide | — | Owl-Listener/designer-skills design-ops/skills/design-review-process | sets the gates, checkpoints and approvals design work passes |
+| design-sprint-plan | aide | — | Owl-Listener/designer-skills design-ops/skills/design-sprint-plan | plans and runs a design sprint from framing to prototype testing |
+| handoff-spec | aide | — | Owl-Listener/designer-skills design-ops/skills/handoff-spec | writes what engineering needs to build a design |
+| team-workflow | aide | — | Owl-Listener/designer-skills design-ops/skills/team-workflow | sets a design team's day-to-day rhythm and tooling |
+| version-control-strategy | aide | — | Owl-Listener/designer-skills design-ops/skills/version-control-strategy | decides how design files, components and libraries are versioned |
+| affinity-diagram | aide | — | Owl-Listener/designer-skills design-research/skills/affinity-diagram | clusters qualitative findings into themes and insight statements |
+| behavioural-analytics | reviewer | — | Owl-Listener/designer-skills design-research/skills/behavioural-analytics | reads funnels and retention as a designer, telling design problems from tracking faults |
+| card-sort-analysis | aide | — | Owl-Listener/designer-skills design-research/skills/card-sort-analysis | turns card sort results into a grouping and a set of labels |
+| diary-study-plan | aide | — | Owl-Listener/designer-skills design-research/skills/diary-study-plan | plans a diary study: prompts, cadence, duration and analysis |
+| empathy-map | aide | — | Owl-Listener/designer-skills design-research/skills/empathy-map | maps what one user says, thinks, does and feels |
+| interview-script | aide | — | Owl-Listener/designer-skills design-research/skills/interview-script | writes a structured interview guide |
+| jobs-to-be-done | aide | — | Owl-Listener/designer-skills design-research/skills/jobs-to-be-done | maps the jobs a user wants done and what they expect of them |
+| journey-map | aide | — | Owl-Listener/designer-skills design-research/skills/journey-map | maps one persona's end-to-end experience, stage by stage |
+| qual-quant-triangulation | reviewer | — | Owl-Listener/designer-skills design-research/skills/qual-quant-triangulation | settles what to believe when the numbers and the interviews disagree |
+| research-repository | aide | — | Owl-Listener/designer-skills design-research/skills/research-repository | keeps research findings findable and reusable |
+| summarize-interview | scribe | — | Owl-Listener/designer-skills design-research/skills/summarize-interview | turns one interview into themes, quotes and actions |
+| survey-design | aide | — | Owl-Listener/designer-skills design-research/skills/survey-design | writes an unbiased survey: wording, scales and sampling |
+| usability-test-plan | aide | — | Owl-Listener/designer-skills design-research/skills/usability-test-plan | plans a usability study: questions, method, participants and metrics |
+| user-persona | aide | — | Owl-Listener/designer-skills design-research/skills/user-persona | builds personas grounded in research, with goals and frustrations |
+| accessibility-audit | reviewer | — | Owl-Listener/designer-skills design-systems/skills/accessibility-audit | audits an interface against WCAG, with severity and fixes |
+| component-spec | aide | — | Owl-Listener/designer-skills design-systems/skills/component-spec | specifies one component: props, states, variants, accessibility and usage |
+| design-system-governance | aide | — | Owl-Listener/designer-skills design-systems/skills/design-system-governance | sets how a design system changes: contribution, versioning, deprecation |
+| design-token | aide | — | Owl-Listener/designer-skills design-systems/skills/design-token | defines and organises tokens for colour, spacing, type and elevation |
+| documentation-template | aide | — | Owl-Listener/designer-skills design-systems/skills/documentation-template | gives components and patterns one reusable documentation shape |
+| icon-system | aide | — | Owl-Listener/designer-skills design-systems/skills/icon-system | specifies an icon system: grid, sizing, stroke, naming and categories |
+| localization-design | aide | — | Owl-Listener/designer-skills design-systems/skills/localization-design | designs for other languages, writing directions and cultures |
+| motion-system | aide | — | Owl-Listener/designer-skills design-systems/skills/motion-system | sets motion tokens: durations, easing and reduced-motion handling |
+| naming-convention | aide | — | Owl-Listener/designer-skills design-systems/skills/naming-convention | sets naming rules for components, tokens and layers |
+| pattern-library | aide | — | Owl-Listener/designer-skills design-systems/skills/pattern-library | structures a pattern entry: problem, solution, usage and related patterns |
+| theming-system | aide | — | Owl-Listener/designer-skills design-systems/skills/theming-system | designs theming: brand variants, dark mode and high contrast through tokens |
+| case-study | builder | — | Owl-Listener/designer-skills designer-toolkit/skills/case-study | writes a portfolio case study with process evidence and outcomes |
+| design-negotiation | aide | — | Owl-Listener/designer-skills designer-toolkit/skills/design-negotiation | argues for design quality, scope and time with partners and leadership |
+| design-rationale | aide | — | Owl-Listener/designer-skills designer-toolkit/skills/design-rationale | writes why a design decision was made, tied to needs and goals |
+| design-system-adoption | aide | — | Owl-Listener/designer-skills designer-toolkit/skills/design-system-adoption | drives teams to actually use a design system that exists |
+| design-token-audit | reviewer | — | Owl-Listener/designer-skills designer-toolkit/skills/design-token-audit | audits token use for coverage, drift and hard-coded values |
+| ux-writing | builder | — | Owl-Listener/designer-skills designer-toolkit/skills/ux-writing | writes interface copy: microcopy, errors, empty states and buttons |
+| animation-principles | builder | — | Owl-Listener/designer-skills interaction-design/skills/animation-principles | tunes one piece of UI motion by easing, staging and follow-through |
+| conversational-ux | builder | — | Owl-Listener/designer-skills interaction-design/skills/conversational-ux | designs flows where the interface speaks and listens |
+| doherty-threshold | aide | — | Owl-Listener/designer-skills interaction-design/skills/doherty-threshold | keeps response under the Doherty threshold and sets a budget |
+| error-handling-ux | builder | — | Owl-Listener/designer-skills interaction-design/skills/error-handling-ux | designs how errors are prevented, caught and escaped across flows |
+| feedback-patterns | builder | — | Owl-Listener/designer-skills interaction-design/skills/feedback-patterns | designs the confirmations and status updates that say an action registered |
+| fitts-law | aide | — | Owl-Listener/designer-skills interaction-design/skills/fitts-law | applies Fitts's law to how controls are sized and placed |
+| form-design | builder | — | Owl-Listener/designer-skills interaction-design/skills/form-design | designs a form end to end: order, grouping, validation and completion |
+| gesture-patterns | builder | — | Owl-Listener/designer-skills interaction-design/skills/gesture-patterns | designs swipe, drag, long-press and their discoverability |
+| hicks-law | aide | — | Owl-Listener/designer-skills interaction-design/skills/hicks-law | applies Hick's law to how many choices a screen offers |
+| interfaces-that-feel | reviewer | — | Owl-Listener/designer-skills interaction-design/skills/interfaces-that-feel | diagnoses an interface that is correct but lands cold, and prescribes the fix |
+| jakobs-law | aide | — | Owl-Listener/designer-skills interaction-design/skills/jakobs-law | decides when to follow the patterns people already know |
+| loading-states | builder | — | Owl-Listener/designer-skills interaction-design/skills/loading-states | designs waiting: spinners, skeletons, optimistic updates, progressive reveal |
+| micro-interaction-spec | aide | — | Owl-Listener/designer-skills interaction-design/skills/micro-interaction-spec | specifies one micro-interaction: trigger, rules, feedback, loops, modes |
+| millers-law | aide | — | Owl-Listener/designer-skills interaction-design/skills/millers-law | applies Miller's law to grouping fields, items and steps |
+| navigation-patterns | builder | — | Owl-Listener/designer-skills interaction-design/skills/navigation-patterns | chooses and designs tabs, drawers, hierarchy or hub |
+| onboarding-design | builder | — | Owl-Listener/designer-skills interaction-design/skills/onboarding-design | designs the first run: activation path and time to first value |
+| peak-end-rule | aide | — | Owl-Listener/designer-skills interaction-design/skills/peak-end-rule | applies the peak-end rule to completion and cancellation moments |
+| search-ux | builder | — | Owl-Listener/designer-skills interaction-design/skills/search-ux | designs search: query, zero results, refinement, results |
+| serial-position-effect | aide | — | Owl-Listener/designer-skills interaction-design/skills/serial-position-effect | applies the serial position effect to how menus and lists are ordered |
+| state-machine | aide | — | Owl-Listener/designer-skills interaction-design/skills/state-machine | models a component's states, events and transitions explicitly |
+| teslers-law | aide | — | Owl-Listener/designer-skills interaction-design/skills/teslers-law | applies Tesler's law when deciding who carries the complexity |
+| zeigarnik-effect | aide | — | Owl-Listener/designer-skills interaction-design/skills/zeigarnik-effect | applies the Zeigarnik effect to progress, drafts and return hooks |
+| a-b-test-design | aide | — | Owl-Listener/designer-skills prototyping-testing/skills/a-b-test-design | designs an A/B experiment: hypothesis, variants, metric and sample |
+| accessibility-test-plan | aide | — | Owl-Listener/designer-skills prototyping-testing/skills/accessibility-test-plan | plans testing with assistive technology and real users of it |
+| click-test-plan | aide | — | Owl-Listener/designer-skills prototyping-testing/skills/click-test-plan | designs first-click and click tests for findability |
+| concept-selection | aide | — | Owl-Listener/designer-skills prototyping-testing/skills/concept-selection | chooses between concepts against criteria fixed in advance |
+| heuristic-evaluation | reviewer | — | Owl-Listener/designer-skills prototyping-testing/skills/heuristic-evaluation | reviews a design against Nielsen's heuristics, with severity |
+| parallel-concepts | builder | — | Owl-Listener/designer-skills prototyping-testing/skills/parallel-concepts | builds several genuinely different solutions to one problem at once |
+| prototype-strategy | aide | — | Owl-Listener/designer-skills prototyping-testing/skills/prototype-strategy | chooses prototype fidelity and method to fit the question |
+| test-scenario | aide | — | Owl-Listener/designer-skills prototyping-testing/skills/test-scenario | writes realistic usability tasks with success criteria |
+| user-flow-diagram | builder | — | Owl-Listener/designer-skills prototyping-testing/skills/user-flow-diagram | diagrams screen-level paths, decisions and branches |
+| wireframe-spec | aide | — | Owl-Listener/designer-skills prototyping-testing/skills/wireframe-spec | specifies wireframe layout: priority, placement and annotation |
+| aesthetic-usability | aide | — | Owl-Listener/designer-skills ui-design/skills/aesthetic-usability | applies the aesthetic-usability effect when justifying polish |
+| color-system | builder | — | Owl-Listener/designer-skills ui-design/skills/color-system | builds a product colour system: tonal scales, roles and contrast |
+| dark-mode-design | builder | — | Owl-Listener/designer-skills ui-design/skills/dark-mode-design | adapts an existing palette to dark mode |
+| data-visualization | builder | — | Owl-Listener/designer-skills ui-design/skills/data-visualization | selects chart types and designs marks, axes and labels |
+| illustration-style | aide | — | Owl-Listener/designer-skills ui-design/skills/illustration-style | defines an illustration style guide |
+| law-of-closure | aide | — | Owl-Listener/designer-skills ui-design/skills/law-of-closure | applies the law of closure to cut visual weight |
+| law-of-common-region | aide | — | Owl-Listener/designer-skills ui-design/skills/law-of-common-region | applies the law of common region when grouping must survive |
+| law-of-continuity | aide | — | Owl-Listener/designer-skills ui-design/skills/law-of-continuity | applies the law of continuity to sequencing and alignment |
+| law-of-figure-ground | aide | — | Owl-Listener/designer-skills ui-design/skills/law-of-figure-ground | applies figure and ground to modals, overlays and depth |
+| law-of-proximity | aide | — | Owl-Listener/designer-skills ui-design/skills/law-of-proximity | applies the law of proximity when spacing alone carries grouping |
+| law-of-similarity | aide | — | Owl-Listener/designer-skills ui-design/skills/law-of-similarity | applies the law of similarity to signal what belongs together |
+| layout-grid | builder | — | Owl-Listener/designer-skills ui-design/skills/layout-grid | defines a responsive grid: columns, gutters, margins, breakpoints |
+| platform-conventions | aide | — | Owl-Listener/designer-skills ui-design/skills/platform-conventions | designs to what iOS and Android each mandate, and where to unify |
+| readable-measure | aide | — | Owl-Listener/designer-skills ui-design/skills/readable-measure | sets line length for comfortable reading across sizes |
+| responsive-design | builder | — | Owl-Listener/designer-skills ui-design/skills/responsive-design | designs layouts and interactions that adapt across screens and inputs |
+| spacing-system | builder | — | Owl-Listener/designer-skills ui-design/skills/spacing-system | creates a spacing scale from a base unit, with rules for each step |
+| typography-scale | builder | — | Owl-Listener/designer-skills ui-design/skills/typography-scale | creates a modular type scale with size, weight and line height |
+| visual-hierarchy | builder | — | Owl-Listener/designer-skills ui-design/skills/visual-hierarchy | establishes hierarchy so the eye lands in the intended order |
+| von-restorff-effect | aide | — | Owl-Listener/designer-skills ui-design/skills/von-restorff-effect | applies the Von Restorff effect when one action must dominate |
+| business-design | aide | — | Owl-Listener/designer-skills ux-strategy/skills/business-design | argues design decisions in the language of value and money |
+| competitive-analysis | reviewer | — | Owl-Listener/designer-skills ux-strategy/skills/competitive-analysis | compares UX patterns, strengths and gaps across rival products |
+| design-content-strategy | aide | — | Owl-Listener/designer-skills ux-strategy/skills/content-strategy | decides what content a product needs, how it is structured and who owns it |
+| design-brief | aide | — | Owl-Listener/designer-skills ux-strategy/skills/design-brief | writes a project brief: problem, constraints, audience and success |
+| design-principles | aide | — | Owl-Listener/designer-skills ux-strategy/skills/design-principles | sets principles that settle the arguments a team keeps repeating |
+| experience-map | aide | — | Owl-Listener/designer-skills ux-strategy/skills/experience-map | maps the whole ecosystem of touchpoints and channels a service has |
+| information-architecture | builder | — | Owl-Listener/designer-skills ux-strategy/skills/information-architecture | designs content structure, hierarchy, labelling and navigation model |
+| metrics-definition | aide | — | Owl-Listener/designer-skills ux-strategy/skills/metrics-definition | defines the UX metrics that connect design to outcomes |
+| north-star-vision | aide | — | Owl-Listener/designer-skills ux-strategy/skills/north-star-vision | articulates a long-horizon product vision |
+| opportunity-framework | aide | — | Owl-Listener/designer-skills ux-strategy/skills/opportunity-framework | scores and prioritises design opportunities by impact and effort |
+| service-blueprint | aide | — | Owl-Listener/designer-skills ux-strategy/skills/service-blueprint | maps service delivery across front stage, backstage and systems |
+| stakeholder-alignment | aide | — | Owl-Listener/designer-skills ux-strategy/skills/stakeholder-alignment | builds responsibility matrices, decision rights and communication plans |
+| critique-affordance | reviewer | — | Owl-Listener/designer-skills visual-critique/skills/critique-affordance | critiques a screen's affordances: what looks clickable and what is clear |
+| critique-brand-consistency | reviewer | — | Owl-Listener/designer-skills visual-critique/skills/critique-brand-consistency | critiques a screen against the brand's own files |
+| critique-color | reviewer | — | Owl-Listener/designer-skills visual-critique/skills/critique-color | critiques a screen's colour: contrast, coherence and meaning |
+| critique-composition | reviewer | — | Owl-Listener/designer-skills visual-critique/skills/critique-composition | critiques a screen's balance, whitespace, rhythm and grouping |
+| critique-information-density | reviewer | — | Owl-Listener/designer-skills visual-critique/skills/critique-information-density | critiques a screen's density: load, priority, scanning, disclosure |
+| critique-typography | reviewer | — | Owl-Listener/designer-skills visual-critique/skills/critique-typography | critiques a screen's type: scale use, readability and consistency |
+| critique-visual-hierarchy | reviewer | — | Owl-Listener/designer-skills visual-critique/skills/critique-visual-hierarchy | critiques where attention lands on a screen and why |
 
 ### 27-2000 Entertainers and Performers, Sports and Related Workers
 
@@ -2411,9 +2521,9 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 1879 (5 built, 1874 not) |
+| rows | 1989 (5 built, 1984 not) |
 | families with a row | 27 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
-| sources assessed | 17 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills; 2026-11-15) |
+| sources assessed | 18 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills; 2026-11-15) |
 
 Which rows are built, and in what order, follows his word and the
 Blueprints being built; the registry only says what exists and what does not.
