@@ -97,7 +97,7 @@ above.
 | brand-voice | builder | — | cbrock84/headcount plugins/marketing/skills/brand-voice | captures how a person or brand writes as reusable voice rules |
 | chief-content-officer | aide | — | cbrock84/headcount plugins/marketing/skills/chief-content-officer | runs content production, calendar and reuse from one place |
 | chief-marketing-officer | aide | — | cbrock84/headcount plugins/marketing/skills/chief-marketing-officer | owns brand, demand, content and communications |
-| content-strategy | aide | — | cbrock84/headcount plugins/marketing/skills/content-strategy | decides what content to make and ties it to a business outcome |
+| content-strategy | aide | — | cbrock84/headcount plugins/marketing/skills/content-strategy; anthropics/knowledge-work-plugins small-business/skills/content-strategy | decides what content to make and ties it to a business outcome |
 | customer-research | aide | — | cbrock84/headcount plugins/marketing/skills/customer-research | plans and reads interviews and surveys into findings |
 | events-and-field-marketing | builder | — | cbrock84/headcount plugins/marketing/skills/events-and-field-marketing | runs conferences and field programs that produce pipeline |
 | marketing-campaign-planner | builder | — | cbrock84/headcount plugins/marketing/skills/marketing-campaign-planner | designs a multi-channel launch around one story |
@@ -165,6 +165,19 @@ above.
 | social-proof-architect | builder | — | sickn33/agentic-awesome-skills marketing/social-proof-architect | adds proof that fits the buyer's doubt |
 | trust-calibrator | aide | — | sickn33/agentic-awesome-skills marketing/trust-calibrator | finds what trust is missing and how to show it |
 | viral-generator-builder | builder | — | sickn33/agentic-awesome-skills growth/viral-generator-builder | builds a loop that turns users into bringers |
+| account-tiering | reviewer | — | anthropics/knowledge-work-plugins sales/skills/account-tiering | accounts scored and tiered against fit and engagement, so time goes where it pays |
+| competitive-intelligence | aide | — | anthropics/knowledge-work-plugins sales/skills/competitive-intelligence | the play against a named competitor, and the patterns across won and lost deals |
+| customer-health | reviewer | — | anthropics/knowledge-work-plugins sales/skills/customer-health | an account's health read from its engagement and risk signals, with the agenda for its review |
+| customer-voice | aide | — | anthropics/knowledge-work-plugins sales/skills/customer-voice | what customers actually say, in their own words, gathered across calls and mail |
+| forecast | scribe | — | anthropics/knowledge-work-plugins sales/skills/forecast | the commit, best-case and pipeline story for a forecast call |
+| growth-pulse | reviewer | — | anthropics/knowledge-work-plugins small-business/skills/growth-pulse | whether the growth engine is working, from sales trend, funnel conversion and campaign return |
+| lead-finder | builder | — | anthropics/knowledge-work-plugins small-business/skills/lead-finder | a ranked list of prospects who look like the customers already won |
+| rep-context | aide | — | anthropics/knowledge-work-plugins sales/skills/rep-context | a leader's brief on one rep before a one-to-one |
+| review-reputation | reviewer | — | anthropics/knowledge-work-plugins small-business/skills/review-reputation | what customers say in public and in private, gathered into themes to act on |
+| social-content-engine | builder | — | anthropics/knowledge-work-plugins small-business/skills/social-content-engine | a standing content operation: the calendar, the graphics, the captions and the sends |
+| team-pipeline | reviewer | — | anthropics/knowledge-work-plugins sales/skills/team-pipeline | a team's pipeline rolled up by rep and stage, with the deals at risk flagged |
+| weekly-wrap | scribe | — | anthropics/knowledge-work-plugins sales/skills/weekly-wrap | the week's closed, moved and slipped, with Monday's list |
+| win-loss-review | reviewer | — | anthropics/knowledge-work-plugins sales/skills/win-loss-review | patterns in what wins and what loses, read off deals already closed |
 
 ### 11-3000 Operations Specialties Managers
 
@@ -447,6 +460,21 @@ No source yet.
 | security-requirement-extraction | builder | — | sickn33/agentic-awesome-skills security/security-requirement-extraction | derives security requirements from threat models and business context |
 | soc2-compliance | builder | — | sickn33/agentic-awesome-skills security/soc2-compliance | implements SOC 2 Trust Services Criteria: security, availability and processing-integrity controls |
 | supply-chain-risk-auditor | reviewer | — | sickn33/agentic-awesome-skills security/supply-chain-risk-auditor | identifies dependencies at heightened risk of exploitation or takeover |
+| brand-style | scribe | — | anthropics/knowledge-work-plugins small-business/skills/brand-style | a brand's look and voice held once, so every page and document follows it |
+| business-pulse | scribe | — | anthropics/knowledge-work-plugins small-business/skills/business-pulse | one page of cash, sales, pipeline and customers for an owner |
+| crm-autopilot | builder | — | anthropics/knowledge-work-plugins small-business/skills/crm-autopilot | the customer record kept current from mail, calendar and calls, without anyone opening it |
+| crm-hygiene-check | reviewer | — | anthropics/knowledge-work-plugins sales/skills/crm-hygiene-check | a read-only audit of the record's missing fields, stale dates and wrong stages |
+| deal-slip-scenario | aide | — | anthropics/knowledge-work-plugins sales/skills/deal-slip-scenario | what a slipping, shrinking or lost deal does to the number, and what covers it |
+| grant-rfp-writer | builder | — | anthropics/knowledge-work-plugins small-business/skills/grant-rfp-writer | the funding calls a business qualifies for found, gated, and the application drafted |
+| hiring-screener | reviewer | — | anthropics/knowledge-work-plugins small-business/skills/hiring-screener | applicants ranked against the job's own rubric, with a reply to each drafted |
+| inventory-planner | builder | — | anthropics/knowledge-work-plugins small-business/skills/inventory-planner | what to reorder and when, from what is actually selling |
+| job-post-builder | scribe | — | anthropics/knowledge-work-plugins small-business/skills/job-post-builder | a hiring packet: the post, the interview guide and the offer letter |
+| pipeline-review | reviewer | — | anthropics/knowledge-work-plugins sales/skills/pipeline-review | stage-by-stage pipeline health: coverage, aging, conversion and risk |
+| proposal-builder | builder | — | anthropics/knowledge-work-plugins small-business/skills/proposal-builder | a branded, costed proposal made from a discovery call's raw material |
+| reactivate | builder | — | anthropics/knowledge-work-plugins small-business/skills/reactivate | customers who quietly stopped buying found, ranked and won back |
+| renewal-radar | aide | — | anthropics/knowledge-work-plugins sales/skills/renewal-radar | the renewals coming up, with their timing, risk and room to grow |
+| report-builder | builder | — | anthropics/knowledge-work-plugins small-business/skills/report-builder | a plain-English description of a recurring report turned into a report that runs |
+| seo-ai-visibility | reviewer | — | anthropics/knowledge-work-plugins small-business/skills/seo-ai-visibility | how a business is found in search and in AI answers, and what to fix |
 
 ### 13-2000 Financial Specialists
 
@@ -532,6 +560,9 @@ No source yet.
 | trader-news | reviewer | — | Jakeschincariol/day-trader | tracks breaking news and filings for the stocks being watched |
 | trader-analyst | reviewer | — | Jakeschincariol/day-trader | reads earnings reports and says what changed |
 | trader-pelosi | reviewer | — | Jakeschincariol/day-trader | reads members of Congress's stock-trade disclosures as they're filed |
+| cash-flow-snapshot | scribe | — | anthropics/knowledge-work-plugins small-business/skills/cash-flow-snapshot | the cash position and what it will be over the weeks ahead |
+| month-end-prep | reviewer | — | anthropics/knowledge-work-plugins small-business/skills/month-end-prep | the books reconciled against what the payment services settled |
+| tax-season-organizer | builder | — | anthropics/knowledge-work-plugins small-business/skills/tax-season-organizer | the quarterly estimate worked out, or the filing's papers assembled |
 
 ## 15-0000 Computer and Mathematical Occupations
 
@@ -1904,7 +1935,7 @@ No source yet.
 | Skill | role | status | source | what it is |
 | --- | --- | --- | --- | --- |
 | chief-legal-and-risk-officer | aide | — | cbrock84/headcount plugins/legal-risk/skills/chief-legal-and-risk-officer | owns legal, contracts, IP, compliance, privacy, security governance and audit readiness |
-| contract-review | reviewer | — | cbrock84/headcount plugins/legal-risk/skills/contract-review | reviews and negotiates commercial agreements to flag and fix material risk |
+| contract-review | reviewer | — | cbrock84/headcount plugins/legal-risk/skills/contract-review; anthropics/knowledge-work-plugins small-business/skills/contract-review | reviews and negotiates commercial agreements to flag and fix material risk |
 | corporate-governance | builder | — | cbrock84/headcount plugins/legal-risk/skills/corporate-governance | keeps entity records, board support, resolutions and delegations in order |
 | disputes-and-legal-holds | builder | — | cbrock84/headcount plugins/legal-risk/skills/disputes-and-legal-holds | handles a dispute from first signs: sees when holds apply and scopes them |
 | enterprise-risk | reviewer | — | cbrock84/headcount plugins/legal-risk/skills/enterprise-risk | scores and tracks risk on a register with owners and treatments |
@@ -2378,6 +2409,29 @@ No source yet.
 | sales-enablement | builder | — | cbrock84/headcount plugins/revenue/skills/sales-enablement | builds pitch decks, battlecards, objections and demo scripts for sales |
 | cold-email | builder | — | sickn33/agentic-awesome-skills marketing/cold-email | writes cold outreach emails that get replies |
 | daily-gift | builder | — | sickn33/agentic-awesome-skills productivity/daily-gift | suggests a present suited to who it is for and what is being celebrated |
+| account-context | aide | — | anthropics/knowledge-work-plugins sales/skills/account-context | one account's whole picture, records, threads, documents and chatter, in a brief |
+| account-plan | builder | — | anthropics/knowledge-work-plugins sales/skills/account-plan | a strategic account plan: where it stands, who matters, what to do next |
+| account-research | aide | — | anthropics/knowledge-work-plugins sales/skills/account-research | a target company researched, with how well it fits who you sell to |
+| call-prep | aide | — | anthropics/knowledge-work-plugins sales/skills/call-prep | the brief before a call: who is coming, what was said, what to ask |
+| call-summary | scribe | — | anthropics/knowledge-work-plugins sales/skills/call-summary | a call turned into a follow-up note, an internal summary and the record's updates |
+| close-plan | builder | — | anthropics/knowledge-work-plugins sales/skills/close-plan | the case for buying now, and the dated path to signature |
+| create-an-asset | builder | — | anthropics/knowledge-work-plugins sales/skills/create-an-asset | a deck, one-pager or leave-behind made from the account's own material |
+| daily-briefing | scribe | — | anthropics/knowledge-work-plugins sales/skills/daily-briefing | the morning rundown: the meetings, the deals closing, the replies waiting, the day's top actions |
+| deal-advance-gap | reviewer | — | anthropics/knowledge-work-plugins sales/skills/deal-advance-gap | what is missing to move a deal on, and who does what by when |
+| deal-review | reviewer | — | anthropics/knowledge-work-plugins sales/skills/deal-review | one deal's health, risks, gaps and next actions |
+| deal-signals | aide | — | anthropics/knowledge-work-plugins sales/skills/deal-signals | deals gone quiet, dates slipping into view, champions changing, renewals opening |
+| draft-outreach | scribe | — | anthropics/knowledge-work-plugins sales/skills/draft-outreach | an outreach message or a sequence, written in the sender's own voice |
+| end-of-day | scribe | — | anthropics/knowledge-work-plugins sales/skills/end-of-day | the day's calls processed, the record brought current, tomorrow's three |
+| expansion-whitespace | aide | — | anthropics/knowledge-work-plugins sales/skills/expansion-whitespace | what an account owns against what it could own, with the evidence for each play |
+| handle-objection | aide | — | anthropics/knowledge-work-plugins sales/skills/handle-objection | a live objection worked through with what has worked before |
+| inbox-sweep | triager | — | anthropics/knowledge-work-plugins sales/skills/inbox-sweep | unread customer mail sorted, prioritised and replied to |
+| lead-triage | triager | — | anthropics/knowledge-work-plugins sales/skills/lead-triage | an inbound lead scored, ranked and given its next action |
+| log-activity | scribe | — | anthropics/knowledge-work-plugins sales/skills/log-activity | a call, meeting or exchange written into the record as an activity |
+| route-lead | triager | — | anthropics/knowledge-work-plugins sales/skills/route-lead | an unrouted lead given an owner, with the handoff notes drafted |
+| schedule-meeting | aide | — | anthropics/knowledge-work-plugins sales/skills/schedule-meeting | a time found, the invite drafted, the meeting booked and logged |
+| speed-to-lead | builder | — | anthropics/knowledge-work-plugins small-business/skills/speed-to-lead | every new enquiry answered, qualified and replied to in the owner's voice |
+| stakeholder-map | aide | — | anthropics/knowledge-work-plugins sales/skills/stakeholder-map | the people in a deal mapped: their roles, influence, sentiment and the way in |
+| update-opportunity | builder | — | anthropics/knowledge-work-plugins sales/skills/update-opportunity | a deal's stage, date, amount or next steps moved on, with the before and after shown |
 
 ### 41-4000 Sales Representatives, Wholesale and Manufacturing
 
@@ -2399,7 +2453,11 @@ No source yet.
 
 ### 43-3000 Financial Clerks
 
-No source yet.
+| Skill | role | status | source | what it is |
+| --- | --- | --- | --- | --- |
+| ap-processor | scribe | — | anthropics/knowledge-work-plugins small-business/skills/ap-processor | bills read and coded out of the inbox or a photo, ready to pay |
+| invoice-chase | scribe | — | anthropics/knowledge-work-plugins small-business/skills/invoice-chase | overdue-invoice reminders drafted in the tone each customer answers |
+| payroll-prep | builder | — | anthropics/knowledge-work-plugins small-business/skills/payroll-prep | payroll totalled from timesheets and checked before it runs |
 
 ### 43-4000 Information and Record Clerks
 
@@ -2418,6 +2476,8 @@ No source yet.
 | file-organizer | builder | — | sickn33/agentic-awesome-skills productivity/file-organizer | suggests a tidier layout for a folder and hunts down duplicate files |
 | project-memory-log | builder | — | sickn33/agentic-awesome-skills productivity/project-memory-log | maintains a single log and a single index for a project that runs for a long time |
 | time-ledger | builder | — | sickn33/agentic-awesome-skills productivity/time-ledger | converts a person's account of their day into entries in a time record |
+| inbox-manager | triager | — | anthropics/knowledge-work-plugins small-business/skills/inbox-manager | a full inbox cut to what actually needs the owner, with the replies drafted |
+| ticket-deflector | triager | — | anthropics/knowledge-work-plugins small-business/skills/ticket-deflector | support questions answered from what the business already knows |
 
 ### 43-5000 Material Recording, Scheduling, Dispatching, and Distributing Workers
 
@@ -2582,9 +2642,9 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2050 (5 built, 2045 not) |
-| families with a row | 27 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
-| sources assessed | 19 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills; 2026-11-20) |
+| rows | 2109 (5 built, 2104 not) |
+| families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
+| sources assessed | 20 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins; 2026-11-20) |
 
 Which rows are built, and in what order, follows his word and the
 Blueprints being built; the registry only says what exists and what does not.
