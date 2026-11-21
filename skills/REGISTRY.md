@@ -616,9 +616,9 @@ No source yet.
 | systems-administration | builder | — | cbrock84/headcount plugins/it-operations/skills/systems-administration | runs servers with patching, baselines, change control and capacity |
 | telephony-and-conferencing | builder | — | cbrock84/headcount plugins/it-operations/skills/telephony-and-conferencing | runs voice, meetings and emergency calling obligations |
 | virtualization-operations | builder | — | cbrock84/headcount plugins/it-operations/skills/virtualization-operations | runs the hypervisor layer with capacity, snapshots and resilience |
-| brand-identity | builder | — | cbrock84/headcount plugins/product/skills/brand-identity | defines logo, palette and type with guidelines that keep expression consistent |
+| brand-identity | builder | — | cbrock84/headcount plugins/product/skills/brand-identity; nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/brand | defines logo, palette and type with guidelines that keep expression consistent |
 | design-styles | builder | — | cbrock84/headcount plugins/product/skills/design-styles | applies a deliberate visual direction to an interface |
-| design-system | builder | — | cbrock84/headcount plugins/product/skills/design-system; anthropics/knowledge-work-plugins design/skills/design-system | builds the tokens, component contracts and rules a product is assembled from |
+| design-system | builder | — | cbrock84/headcount plugins/product/skills/design-system; anthropics/knowledge-work-plugins design/skills/design-system; nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/design-system | builds the tokens, component contracts and rules a product is assembled from |
 | interface-craft | builder | — | cbrock84/headcount plugins/product/skills/interface-craft | raises an interface's layout, hierarchy, type and density |
 | interface-redesign | builder | — | cbrock84/headcount plugins/product/skills/interface-redesign | upgrades an existing interface to a higher standard in place |
 | presentation-design | builder | — | cbrock84/headcount plugins/product/skills/presentation-design | designs decks and one-pagers that carry an argument |
@@ -2103,7 +2103,7 @@ No source yet.
 | brand-kit-print-collateral | builder | — | sickn33/agentic-awesome-skills business/brand-kit-print-collateral | designs brand print collateral from the brand kit |
 | design-theme-guide | builder | — | sickn33/agentic-awesome-skills business/design-theme-guide | writes a visual design theme guide |
 | logo-image-design | builder | — | sickn33/agentic-awesome-skills business/logo-image-design | designs logos and image assets |
-| presentation-deck | builder | — | sickn33/agentic-awesome-skills business/presentation-deck; Owl-Listener/designer-skills designer-toolkit/skills/presentation-deck | builds presentation decks to a visual standard |
+| presentation-deck | builder | — | sickn33/agentic-awesome-skills business/presentation-deck; Owl-Listener/designer-skills designer-toolkit/skills/presentation-deck; nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/slides | builds presentation decks to a visual standard |
 | product-design | builder | — | sickn33/agentic-awesome-skills business/product-design | designs product visuals, user flows and accessibility |
 | product-inventor | builder | — | sickn33/agentic-awesome-skills business/product-inventor | invents a product across thinking and interface craft |
 | product-design-harness | builder | — | sickn33/agentic-awesome-skills product/product-design-harness | harnesses product design work end to end |
@@ -2252,6 +2252,10 @@ No source yet.
 | research-synthesis | scribe | — | anthropics/knowledge-work-plugins design/skills/research-synthesis | draws themes and recommendations out of research notes |
 | user-research | builder | — | anthropics/knowledge-work-plugins design/skills/user-research | plans and runs user research, interviews and usability tests |
 | ux-copy | builder | — | anthropics/knowledge-work-plugins design/skills/ux-copy | writes and reviews interface copy, error messages and calls to action |
+| impeccable | builder | — | pbakaus/impeccable | designs, critiques and polishes a front end against named design faults, and runs the impeccable-detect tool to find them |
+| design-taste-frontend | builder | — | Leonxlnx/taste-skill skills/taste-skill | a company website built to one system, with real photographs and product UI, checked in a real browser at four widths until no fixable failure is left |
+| ui-ux-pro-max | builder | — | nextlevelbuilder/ui-ux-pro-max-skill | picks a product's style, palette, font pairing and UX rules from searchable tables, kept on the machine |
+| design-md | builder | — | VoltAgent/awesome-design-md (the DESIGN.md format, Google Stitch's) | writes a project's DESIGN.md, one plain file of its colours, type, components and layout rules that the builder builds to |
 
 ### 27-2000 Entertainers and Performers, Sports and Related Workers
 
@@ -2736,9 +2740,9 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2203 (5 built, 2198 not) |
+| rows | 2207 (5 built, 2202 not) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
-| sources assessed | 20 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins; 2026-11-20) |
+| sources assessed | 24 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md; 2026-11-20) |
 
 Which rows are built, and in what order, follows his word and the
 Blueprints being built; the registry only says what exists and what does not.

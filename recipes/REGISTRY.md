@@ -235,7 +235,7 @@ of a Recipe, never copied as a list.
 | lint-format | linters and formatters wired in | 2 | — | Pegasus names it; rubocop |
 | security-hardening | headers, CSP, rate limits, dependency audit | 1 | — | Rails security guide |
 | caching | fragment and query caching with a store | 2 | — | Rails caching guide; Solid Cache |
-| ui-kit | a component set, theme and dark mode on Tailwind | 1 | — | every starter names it |
+| ui-kit | a component set, theme and dark mode on Tailwind | 1 | — | every starter names it; meta/astryx (React 19, beta) |
 
 ### B14. Media (fits automation)
 
