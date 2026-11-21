@@ -567,7 +567,7 @@ No source yet.
 | test-driven-development | builder | — | cbrock84/headcount plugins/technology/skills/test-driven-development | writes the failing test first, then the smallest passing code |
 | access-and-identity | reviewer | — | cbrock84/headcount plugins/security/skills/access-and-identity | audits who can reach what, from authentication to credentials |
 | chief-information-security-officer | aide | — | cbrock84/headcount plugins/security/skills/chief-information-security-officer | owns the security posture and the authority to stop work at risk |
-| data-protection-and-encryption | reviewer | — | cbrock84/headcount plugins/security/skills/data-protection-and-encryption | reviews how data is classified, encrypted in transit and at rest |
+| data-protection-and-encryption | reviewer | — | cbrock84/headcount plugins/security/skills/data-protection-and-encryption; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-gdpr-data-protection-controls | reviews how data is classified, encrypted in transit and at rest |
 | detection-and-monitoring | builder | — | cbrock84/headcount plugins/security/skills/detection-and-monitoring; mukul975/Anthropic-Cybersecurity-Skills skills/analyzing-linux-audit-logs-for-intrusion | builds logging and detections that notice an attack in progress |
 | incident-response | builder | — | cbrock84/headcount plugins/security/skills/incident-response; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-ot-incident-response-playbook | runs a security incident from triage through closure and review |
 | security-architecture-review | reviewer | — | cbrock84/headcount plugins/security/skills/security-architecture-review | reviews a design for security before it ships |
@@ -1038,7 +1038,7 @@ No source yet.
 | ai-agent-evaluation-benchmarking | builder | — | sickn33/agentic-awesome-skills | agents evaluated on task completion, planning accuracy and tool use |
 | ai-agent-tool-routing | builder | — | sickn33/agentic-awesome-skills | an agent's tool registry and router designed and reviewed |
 | ai-code-generation-guardrails | builder | — | sickn33/agentic-awesome-skills | AI-written code guarded before merge, from plan checks to isolated behaviour |
-| observability-cloud-planning | builder | — | sickn33/agentic-awesome-skills | monitoring scope, SLOs and incident readiness planned together |
+| observability-cloud-planning | builder | — | sickn33/agentic-awesome-skills; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-security-monitoring-with-datadog | monitoring scope, SLOs and incident readiness planned together |
 | ai-agent-development | builder | — | sickn33/agentic-awesome-skills | autonomous agents and multi-agent orchestration built |
 | api-security-testing | builder | — | sickn33/agentic-awesome-skills; mukul975/Anthropic-Cybersecurity-Skills skills/testing-api-security-with-owasp-top-10 | API security testing across authentication, authorization and rate limiting |
 | bash-scripting | builder | — | sickn33/agentic-awesome-skills | production-ready shell scripts with defensive patterns and error handling |
@@ -1274,7 +1274,7 @@ No source yet.
 | gdd-authoring | builder | — | Donchitos/Claude-Code-Game-Studios skills/design-system | one system's design document written section by section, its dependencies cross-referenced |
 | 007 | reviewer | — | sickn33/agentic-awesome-skills security/007 | security audit, hardening and threat modeling with STRIDE and PASTA, red- and blue-team work, OWASP checks and code review |
 | access-review | reviewer | — | sickn33/agentic-awesome-skills security/access-review | runs periodic access reviews and certifications, with access governance and recertification workflows |
-| active-directory-attacks | reviewer | — | sickn33/agentic-awesome-skills security/active-directory-attacks | assesses Active Directory attack paths through scoped configuration review and controlled lab validation |
+| active-directory-attacks | reviewer | — | sickn33/agentic-awesome-skills security/active-directory-attacks; mukul975/Anthropic-Cybersecurity-Skills skills/performing-active-directory-vulnerability-assessment | assesses Active Directory attack paths through scoped configuration review and controlled lab validation |
 | ai-agent-security | builder | — | sickn33/agentic-awesome-skills security/ai-agent-security; mukul975/Anthropic-Cybersecurity-Skills skills/securing-agentic-ai-tool-invocation | secures AI agents against prompt injection, tool abuse and data exfiltration with defence in depth |
 | ai-coding-agent-guardrails | builder | — | sickn33/agentic-awesome-skills security/ai-coding-agent-guardrails | secures AI coding agents with permission boundaries and secret protection |
 | ai-red-teaming | reviewer | — | sickn33/agentic-awesome-skills security/ai-red-teaming; mukul975/Anthropic-Cybersecurity-Skills skills/red-teaming-llms-with-garak | runs structured AI red-team exercises for jailbreak resistance, data-exfiltration risk and harmful output |
@@ -1315,11 +1315,11 @@ No source yet.
 | hunt-aspnet | reviewer | — | sickn33/agentic-awesome-skills security/hunt-aspnet | hunts ASP.NET-specific attack surface |
 | hunt-ato | reviewer | — | sickn33/agentic-awesome-skills security/hunt-ato | hunts account takeover, by its taxonomy |
 | hunt-auth-bypass | reviewer | — | sickn33/agentic-awesome-skills security/hunt-auth-bypass; mukul975/Anthropic-Cybersecurity-Skills skills/bypassing-authentication-with-forced-browsing | hunts authentication-bypass vulnerabilities |
-| hunt-brute-force | reviewer | — | sickn33/agentic-awesome-skills security/hunt-brute-force | hunts missing or weak rate limiting |
+| hunt-brute-force | reviewer | — | sickn33/agentic-awesome-skills security/hunt-brute-force; mukul975/Anthropic-Cybersecurity-Skills skills/hunting-credential-stuffing-attacks | hunts missing or weak rate limiting |
 | hunt-business-logic | reviewer | — | sickn33/agentic-awesome-skills security/hunt-business-logic; mukul975/Anthropic-Cybersecurity-Skills skills/testing-for-business-logic-vulnerabilities | hunts business-logic vulnerabilities |
 | hunt-cache-poison | reviewer | — | sickn33/agentic-awesome-skills security/hunt-cache-poison; mukul975/Anthropic-Cybersecurity-Skills skills/performing-web-cache-poisoning-attack | hunts cache-poisoning vulnerabilities |
 | hunt-captcha-bypass | reviewer | — | sickn33/agentic-awesome-skills security/hunt-captcha-bypass | hunts CAPTCHA bypass |
-| hunt-cicd | reviewer | — | sickn33/agentic-awesome-skills security/hunt-cicd | hunts CI/CD pipeline vulnerabilities |
+| hunt-cicd | reviewer | — | sickn33/agentic-awesome-skills security/hunt-cicd; mukul975/Anthropic-Cybersecurity-Skills skills/detecting-supply-chain-attacks-in-ci-cd | hunts CI/CD pipeline vulnerabilities |
 | hunt-clickjacking | reviewer | — | sickn33/agentic-awesome-skills security/hunt-clickjacking; mukul975/Anthropic-Cybersecurity-Skills skills/performing-clickjacking-attack-test | hunts clickjacking |
 | hunt-cloud-misconfig | reviewer | — | sickn33/agentic-awesome-skills security/hunt-cloud-misconfig | hunts cloud and infrastructure misconfiguration |
 | hunt-cors | reviewer | — | sickn33/agentic-awesome-skills security/hunt-cors; mukul975/Anthropic-Cybersecurity-Skills skills/testing-cors-misconfiguration | hunts CORS misconfiguration |
@@ -1385,12 +1385,12 @@ No source yet.
 | meme-coin-audit | reviewer | — | sickn33/agentic-awesome-skills security/meme-coin-audit | audits meme coin and token security |
 | mid-engagement-ir-detection | reviewer | — | sickn33/agentic-awesome-skills security/mid-engagement-ir-detection | detects client SOC patches, attacker activity and security-state changes during an engagement |
 | model-supply-chain-security | builder | — | sickn33/agentic-awesome-skills security/model-supply-chain-security | secures the AI model supply chain with artefact signing, provenance attestation and SBOM workflows |
-| mtls-configuration | builder | — | sickn33/agentic-awesome-skills security/mtls-configuration | configures mutual TLS for zero-trust service-to-service communication |
+| mtls-configuration | builder | — | sickn33/agentic-awesome-skills security/mtls-configuration; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-mtls-for-zero-trust-services | configures mutual TLS for zero-trust service-to-service communication |
 | offensive-osint | builder | — | sickn33/agentic-awesome-skills security/offensive-osint; mukul975/Anthropic-Cybersecurity-Skills skills/performing-osint-with-spiderfoot | an operational arsenal for authorised external red-team and bug-bounty reconnaissance |
 | osint-methodology | builder | — | sickn33/agentic-awesome-skills security/osint-methodology | OSINT method for external red-team operations and authorised attack-surface assessment |
 | ot-ics | reviewer | — | sickn33/agentic-awesome-skills security/ot-ics | an authorised OT and ICS security assessment covering Purdue-model zoning review and PLC and SCADA exposure |
 | patch-diff-exploit | builder | — | sickn33/agentic-awesome-skills security/patch-diff-exploit | finds vulnerability fixes in vendor patches, diffs binaries across versions and builds N-day proofs of concept |
-| penetration-testing | builder | — | sickn33/agentic-awesome-skills security/penetration-testing | basic penetration testing and security assessment |
+| penetration-testing | builder | — | sickn33/agentic-awesome-skills security/penetration-testing; mukul975/Anthropic-Cybersecurity-Skills skills/exploiting-vulnerabilities-with-metasploit-framework; mukul975/Anthropic-Cybersecurity-Skills skills/performing-ssrf-vulnerability-exploitation | basic penetration testing and security assessment |
 | pentest-checklist | builder | — | sickn33/agentic-awesome-skills security/pentest-checklist | a checklist for planning, running and following up a penetration test |
 | permission-manager | builder | — | sickn33/agentic-awesome-skills security/permission-manager | manages opencode permissions: reviews always-allow lists and suggests safe read-only commands |
 | policy-as-code | builder | — | sickn33/agentic-awesome-skills security/policy-as-code; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-policy-as-code-with-open-policy-agent | implements policy as code with OPA, Sentinel and Kyverno, and automates enforcement in CI/CD |
@@ -1408,8 +1408,8 @@ No source yet.
 | sbom-supply-chain | builder | — | sickn33/agentic-awesome-skills security/sbom-supply-chain; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-supply-chain-security-with-in-toto | generates, signs and verifies SBOMs and provenance attestations to secure the software supply chain |
 | secrets-management | builder | — | sickn33/agentic-awesome-skills security/secrets-management; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-secrets-management-with-vault | secure secrets management for CI/CD pipelines with Vault, AWS Secrets Manager and other tools |
 | security-and-hardening | builder | — | sickn33/agentic-awesome-skills security/security-and-hardening | hardens code against vulnerabilities in user input, authentication and data storage |
-| security-auditor | reviewer | — | sickn33/agentic-awesome-skills security/security-auditor | security audit across DevSecOps, cybersecurity and compliance frameworks |
-| security-automation | builder | — | sickn33/agentic-awesome-skills security/security-automation | automates security workflows and remediation: security pipelines and automated compliance checks |
+| security-auditor | reviewer | — | sickn33/agentic-awesome-skills security/security-auditor; mukul975/Anthropic-Cybersecurity-Skills skills/performing-soc2-type2-audit-preparation; mukul975/Anthropic-Cybersecurity-Skills skills/achieving-cmmc-level-2-compliance | security audit across DevSecOps, cybersecurity and compliance frameworks |
+| security-automation | builder | — | sickn33/agentic-awesome-skills security/security-automation; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-patch-management-workflow | automates security workflows and remediation: security pipelines and automated compliance checks |
 | sharp-edges | reviewer | — | sickn33/agentic-awesome-skills security/sharp-edges | reviews misuse-prone security APIs, configuration defaults and cryptographic interfaces |
 | skill-security-audit | reviewer | — | sickn33/agentic-awesome-skills security/skill-security-audit | audits an Agent Skill, MCP server, connector or desktop extension before installation by tracing code and dependencies |
 | smtp-penetration-testing | reviewer | — | sickn33/agentic-awesome-skills security/smtp-penetration-testing | assesses SMTP servers for vulnerabilities |
@@ -1424,12 +1424,12 @@ No source yet.
 | thick-client | reviewer | — | sickn33/agentic-awesome-skills security/thick-client | authorised security testing of desktop thick clients: local storage, update channels, IPC and traffic interception |
 | threat-hunting | builder | — | sickn33/agentic-awesome-skills security/threat-hunting; mukul975/Anthropic-Cybersecurity-Skills skills/building-threat-hunt-hypothesis-framework | blue-team threat hunting: detection engineering with Sigma and YARA, and SIEM query design |
 | threat-intelligence | builder | — | sickn33/agentic-awesome-skills security/threat-intelligence; mukul975/Anthropic-Cybersecurity-Skills skills/automating-ioc-enrichment | authorised OSINT and cyber threat intelligence: enriching IOCs, campaigns, impersonation and scams |
-| threat-mitigation-mapping | builder | — | sickn33/agentic-awesome-skills security/threat-mitigation-mapping | maps identified threats to the controls and mitigations that answer them |
+| threat-mitigation-mapping | builder | — | sickn33/agentic-awesome-skills security/threat-mitigation-mapping; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-threat-modeling-with-mitre-attack; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-mitre-attack-coverage-mapping | maps identified threats to the controls and mitigations that answer them |
 | top-web-vulnerabilities | builder | — | sickn33/agentic-awesome-skills security/top-web-vulnerabilities | an overlapping reference of common web-application vulnerability patterns |
 | triage-validation | reviewer | — | sickn33/agentic-awesome-skills security/triage-validation; mukul975/Anthropic-Cybersecurity-Skills skills/triaging-security-incident | validates a finding before any report is written |
 | variant-analysis | reviewer | — | sickn33/agentic-awesome-skills security/variant-analysis | finds similar vulnerabilities and bugs across codebases by pattern-based analysis |
 | vpn-setup | builder | — | sickn33/agentic-awesome-skills security/vpn-setup; mukul975/Anthropic-Cybersecurity-Skills skills/deploying-tailscale-for-zero-trust-vpn | configures WireGuard, OpenVPN and cloud VPNs for secure remote access and site-to-site connectivity |
-| vulnerability-scanning | reviewer | — | sickn33/agentic-awesome-skills security/vulnerability-scanning | scans systems and dependencies for CVEs and security vulnerabilities |
+| vulnerability-scanning | reviewer | — | sickn33/agentic-awesome-skills security/vulnerability-scanning; mukul975/Anthropic-Cybersecurity-Skills skills/performing-authenticated-vulnerability-scan; mukul975/Anthropic-Cybersecurity-Skills skills/performing-agentless-vulnerability-scanning; mukul975/Anthropic-Cybersecurity-Skills skills/building-vulnerability-scanning-workflow | scans systems and dependencies for CVEs and security vulnerabilities |
 | waf-setup | builder | — | sickn33/agentic-awesome-skills security/waf-setup; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-cloud-waf-rules | deploys and tunes Web Application Firewalls with rules for OWASP Top 10 protection |
 | web2-recon | builder | — | sickn33/agentic-awesome-skills security/web2-recon; mukul975/Anthropic-Cybersecurity-Skills skills/performing-dns-enumeration-and-zone-transfer | a Web2 reconnaissance pipeline |
 | web3-audit | reviewer | — | sickn33/agentic-awesome-skills security/web3-audit; mukul975/Anthropic-Cybersecurity-Skills skills/auditing-foundry-smart-contract-security | smart-contract security audit |
@@ -1752,6 +1752,56 @@ No source yet.
 | recovering-from-ransomware-attack | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/recovering-from-ransomware-attack | runs structured ransomware recovery following NIST and CISA guidance |
 | web-artifacts-builder | builder | — | anthropics/skills skills/web-artifacts-builder | a multi-component HTML page built with React, Tailwind CSS and shadcn/ui, bundled into one file |
 | claude-api | builder | — | anthropics/skills skills/claude-api | building on the Claude API and Anthropic's SDKs: choosing a model, tool use, streaming, prompt caching and moving between models |
+| building-automated-malware-submission-pipeline | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-automated-malware-submission-pipeline | submitting samples to sandboxes automatically and reading the reports back |
+| building-detection-rules-with-sigma | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-detection-rules-with-sigma | detection rules written in Sigma so they carry across SIEMs |
+| building-incident-response-dashboard | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-incident-response-dashboard | one dashboard showing incident load, age and response times |
+| building-soc-escalation-matrix | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-soc-escalation-matrix | which kinds of alert escalate, to whom, and how fast |
+| building-soc-metrics-and-kpi-tracking | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-soc-metrics-and-kpi-tracking | measuring a SOC against the targets it set itself |
+| building-soc-playbook-for-ransomware | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-soc-playbook-for-ransomware | the steps a SOC takes once ransomware is confirmed |
+| building-threat-intelligence-enrichment-in-splunk | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-threat-intelligence-enrichment-in-splunk | enriching Splunk events from threat-intelligence lookups |
+| building-threat-intelligence-feed-integration | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-threat-intelligence-feed-integration | pulling open and commercial feeds into detection |
+| detecting-entra-offensive-tools-in-graph-logs | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/detecting-entra-offensive-tools-in-graph-logs | spotting ROADtools, AADInternals and GraphRunner in Entra logs |
+| implementing-alert-fatigue-reduction | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-alert-fatigue-reduction | tuning alerts down to the ones worth waking someone for |
+| implementing-siem-use-cases-for-detection | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-siem-use-cases-for-detection | the use cases a SIEM is set up to detect with |
+| implementing-soar-playbook-with-palo-alto-xsoar | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-soar-playbook-with-palo-alto-xsoar | response playbooks automated in Palo Alto XSOAR |
+| investigating-insider-threat-indicators | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/investigating-insider-threat-indicators | working an insider-threat case from its first indicator |
+| investigating-phishing-email-incident | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/investigating-phishing-email-incident | taking a reported phishing email apart and containing it |
+| performing-deception-technology-deployment | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-deception-technology-deployment | honeypots and decoys placed where an intruder will touch them |
+| performing-ioc-enrichment-automation | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-ioc-enrichment-automation | indicators enriched automatically before anyone triages them |
+| performing-lateral-movement-detection | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-lateral-movement-detection | finding an intruder moving from host to host |
+| performing-log-source-onboarding-in-siem | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-log-source-onboarding-in-siem | bringing a new log source into a SIEM properly |
+| performing-purple-team-exercise | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-purple-team-exercise | attackers and defenders exercising one detection together |
+| performing-soc-tabletop-exercise | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-soc-tabletop-exercise | a SOC walked through a scenario with no live systems |
+| performing-user-behavior-analytics | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-user-behavior-analytics | baselining each user and flagging departures from the baseline |
+| analyzing-powershell-script-block-logging | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/analyzing-powershell-script-block-logging | reading script-block logs for malicious PowerShell |
+| analyzing-tls-certificate-transparency-logs | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/analyzing-tls-certificate-transparency-logs | finding an organisation's infrastructure in certificate transparency |
+| detecting-beaconing-patterns-with-zeek | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/detecting-beaconing-patterns-with-zeek | catching regular callouts in Zeek connection logs |
+| detecting-insider-data-exfiltration-via-dlp | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/detecting-insider-data-exfiltration-via-dlp | DLP alerts read for data an insider is taking out |
+| implementing-ebpf-security-monitoring | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-ebpf-security-monitoring | kernel-level security monitoring with eBPF |
+| implementing-endpoint-detection-with-wazuh | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-endpoint-detection-with-wazuh | Wazuh agents detecting on endpoints |
+| implementing-honeytokens-for-breach-detection | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-honeytokens-for-breach-detection | planted credentials and files only an intruder touches |
+| implementing-log-forwarding-with-fluentd | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-log-forwarding-with-fluentd | Fluentd shipping logs to one central store |
+| implementing-log-integrity-with-blockchain | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-log-integrity-with-blockchain | hash-chained logs that show when they were tampered with |
+| implementing-security-chaos-engineering | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-security-chaos-engineering | breaking things on purpose to prove the detection works |
+| performing-dns-tunneling-detection | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-dns-tunneling-detection | finding data leaving over DNS |
+| building-patch-tuesday-response-process | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-patch-tuesday-response-process | the monthly patch cycle run as a repeatable process |
+| building-vulnerability-aging-and-sla-tracking | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-vulnerability-aging-and-sla-tracking | tracking how long findings stay open against their deadlines |
+| building-vulnerability-exception-tracking-system | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/building-vulnerability-exception-tracking-system | recording accepted exceptions and expiring them |
+| implementing-cloud-vulnerability-posture-management | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-cloud-vulnerability-posture-management | finding weaknesses in cloud configuration |
+| implementing-continuous-security-validation-with-basib | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-continuous-security-validation-with-basib | BASIB attacks run continuously to test the controls |
+| implementing-vulnerability-remediation-sla | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-vulnerability-remediation-sla | a remediation deadline tied to how severe the finding is |
+| performing-asset-criticality-scoring-for-vulns | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-asset-criticality-scoring-for-vulns | scoring an asset before deciding what a finding means |
+| performing-cve-prioritization-with-kev-catalog | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-cve-prioritization-with-kev-catalog | prioritising CVEs against the known-exploited catalogue |
+| triaging-vulnerabilities-with-ssvc-framework | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/triaging-vulnerabilities-with-ssvc-framework | deciding urgency through the SSVC decision tree |
+| conducting-cyber-risk-assessment-with-nist-800-30 | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/conducting-cyber-risk-assessment-with-nist-800-30 | a cyber risk assessment following NIST 800-30 |
+| executing-nist-rmf-authorization-to-operate | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/executing-nist-rmf-authorization-to-operate | the RMF steps through to an authority to operate |
+| implementing-hipaa-security-rule-safeguards | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-hipaa-security-rule-safeguards | the HIPAA Security Rule's safeguards put in place |
+| implementing-iso-27001-information-security-management | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-iso-27001-information-security-management | an ISO 27001 management system for information security |
+| implementing-pci-dss-compliance-controls | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-pci-dss-compliance-controls | the PCI DSS controls a card-handling environment needs |
+| managing-third-party-vendor-risk | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/managing-third-party-vendor-risk | assessing and tracking the risk suppliers bring with them |
+| performing-nist-csf-maturity-assessment | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-nist-csf-maturity-assessment | measuring maturity against the NIST Cybersecurity Framework |
+| implementing-gdpr-data-subject-access-request | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-gdpr-data-subject-access-request | answering a data subject access request end to end |
+| performing-privacy-impact-assessment | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-privacy-impact-assessment | assessing the privacy risk of a processing activity |
 
 ### 15-2000 Mathematical Science Occupations
 
@@ -2532,7 +2582,7 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2000 (5 built, 1995 not) |
+| rows | 2050 (5 built, 2045 not) |
 | families with a row | 27 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
 | sources assessed | 19 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills; 2026-11-20) |
 
