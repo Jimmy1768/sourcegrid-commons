@@ -60,6 +60,11 @@ first non-software family is built.
 | handoff | scribe | — | mattpocock/skills handoff | what another agent continues from; check overlap with HAL before adapting |
 | research | researcher (later) | — | mattpocock/skills research | cited answers from primary sources; with the Researcher role and web reads, last in the queue |
 | experiment | builder | — | karpathy/autoresearch (MIT; the loop and program.md) | measure first, change one thing, measure again with a check the builder may not edit, keep only what improved, record each failed try, prefer the simpler change when results tie, never weaken the check to get a pass |
+| docx | builder | — | anthropics/skills skills/docx | makes, reads and edits Word documents and templates: headings, tables of contents, page numbers, tracked changes and comments |
+| pdf | builder | — | anthropics/skills skills/pdf | makes, merges, splits, fills and stamps PDFs, and pulls out their text, tables and images; a PDF a role reads goes through the pdftotext tool |
+| pptx | builder | — | anthropics/skills skills/pptx | makes, reads and edits slide decks and their templates, layouts and speaker notes |
+| xlsx | builder | — | anthropics/skills skills/xlsx | makes, reads and fixes spreadsheets and CSV files: formulas, formatting, charts and cleaned data, with every formula recalculated and checked |
+| discernment-nudge | aide | — | anthropics/skills skills/discernment-nudge | after an answer the person may act on, names what they should check before relying on it |
 
 Experiment is general because the loop holds wherever success can be
 measured: a slow page, an email's open rate, a quiz's pass rate. It is told
@@ -554,7 +559,7 @@ No source yet.
 | parallel-agent-delivery | builder | — | cbrock84/headcount plugins/technology/skills/parallel-agent-delivery | splits work across agents with disjoint surfaces that merge cleanly |
 | prompt-optimizer | builder | — | cbrock84/headcount plugins/technology/skills/prompt-optimizer | turns rough intent into reliable prompts by fixing inconsistency |
 | release-and-deployment | builder | — | cbrock84/headcount plugins/technology/skills/release-and-deployment | ships changes with pipelines, flags, rollback and database steps |
-| skill-authoring | builder | — | cbrock84/headcount plugins/technology/skills/skill-authoring | writes agent skills that trigger at the right moments |
+| skill-authoring | builder | — | cbrock84/headcount plugins/technology/skills/skill-authoring; anthropics/skills skills/skill-creator | writes agent skills that trigger at the right moments |
 | solution-architecture | aide | — | cbrock84/headcount plugins/technology/skills/solution-architecture | designs system boundaries and records why the trade-offs hold |
 | solution-exploration | aide | — | cbrock84/headcount plugins/technology/skills/solution-exploration | explores the problem and its approaches before code is written |
 | systematic-debugging | builder | — | cbrock84/headcount plugins/technology/skills/systematic-debugging | finds the root cause before proposing a fix |
@@ -1048,7 +1053,7 @@ No source yet.
 | pre-ship-gate | reviewer | — | sickn33/agentic-awesome-skills | the silent failure modes checked before a deploy |
 | browser-automation | builder | — | sickn33/agentic-awesome-skills | reliable browser checks from observed UI state, semantic locators and bounded waits |
 | e2e-testing-patterns | builder | — | sickn33/agentic-awesome-skills | end-to-end suites built fast and maintainable |
-| playwright-skill | builder | — | sickn33/agentic-awesome-skills | Playwright browser automation, screenshots and login flows |
+| playwright-skill | builder | — | sickn33/agentic-awesome-skills; anthropics/skills skills/webapp-testing | Playwright browser automation, screenshots and login flows |
 | ab-testing | builder | — | sickn33/agentic-awesome-skills | an A/B test or growth experiment planned, designed and implemented |
 | agentic-test-audit | reviewer | — | sickn33/agentic-awesome-skills | a test suite audited for mutants, order dependence, flakiness and slowness |
 | agentic-verify | builder | — | sickn33/agentic-awesome-skills | a change proved caught by tests, tests written until it is |
@@ -1095,7 +1100,7 @@ No source yet.
 | scala-pro | builder | — | sickn33/agentic-awesome-skills | Scala with functional programming and distributed data work |
 | typescript-pro | builder | — | sickn33/agentic-awesome-skills | TypeScript with advanced types and strict type safety |
 | vscode-extension-guide-en | builder | — | sickn33/agentic-awesome-skills | an editor extension from scaffolding to store publication |
-| mcp-tool-developer | builder | — | sickn33/agentic-awesome-skills | MCP servers and tools built from scratch |
+| mcp-tool-developer | builder | — | sickn33/agentic-awesome-skills; anthropics/skills skills/mcp-builder | MCP servers and tools built from scratch |
 | agent-harness-fault-injection | builder | — | sickn33/agentic-awesome-skills | fault injection that proves an agent workflow recovers |
 | agents-md | builder | — | sickn33/agentic-awesome-skills | agent instruction files written and audited from repository evidence |
 | api-contract-testing | builder | — | sickn33/agentic-awesome-skills | contract tests that hold a provider and its consumers together |
@@ -1745,6 +1750,8 @@ No source yet.
 | implementing-ransomware-kill-switch-detection | reviewer | — | mukul975/Anthropic-Cybersecurity-Skills skills/implementing-ransomware-kill-switch-detection | analyses mutex-based and domain-based ransomware kill switches |
 | performing-ransomware-tabletop-exercise | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-ransomware-tabletop-exercise | plans and runs ransomware tabletop exercises |
 | recovering-from-ransomware-attack | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/recovering-from-ransomware-attack | runs structured ransomware recovery following NIST and CISA guidance |
+| web-artifacts-builder | builder | — | anthropics/skills skills/web-artifacts-builder | a multi-component HTML page built with React, Tailwind CSS and shadcn/ui, bundled into one file |
+| claude-api | builder | — | anthropics/skills skills/claude-api | building on the Claude API and Anthropic's SDKs: choosing a model, tool use, streaming, prompt caching and moving between models |
 
 ### 15-2000 Mathematical Science Occupations
 
@@ -1917,7 +1924,7 @@ No source yet.
 | --- | --- | --- | --- | --- |
 
 | isometric-figure | builder | — | wheresryan22/anatomy SKILL.md and references/ | explaining a thing as an isometric figure: what to draw, what to leave out, the kit's conventions |
-| frontend-design-direction | aide | — | affaan-m/ECC skills/frontend-design-direction | the visual direction of a front end, set and held |
+| frontend-design-direction | aide | — | affaan-m/ECC skills/frontend-design-direction; anthropics/skills skills/frontend-design | the visual direction of a front end, set and held |
 | frontend-slides | builder | — | affaan-m/ECC skills/frontend-slides | slides that present front-end work |
 | liquid-glass-design | builder | — | affaan-m/ECC skills/liquid-glass-design | the liquid-glass look applied to interface design |
 | motion-advanced | builder | — | affaan-m/ECC skills/motion-advanced | the hard parts of motion, mastered |
@@ -1932,7 +1939,7 @@ No source yet.
 | product-design-harness | builder | — | sickn33/agentic-awesome-skills product/product-design-harness | harnesses product design work end to end |
 | 3d-web-experience | builder | — | sickn33/agentic-awesome-skills | building and debugging web 3D scenes with Three.js and React Three Fiber |
 | accessibility-compliance-accessibility-audit | reviewer | — | sickn33/agentic-awesome-skills | reviewer |
-| algorithmic-art | builder | — | sickn33/agentic-awesome-skills | computational aesthetic work expressed through code |
+| algorithmic-art | builder | — | sickn33/agentic-awesome-skills; anthropics/skills skills/algorithmic-art | computational aesthetic work expressed through code |
 | better-colors | builder | — | sickn33/agentic-awesome-skills | building and checking colour systems, palettes and semantic tokens |
 | better-layout | builder | — | sickn33/agentic-awesome-skills | grouping, alignment, reading order and responsive structure |
 | better-typography | builder | — | sickn33/agentic-awesome-skills | type scale, spacing, font features, wrapping and truncation |
@@ -1956,6 +1963,10 @@ No source yet.
 | ux-design | builder | — | Donchitos/Claude-Code-Game-Studios skills/ux-design | one screen, flow or HUD spec written section by section |
 | ux-review | reviewer | — | Donchitos/Claude-Code-Game-Studios skills/ux-review | a UX spec, HUD design or pattern library checked for accessibility, fit with the design documents and readiness |
 | motionmaxxing | builder | — | Tejashmakwana/Motionmaxxing | the craft of motion design: a brand captured, a visual world built from it, and timing taken frame by frame from professional motion pieces, rendered locally from plain HTML with no outside service |
+| canvas-design | builder | — | anthropics/skills skills/canvas-design | an original poster or static design as PNG or PDF, from a design philosophy written first; never a copy of an artist's work |
+| theme-factory | builder | — | anthropics/skills skills/theme-factory | a theme of colours and fonts, one of ten or made new, applied to slides, documents, reports or a landing page |
+| brand-guidelines | builder | — | anthropics/skills skills/brand-guidelines | applies a brand's colours and type to any artifact; the source carries Anthropic's own, which a Delegate replaces with the person's brand |
+| slack-gif-creator | builder | — | anthropics/skills skills/slack-gif-creator | an animated GIF made within Slack's size and frame limits, checked before it is sent |
 | design-critique | reviewer | — | Owl-Listener/designer-skills design-ops/skills/design-critique | runs a structured team critique of a design, with the rules for feedback |
 | design-debt-audit | reviewer | — | Owl-Listener/designer-skills design-ops/skills/design-debt-audit | finds and ranks the design inconsistencies a product has accumulated |
 | design-impact-reporting | aide | — | Owl-Listener/designer-skills design-ops/skills/design-impact-reporting | reports what design contributed in the language stakeholders use |
@@ -2094,7 +2105,7 @@ No source yet.
 | documentation-and-adrs | builder | — | sickn33/agentic-awesome-skills | recording decisions and writing documentation |
 | emotional-arc-designer | builder | — | sickn33/agentic-awesome-skills | mapping the emotional progression of a narrative or campaign |
 | humanize-chinese | builder | — | sickn33/agentic-awesome-skills | detecting and rewriting AI-like Chinese text |
-| internal-comms | builder | — | sickn33/agentic-awesome-skills | status reports, leadership updates, newsletters and FAQs |
+| internal-comms | builder | — | sickn33/agentic-awesome-skills; anthropics/skills skills/internal-comms | status reports, leadership updates, newsletters and FAQs |
 | professional-proofreader | reviewer | — | sickn33/agentic-awesome-skills | reviewer |
 | readme | builder | — | sickn33/agentic-awesome-skills | writing an accurate project README |
 | scientific-writing | builder | — | sickn33/agentic-awesome-skills | drafting and revising scientific manuscripts |
@@ -2521,9 +2532,9 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 1989 (5 built, 1984 not) |
+| rows | 2000 (5 built, 1995 not) |
 | families with a row | 27 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
-| sources assessed | 18 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills; 2026-11-15) |
+| sources assessed | 19 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills; 2026-11-20) |
 
 Which rows are built, and in what order, follows his word and the
 Blueprints being built; the registry only says what exists and what does not.
