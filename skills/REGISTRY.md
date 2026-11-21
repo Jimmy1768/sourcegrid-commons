@@ -582,7 +582,7 @@ No source yet.
 | branch-and-worktree-workflow | builder | — | cbrock84/headcount plugins/technology/skills/branch-and-worktree-workflow | isolates work in its own branch or worktree and integrates cleanly |
 | chief-technology-officer | aide | — | cbrock84/headcount plugins/technology/skills/chief-technology-officer | owns architecture, delivery, infrastructure and data platform |
 | cloud-infrastructure | builder | — | cbrock84/headcount plugins/technology/skills/cloud-infrastructure | designs and runs cloud infrastructure as code with isolation and cost in view |
-| code-review | reviewer | — | cbrock84/headcount plugins/technology/skills/code-review | reviews a change for correctness, design and risk, and answers feedback |
+| code-review | reviewer | — | cbrock84/headcount plugins/technology/skills/code-review; anthropics/knowledge-work-plugins engineering/skills/code-review | reviews a change for correctness, design and risk, and answers feedback |
 | completion-verification | reviewer | — | cbrock84/headcount plugins/technology/skills/completion-verification | verifies work is complete by running its checks and reading the output |
 | data-migration | builder | — | cbrock84/headcount plugins/technology/skills/data-migration | moves data between systems without loss or corruption |
 | implementation-planning | aide | — | cbrock84/headcount plugins/technology/skills/implementation-planning | turns a spec into an executable plan and drives it through review |
@@ -600,7 +600,7 @@ No source yet.
 | chief-information-security-officer | aide | — | cbrock84/headcount plugins/security/skills/chief-information-security-officer | owns the security posture and the authority to stop work at risk |
 | data-protection-and-encryption | reviewer | — | cbrock84/headcount plugins/security/skills/data-protection-and-encryption; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-gdpr-data-protection-controls; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-aes-encryption-for-data-at-rest | reviews how data is classified, encrypted in transit and at rest |
 | detection-and-monitoring | builder | — | cbrock84/headcount plugins/security/skills/detection-and-monitoring; mukul975/Anthropic-Cybersecurity-Skills skills/analyzing-linux-audit-logs-for-intrusion | builds logging and detections that notice an attack in progress |
-| incident-response | builder | — | cbrock84/headcount plugins/security/skills/incident-response; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-ot-incident-response-playbook | runs a security incident from triage through closure and review |
+| incident-response | builder | — | cbrock84/headcount plugins/security/skills/incident-response; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-ot-incident-response-playbook; anthropics/knowledge-work-plugins engineering/skills/incident-response | runs a security incident from triage through closure and review |
 | security-architecture-review | reviewer | — | cbrock84/headcount plugins/security/skills/security-architecture-review | reviews a design for security before it ships |
 | threat-modeling | reviewer | — | cbrock84/headcount plugins/security/skills/threat-modeling; mukul975/Anthropic-Cybersecurity-Skills skills/performing-threat-modeling-with-owasp-threat-dragon | finds the assets, entry points and trust boundaries worth attacking |
 | vulnerability-management | reviewer | — | cbrock84/headcount plugins/security/skills/vulnerability-management; mukul975/Anthropic-Cybersecurity-Skills skills/performing-ot-vulnerability-assessment-with-claroty | tracks weaknesses from discovery to confirmed fix by exploitability |
@@ -618,7 +618,7 @@ No source yet.
 | virtualization-operations | builder | — | cbrock84/headcount plugins/it-operations/skills/virtualization-operations | runs the hypervisor layer with capacity, snapshots and resilience |
 | brand-identity | builder | — | cbrock84/headcount plugins/product/skills/brand-identity | defines logo, palette and type with guidelines that keep expression consistent |
 | design-styles | builder | — | cbrock84/headcount plugins/product/skills/design-styles | applies a deliberate visual direction to an interface |
-| design-system | builder | — | cbrock84/headcount plugins/product/skills/design-system | builds the tokens, component contracts and rules a product is assembled from |
+| design-system | builder | — | cbrock84/headcount plugins/product/skills/design-system; anthropics/knowledge-work-plugins design/skills/design-system | builds the tokens, component contracts and rules a product is assembled from |
 | interface-craft | builder | — | cbrock84/headcount plugins/product/skills/interface-craft | raises an interface's layout, hierarchy, type and density |
 | interface-redesign | builder | — | cbrock84/headcount plugins/product/skills/interface-redesign | upgrades an existing interface to a higher standard in place |
 | presentation-design | builder | — | cbrock84/headcount plugins/product/skills/presentation-design | designs decks and one-pagers that carry an argument |
@@ -1900,6 +1900,17 @@ No source yet.
 | performing-oauth-scope-minimization-review | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-oauth-scope-minimization-review | trimming over-broad OAuth scopes on third-party applications |
 | performing-service-account-credential-rotation | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/performing-service-account-credential-rotation | rotating service-account credentials across Active Directory and cloud |
 | post-exploiting-microsoft-graph-with-graphrunner | builder | — | mukul975/Anthropic-Cybersecurity-Skills skills/post-exploiting-microsoft-graph-with-graphrunner | post-exploitation through the Microsoft Graph API with GraphRunner |
+| build-dashboard | builder | — | anthropics/knowledge-work-plugins data/skills/build-dashboard | builds a self-contained HTML dashboard of charts, filters and tables |
+| create-viz | builder | — | anthropics/knowledge-work-plugins data/skills/create-viz | draws a publication-quality chart in Python from query results |
+| data-context-extractor | builder | — | anthropics/knowledge-work-plugins data/skills/data-context-extractor | draws an analyst's knowledge out into a reusable analysis skill |
+| architecture | scribe | — | anthropics/knowledge-work-plugins engineering/skills/architecture | writes or judges an architecture decision record |
+| debug | builder | — | anthropics/knowledge-work-plugins engineering/skills/debug | works a fault from reproduction through diagnosis to fix |
+| deploy-checklist | reviewer | — | anthropics/knowledge-work-plugins engineering/skills/deploy-checklist | checks a release is ready before it ships |
+| documentation | scribe | — | anthropics/knowledge-work-plugins engineering/skills/documentation | writes and keeps technical docs, runbooks and guides |
+| standup | scribe | — | anthropics/knowledge-work-plugins engineering/skills/standup | turns recent work into a standup update |
+| system-design | builder | — | anthropics/knowledge-work-plugins engineering/skills/system-design | designs a system's services and how they fit together |
+| tech-debt | reviewer | — | anthropics/knowledge-work-plugins engineering/skills/tech-debt | finds, sorts and ranks technical debt |
+| testing-strategy | builder | — | anthropics/knowledge-work-plugins engineering/skills/testing-strategy | sets the test strategy and plan for a change |
 
 ### 15-2000 Mathematical Science Occupations
 
@@ -1917,6 +1928,12 @@ No source yet.
 | seaborn | builder | — | sickn33/agentic-awesome-skills science/seaborn | makes statistical charts from data |
 | statsmodels | builder | — | sickn33/agentic-awesome-skills science/statsmodels | fits statistical models and tests how well they hold |
 | sympy | builder | — | sickn33/agentic-awesome-skills science/sympy | works maths out exactly, with symbols instead of rounded numbers |
+| analyze | aide | — | anthropics/knowledge-work-plugins data/skills/analyze | answers a data question, from a quick lookup to a full analysis |
+| explore-data | aide | — | anthropics/knowledge-work-plugins data/skills/explore-data | profiles a new table or file for its shape, gaps and quality |
+| sql-queries | builder | — | anthropics/knowledge-work-plugins data/skills/sql-queries | writes and tunes SQL across the main warehouse dialects |
+| statistical-analysis | aide | — | anthropics/knowledge-work-plugins data/skills/statistical-analysis | applies descriptive statistics, trend tests and outlier checks |
+| validate-data | reviewer | — | anthropics/knowledge-work-plugins data/skills/validate-data | checks an analysis for method, accuracy and bias before it is shared |
+| write-query | builder | — | anthropics/knowledge-work-plugins data/skills/write-query | turns a plain data need into tuned SQL for the right dialect |
 
 ## 17-0000 Architecture and Engineering Occupations
 
@@ -1947,6 +1964,11 @@ No source yet.
 | biopython | builder | — | sickn33/agentic-awesome-skills science/biopython | runs calculations on DNA, protein and structure records |
 | scanpy | builder | — | sickn33/agentic-awesome-skills science/scanpy | explores RNA readings taken from individual cells |
 | scarf-single-cell | builder | — | sickn33/agentic-awesome-skills science/scarf-single-cell | explores single-cell data sets running to a million cells |
+| instrument-data-to-allotrope | builder | — | anthropics/knowledge-work-plugins bio-research/skills/instrument-data-to-allotrope | turns lab instrument output into standard Allotrope JSON or flat CSV |
+| nextflow-development | builder | — | anthropics/knowledge-work-plugins bio-research/skills/nextflow-development | runs nf-core pipelines over RNA-seq, WGS and ATAC-seq data |
+| scientific-problem-selection | aide | — | anthropics/knowledge-work-plugins bio-research/skills/scientific-problem-selection | helps a scientist choose a research problem and get unstuck |
+| scvi-tools | builder | — | anthropics/knowledge-work-plugins bio-research/skills/scvi-tools | analyzes single-cell data with scvi-tools deep-learning models |
+| single-cell-rna-qc | reviewer | — | anthropics/knowledge-work-plugins bio-research/skills/single-cell-rna-qc | checks single-cell RNA data for quality before analysis |
 
 ### 19-2000 Physical Scientists
 
@@ -2115,7 +2137,7 @@ No source yet.
 | theme-factory | builder | — | anthropics/skills skills/theme-factory | a theme of colours and fonts, one of ten or made new, applied to slides, documents, reports or a landing page |
 | brand-guidelines | builder | — | anthropics/skills skills/brand-guidelines | applies a brand's colours and type to any artifact; the source carries Anthropic's own, which a Delegate replaces with the person's brand |
 | slack-gif-creator | builder | — | anthropics/skills skills/slack-gif-creator | an animated GIF made within Slack's size and frame limits, checked before it is sent |
-| design-critique | reviewer | — | Owl-Listener/designer-skills design-ops/skills/design-critique | runs a structured team critique of a design, with the rules for feedback |
+| design-critique | reviewer | — | Owl-Listener/designer-skills design-ops/skills/design-critique; anthropics/knowledge-work-plugins design/skills/design-critique | runs a structured team critique of a design, with the rules for feedback |
 | design-debt-audit | reviewer | — | Owl-Listener/designer-skills design-ops/skills/design-debt-audit | finds and ranks the design inconsistencies a product has accumulated |
 | design-impact-reporting | aide | — | Owl-Listener/designer-skills design-ops/skills/design-impact-reporting | reports what design contributed in the language stakeholders use |
 | design-qa-checklist | reviewer | — | Owl-Listener/designer-skills design-ops/skills/design-qa-checklist | checks a build against the design it was specified from |
@@ -2190,7 +2212,7 @@ No source yet.
 | aesthetic-usability | aide | — | Owl-Listener/designer-skills ui-design/skills/aesthetic-usability | applies the aesthetic-usability effect when justifying polish |
 | color-system | builder | — | Owl-Listener/designer-skills ui-design/skills/color-system | builds a product colour system: tonal scales, roles and contrast |
 | dark-mode-design | builder | — | Owl-Listener/designer-skills ui-design/skills/dark-mode-design | adapts an existing palette to dark mode |
-| data-visualization | builder | — | Owl-Listener/designer-skills ui-design/skills/data-visualization | selects chart types and designs marks, axes and labels |
+| data-visualization | builder | — | Owl-Listener/designer-skills ui-design/skills/data-visualization; anthropics/knowledge-work-plugins data/skills/data-visualization | selects chart types and designs marks, axes and labels |
 | illustration-style | aide | — | Owl-Listener/designer-skills ui-design/skills/illustration-style | defines an illustration style guide |
 | law-of-closure | aide | — | Owl-Listener/designer-skills ui-design/skills/law-of-closure | applies the law of closure to cut visual weight |
 | law-of-common-region | aide | — | Owl-Listener/designer-skills ui-design/skills/law-of-common-region | applies the law of common region when grouping must survive |
@@ -2225,6 +2247,11 @@ No source yet.
 | critique-information-density | reviewer | — | Owl-Listener/designer-skills visual-critique/skills/critique-information-density | critiques a screen's density: load, priority, scanning, disclosure |
 | critique-typography | reviewer | — | Owl-Listener/designer-skills visual-critique/skills/critique-typography | critiques a screen's type: scale use, readability and consistency |
 | critique-visual-hierarchy | reviewer | — | Owl-Listener/designer-skills visual-critique/skills/critique-visual-hierarchy | critiques where attention lands on a screen and why |
+| accessibility-review | reviewer | — | anthropics/knowledge-work-plugins design/skills/accessibility-review | audits a design or page against WCAG 2.1 AA |
+| design-handoff | builder | — | anthropics/knowledge-work-plugins design/skills/design-handoff | turns a finished design into a developer handoff spec |
+| research-synthesis | scribe | — | anthropics/knowledge-work-plugins design/skills/research-synthesis | draws themes and recommendations out of research notes |
+| user-research | builder | — | anthropics/knowledge-work-plugins design/skills/user-research | plans and runs user research, interviews and usability tests |
+| ux-copy | builder | — | anthropics/knowledge-work-plugins design/skills/ux-copy | writes and reviews interface copy, error messages and calls to action |
 
 ### 27-2000 Entertainers and Performers, Sports and Related Workers
 
@@ -2709,7 +2736,7 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2176 (5 built, 2171 not) |
+| rows | 2203 (5 built, 2198 not) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
 | sources assessed | 20 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins; 2026-11-20) |
 
