@@ -57,7 +57,7 @@ first non-software family is built.
 | domain-modeling | aide | — | mattpocock/skills domain-modeling | one meaning per term, challenged as it is used — the problem DDP names |
 | to-questionnaire | aide | — | mattpocock/skills to-questionnaire | a decision the agent cannot make, turned into questions for the right person |
 | wait-what | aide | — | mattpocock/skills wait-what | a message that did not land, re-pitched in plain words |
-| handoff | scribe | — | mattpocock/skills handoff | what another agent continues from; check overlap with HAL before adapting |
+| handoff | scribe | — | mattpocock/skills handoff; alirezarezvani/claude-skills productivity/handoff/skills/session-handoff | what another agent continues from; check overlap with HAL before adapting |
 | research | researcher (later) | — | mattpocock/skills research | cited answers from primary sources; with the Researcher role and web reads, last in the queue |
 | experiment | builder | — | karpathy/autoresearch (MIT; the loop and program.md) | measure first, change one thing, measure again with a check the builder may not edit, keep only what improved, record each failed try, prefer the simpler change when results tie, never weaken the check to get a pass |
 | docx | builder | — | anthropics/skills skills/docx | makes, reads and edits Word documents and templates: headings, tables of contents, page numbers, tracked changes and comments |
@@ -66,9 +66,15 @@ first non-software family is built.
 | xlsx | builder | — | anthropics/skills skills/xlsx | makes, reads and fixes spreadsheets and CSV files: formulas, formatting, charts and cleaned data, with every formula recalculated and checked |
 | discernment-nudge | aide | — | anthropics/skills skills/discernment-nudge | after an answer the person may act on, names what they should check before relying on it |
 | digest | scribe | — | anthropics/knowledge-work-plugins enterprise-search/skills/digest | a daily or weekly digest of what happened across the sources a person has, so a return from time away starts with the picture |
-| knowledge-synthesis | aide | — | anthropics/knowledge-work-plugins enterprise-search/skills/knowledge-synthesis | results from several sources combined into one answer, with where each part came from and how far to trust it |
+| knowledge-synthesis | aide | — | anthropics/knowledge-work-plugins enterprise-search/skills/knowledge-synthesis; alirezarezvani/claude-skills product-team/research-summarizer/skills/research-summarizer | results from several sources combined into one answer, with where each part came from and how far to trust it |
 | search | aide | — | anthropics/knowledge-work-plugins enterprise-search/skills/search | finding the document, decision or conversation where a thing was said, across the sources a person has |
 | memory-management | aide | — | anthropics/knowledge-work-plugins productivity/skills/memory-management | a workplace's shorthand and vocabulary held, so a request is read the way a colleague would read it |
+| andreessen | aide | — | alirezarezvani/claude-skills productivity/andreessen/skills/andreessen | gives a blunt market-first verdict on an idea, leading with the strongest objection |
+| capture | aide | — | alirezarezvani/claude-skills productivity/capture/skills/capture | sorts a messy dump of ideas, tasks and plans into what each of them is |
+| deep-work | aide | — | alirezarezvani/claude-skills productivity/deep-work/skills/deep-work | plans a focus day, time-blocks it and keeps the record of what was protected |
+| monetize | aide | — | alirezarezvani/claude-skills productivity/monetize | prices what a person's own experience is worth and how to earn from it |
+| reflect | reviewer | — | alirezarezvani/claude-skills productivity/reflect/skills/reflect | steps back from the detail to check the direction, the assumptions and the bias |
+| swedish-mentor | aide | — | alirezarezvani/claude-skills productivity/swedish-mentor | builds a Swedish learning path matched to a learner's level and listening to suit |
 
 Experiment is general because the loop holds wherever success can be
 measured: a slow page, an email's open rate, a quiz's pass rate. It is told
@@ -102,7 +108,7 @@ above.
 | chief-content-officer | aide | — | cbrock84/headcount plugins/marketing/skills/chief-content-officer | runs content production, calendar and reuse from one place |
 | chief-marketing-officer | aide | — | cbrock84/headcount plugins/marketing/skills/chief-marketing-officer | owns brand, demand, content and communications |
 | content-strategy | aide | — | cbrock84/headcount plugins/marketing/skills/content-strategy; anthropics/knowledge-work-plugins small-business/skills/content-strategy | decides what content to make and ties it to a business outcome |
-| customer-research | aide | — | cbrock84/headcount plugins/marketing/skills/customer-research; anthropics/knowledge-work-plugins customer-support/skills/customer-research | plans and reads interviews and surveys into findings |
+| customer-research | aide | — | cbrock84/headcount plugins/marketing/skills/customer-research; anthropics/knowledge-work-plugins customer-support/skills/customer-research; alirezarezvani/claude-skills product-team/skills/ux-researcher-designer | plans and reads interviews and surveys into findings |
 | events-and-field-marketing | builder | — | cbrock84/headcount plugins/marketing/skills/events-and-field-marketing | runs conferences and field programs that produce pipeline |
 | marketing-campaign-planner | builder | — | cbrock84/headcount plugins/marketing/skills/marketing-campaign-planner; anthropics/knowledge-work-plugins marketing/skills/campaign-plan | designs a multi-channel launch around one story |
 | marketing-copywriting | builder | — | cbrock84/headcount plugins/marketing/skills/marketing-copywriting; anthropics/knowledge-work-plugins marketing/skills/content-creation | writes copy for any marketing surface and sharpens existing copy |
@@ -128,7 +134,7 @@ above.
 | paid-advertising | builder | — | cbrock84/headcount plugins/demand-generation/skills/paid-advertising | plans and runs paid ads across search, social and display |
 | programmatic-seo | builder | — | cbrock84/headcount plugins/demand-generation/skills/programmatic-seo | builds many search-targeted pages from templates and data |
 | seo-strategy | aide | — | cbrock84/headcount plugins/demand-generation/skills/seo-strategy | audits and improves organic search across site and content |
-| ab-test-setup | builder | — | sickn33/agentic-awesome-skills growth/ab-test-setup | sets up an A/B test with one change, a measure and a pass check |
+| ab-test-setup | builder | — | sickn33/agentic-awesome-skills growth/ab-test-setup; alirezarezvani/claude-skills product-team/skills/experiment-designer | sets up an A/B test with one change, a measure and a pass check |
 | ad-campaign-analyzer | reviewer | — | sickn33/agentic-awesome-skills marketing/ad-campaign-analyzer | reads a paid campaign's numbers and names what to change |
 | awareness-stage-mapper | aide | — | sickn33/agentic-awesome-skills marketing/awareness-stage-mapper | maps buyers by awareness stage and picks the next message |
 | brand-perception-psychologist | aide | — | sickn33/agentic-awesome-skills marketing/brand-perception-psychologist | reads how people see a brand and finds the gaps |
@@ -180,7 +186,7 @@ above.
 | review-reputation | reviewer | — | anthropics/knowledge-work-plugins small-business/skills/review-reputation | what customers say in public and in private, gathered into themes to act on |
 | social-content-engine | builder | — | anthropics/knowledge-work-plugins small-business/skills/social-content-engine | a standing content operation: the calendar, the graphics, the captions and the sends |
 | team-pipeline | reviewer | — | anthropics/knowledge-work-plugins sales/skills/team-pipeline | a team's pipeline rolled up by rep and stage, with the deals at risk flagged |
-| weekly-wrap | scribe | — | anthropics/knowledge-work-plugins sales/skills/weekly-wrap | the week's closed, moved and slipped, with Monday's list |
+| weekly-wrap | scribe | — | anthropics/knowledge-work-plugins sales/skills/weekly-wrap; alirezarezvani/claude-skills productivity/weekly-review/skills/weekly-review | the week's closed, moved and slipped, with Monday's list |
 | win-loss-review | reviewer | — | anthropics/knowledge-work-plugins sales/skills/win-loss-review | patterns in what wins and what loses, read off deals already closed |
 | guideline-generation | scribe | — | anthropics/knowledge-work-plugins partner-built/brand-voice/skills/guideline-generation | brand voice guidelines written out of the material a brand already has |
 | blog-brand | builder | — | AgriciDaniel/claude-blog skills/blog-brand | sets the brand and voice context a blog's writing is held to |
@@ -224,13 +230,15 @@ above.
 
 | Skill | role | status | source | what it is |
 | --- | --- | --- | --- | --- |
-| chief-product-officer | aide | — | cbrock84/headcount plugins/product/skills/chief-product-officer | owns what gets built and why, from strategy to the measure of success |
-| product-discovery | aide | — | cbrock84/headcount plugins/product/skills/product-discovery; anthropics/knowledge-work-plugins product-management/skills/product-brainstorming | finds whether a problem is real and a solution would work before building |
+| chief-product-officer | aide | — | cbrock84/headcount plugins/product/skills/chief-product-officer; alirezarezvani/claude-skills product-team/skills/product-strategist | owns what gets built and why, from strategy to the measure of success |
+| product-discovery | aide | — | cbrock84/headcount plugins/product/skills/product-discovery; anthropics/knowledge-work-plugins product-management/skills/product-brainstorming; alirezarezvani/claude-skills product-team/skills/product-discovery | finds whether a problem is real and a solution would work before building |
 | product-requirements | aide | — | cbrock84/headcount plugins/product/skills/product-requirements; anthropics/knowledge-work-plugins product-management/skills/write-spec | writes what is being built so a team can build it and know when done |
 | business-continuity | builder | — | sickn33/agentic-awesome-skills security/business-continuity | develops business-continuity plans and impact analysis, with BCP testing and communication procedures |
 | change-management | builder | — | sickn33/agentic-awesome-skills security/change-management; anthropics/knowledge-work-plugins operations/skills/change-request | implements change management with CAB reviews, change windows and rollback procedures |
 | disaster-recovery | builder | — | sickn33/agentic-awesome-skills security/disaster-recovery | implements disaster-recovery strategies and runbooks, with RPO and RTO targets and failover procedures |
 | security-bluebook-builder | builder | — | sickn33/agentic-awesome-skills security/security-bluebook-builder | builds a minimal but real security policy for a sensitive app as one coherent Blue Book |
+| scrum-master | aide | — | alirezarezvani/claude-skills project-management/skills/scrum-master | forecasts a sprint's finish and scores its health from its own numbers |
+| senior-pm | aide | — | alirezarezvani/claude-skills project-management/skills/senior-pm | runs a multi-workstream programme: plans, status, risks, capacity and the report upward |
 
 ### 11-9000 Other Management Occupations
 
@@ -331,7 +339,7 @@ No source yet.
 | capacity-workload-planner | aide | — | sickn33/agentic-awesome-skills business/capacity-workload-planner | plans team capacity against expected workload |
 | code-of-conduct | builder | — | sickn33/agentic-awesome-skills business/code-of-conduct | drafts and maintains the code of conduct |
 | competency-matrix | builder | — | sickn33/agentic-awesome-skills business/competency-matrix | maps skills and levels across a team |
-| competitive-landscape | aide | — | sickn33/agentic-awesome-skills business/competitive-landscape | maps competitors and how they differ |
+| competitive-landscape | aide | — | sickn33/agentic-awesome-skills business/competitive-landscape; alirezarezvani/claude-skills product-team/skills/competitive-teardown | maps competitors and how they differ |
 | competitor-alternatives | builder | — | sickn33/agentic-awesome-skills business/competitor-alternatives | writes comparison and alternative pages for search |
 | course-upskilling-requests | builder | — | sickn33/agentic-awesome-skills business/course-upskilling-requests | handles course and upskilling requests |
 | culture-retention | builder | — | sickn33/agentic-awesome-skills business/culture-retention | runs culture and retention programs |
@@ -363,7 +371,7 @@ No source yet.
 | pro-launch | builder | — | sickn33/agentic-awesome-skills business/pro-launch | takes an app from idea to launch with gates |
 | probation-tracker | builder | — | sickn33/agentic-awesome-skills business/probation-tracker | tracks probation periods and outcomes |
 | product-manager | aide | — | sickn33/agentic-awesome-skills business/product-manager | owns what to build and why |
-| product-manager-toolkit | builder | — | sickn33/agentic-awesome-skills business/product-manager-toolkit | gives product managers their working tools |
+| product-manager-toolkit | builder | — | sickn33/agentic-awesome-skills business/product-manager-toolkit; alirezarezvani/claude-skills product-team/skills/product-manager-toolkit | gives product managers their working tools |
 | product-marketing | builder | — | sickn33/agentic-awesome-skills business/product-marketing | takes a product to market with messaging and launch |
 | product-marketing-context | builder | — | sickn33/agentic-awesome-skills business/product-marketing-context | gathers market and product context for messaging |
 | project-based-performance | builder | — | sickn33/agentic-awesome-skills business/project-based-performance | reviews performance against project work |
@@ -374,7 +382,7 @@ No source yet.
 | recruitment-pipeline | builder | — | sickn33/agentic-awesome-skills business/recruitment-pipeline; anthropics/knowledge-work-plugins human-resources/skills/recruiting-pipeline | runs the hiring pipeline from source to offer |
 | remote-work-tracker | builder | — | sickn33/agentic-awesome-skills business/remote-work-tracker | tracks remote work and availability |
 | risk-manager | aide | — | sickn33/agentic-awesome-skills business/risk-manager; anthropics/knowledge-work-plugins operations/skills/risk-assessment | identifies and sizes business risks |
-| saas-mvp-launcher | builder | — | sickn33/agentic-awesome-skills business/saas-mvp-launcher | launches a SaaS MVP |
+| saas-mvp-launcher | builder | — | sickn33/agentic-awesome-skills business/saas-mvp-launcher; alirezarezvani/claude-skills product-team/skills/saas-scaffolder | launches a SaaS MVP |
 | saas-pricing-strategist | aide | — | sickn33/agentic-awesome-skills business/saas-pricing-strategist | sets SaaS pricing strategy |
 | shark | aide | — | sickn33/agentic-awesome-skills business/shark | pitches a business idea to investor agents for grilling |
 | skill-gap-analysis | aide | — | sickn33/agentic-awesome-skills business/skill-gap-analysis | finds skills missing against a goal |
@@ -535,6 +543,10 @@ No source yet.
 | geo-report-pdf | builder | — | zubair-trabzada/geo-seo-claude skills/geo-report-pdf | a styled PDF of an audit report, from its Markdown |
 | geo-schema | builder | — | zubair-trabzada/geo-seo-claude skills/geo-schema | finds, checks and writes structured data for AI discoverability |
 | geo-technical | reviewer | — | zubair-trabzada/geo-seo-claude skills/geo-technical | technical search audit with the AI crawler checks added |
+| atlassian-admin | builder | — | alirezarezvani/claude-skills project-management/skills/atlassian-admin | administers a Jira and Confluence site: users, groups, permissions, SSO and an audit |
+| atlassian-templates | builder | — | alirezarezvani/claude-skills project-management/skills/atlassian-templates | builds reusable Jira and Confluence templates, blueprints and page layouts |
+| confluence-expert | builder | — | alirezarezvani/claude-skills project-management/skills/confluence-expert | structures a Confluence space: its page tree, permissions, templates and content audit |
+| team-communications | scribe | — | alirezarezvani/claude-skills project-management/skills/team-communications | writes internal updates — status, FAQ, incident and leadership notes — for their audience |
 
 ### 13-2000 Financial Specialists
 
@@ -680,7 +692,7 @@ No source yet.
 | virtualization-operations | builder | — | cbrock84/headcount plugins/it-operations/skills/virtualization-operations | runs the hypervisor layer with capacity, snapshots and resilience |
 | brand-identity | builder | — | cbrock84/headcount plugins/product/skills/brand-identity; nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/brand | defines logo, palette and type with guidelines that keep expression consistent |
 | design-styles | builder | — | cbrock84/headcount plugins/product/skills/design-styles | applies a deliberate visual direction to an interface |
-| design-system | builder | — | cbrock84/headcount plugins/product/skills/design-system; anthropics/knowledge-work-plugins design/skills/design-system; nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/design-system | builds the tokens, component contracts and rules a product is assembled from |
+| design-system | builder | — | cbrock84/headcount plugins/product/skills/design-system; anthropics/knowledge-work-plugins design/skills/design-system; nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/design-system; alirezarezvani/claude-skills product-team/skills/ui-design-system | builds the tokens, component contracts and rules a product is assembled from |
 | interface-craft | builder | — | cbrock84/headcount plugins/product/skills/interface-craft | raises an interface's layout, hierarchy, type and density |
 | interface-redesign | builder | — | cbrock84/headcount plugins/product/skills/interface-redesign | upgrades an existing interface to a higher standard in place |
 | presentation-design | builder | — | cbrock84/headcount plugins/product/skills/presentation-design | designs decks and one-pagers that carry an argument |
@@ -788,7 +800,7 @@ No source yet.
 | intent-driven-development | builder | — | affaan-m/ECC skills/intent-driven-development | work driven from intent, not a full spec |
 | iterative-retrieval | builder | — | affaan-m/ECC skills/iterative-retrieval | retrieval that comes back better each round |
 | java-coding-standards | aide | — | affaan-m/ECC skills/java-coding-standards | the standards a Java codebase is held to |
-| jira-integration | builder | — | affaan-m/ECC skills/jira-integration | Jira wired into the work |
+| jira-integration | builder | — | affaan-m/ECC skills/jira-integration; alirezarezvani/claude-skills project-management/skills/jira-expert | Jira wired into the work |
 | jpa-patterns | builder | — | affaan-m/ECC skills/jpa-patterns | the patterns JPA persistence is built on |
 | knowledge-ops | builder | — | affaan-m/ECC skills/knowledge-ops | knowledge kept, found and current |
 | kotlin-coroutines-flows | builder | — | affaan-m/ECC skills/kotlin-coroutines-flows | coroutines and flows done the Kotlin way |
@@ -1276,7 +1288,7 @@ No source yet.
 | ui-states | builder | — | sickn33/agentic-awesome-skills | the empty, loading, error and edge states of an interface designed fully |
 | design-token-contrast | builder | — | sickn33/agentic-awesome-skills | design tokens checked and fixed for the contrast people need |
 | scroll-experience | builder | — | sickn33/agentic-awesome-skills | the page's scrolling made smooth, readable and deliberate |
-| landing-page | builder | — | sickn33/agentic-awesome-skills | one page built to convert its one audience |
+| landing-page | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills product-team/skills/landing-page-generator | one page built to convert its one audience |
 | chat-widget | builder | — | sickn33/agentic-awesome-skills | a chat interface that streams answers and keeps them readable |
 | progressive-web-app | builder | — | sickn33/agentic-awesome-skills | a web app that installs, works offline and re-engages |
 | browser-extension-builder | builder | — | sickn33/agentic-awesome-skills | an extension built for a browser and kept working there |
@@ -1309,7 +1321,7 @@ No source yet.
 | usage-engineer | aide | — | sickn33/agentic-awesome-skills productivity/usage-engineer | trims token waste and needless retries from coding-agent sessions |
 | entropy-box | builder | — | sickn33/agentic-awesome-skills research/entropy-box | grounds loose requirements for embodied AI into workable workflows |
 | agent-self-scheduling | builder | — | sickn33/agentic-awesome-skills | Schedules AI agent runs with cron, loops or external clocks, and keeps autonomous timers from running away. |
-| goal-instruction-writer | builder | — | sickn33/agentic-awesome-skills | Previews, drafts, refines and audits durable agent goals, with acceptance evidence, drift controls and proportional checks. |
+| goal-instruction-writer | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills productivity/fable-goal/skills/fable-goal | Previews, drafts, refines and audits durable agent goals, with acceptance evidence, drift controls and proportional checks. |
 | agent-creator | builder | — | sickn33/agentic-awesome-skills | Creates custom AI subagents with a proper plugin structure, a generated persona and companion routing skills. |
 | computer-use-agents | builder | — | sickn33/agentic-awesome-skills | Builds agents that use a computer as a person does: viewing the screen, moving the cursor and clicking. |
 | agent-memory | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/self-improving-agent/skills/remember; alirezarezvani/claude-skills engineering-team/self-improving-agent/skills/memory-review; alirezarezvani/claude-skills engineering-team/self-improving-agent/skills/promote | A hybrid memory system giving AI agents persistent, searchable knowledge. |
@@ -1988,6 +2000,13 @@ No source yet.
 | fullstack-scaffolding | builder | — | alirezarezvani/claude-skills engineering-team/skills/senior-fullstack | picks a stack, scaffolds the app and scores the code it starts from |
 | ml-model-deployment | builder | — | alirezarezvani/claude-skills engineering-team/skills/senior-ml-engineer | puts a model or a model-backed feature into production with drift and cost in view |
 | tech-stack-evaluator | aide | — | alirezarezvani/claude-skills engineering-team/skills/tech-stack-evaluator | weighs two stacks on cost, ecosystem and migration risk before one is chosen |
+| agile-product-owner | builder | — | alirezarezvani/claude-skills product-team/agile-product-owner/skills/agile-product-owner | writes stories and acceptance criteria, splits epics and ranks a sprint's backlog |
+| apple-hig-expert | reviewer | — | alirezarezvani/claude-skills product-team/apple-hig-expert/skills/apple-hig-expert | holds an Apple-platform screen to the Human Interface Guidelines, its contrast and its tap targets |
+| code-to-prd | aide | — | alirezarezvani/claude-skills product-team/code-to-prd/skills/code-to-prd | recovers the requirements of software already built and writes them as a product spec |
+| design-qa | reviewer | — | alirezarezvani/claude-skills product-team/design-qa/skills/design-qa | gates a finished screen before it is called done, judging what is rendered rather than the design file |
+| product-analytics | aide | — | alirezarezvani/claude-skills product-team/skills/product-analytics | sets a product's measures and reads cohorts, retention and adoption from them |
+| roadmap-communicator | scribe | — | alirezarezvani/claude-skills product-team/skills/roadmap-communicator | writes the roadmap's story out as release notes, changelogs and updates for each audience |
+| spec-to-repo | builder | — | alirezarezvani/claude-skills product-team/skills/spec-to-repo | turns a written spec into a started repository with its first structure |
 
 ### 15-2000 Mathematical Science Occupations
 
@@ -2664,7 +2683,7 @@ No source yet.
 | file-organizer | builder | — | sickn33/agentic-awesome-skills productivity/file-organizer | suggests a tidier layout for a folder and hunts down duplicate files |
 | project-memory-log | builder | — | sickn33/agentic-awesome-skills productivity/project-memory-log | maintains a single log and a single index for a project that runs for a long time |
 | time-ledger | builder | — | sickn33/agentic-awesome-skills productivity/time-ledger | converts a person's account of their day into entries in a time record |
-| inbox-manager | triager | — | anthropics/knowledge-work-plugins small-business/skills/inbox-manager | a full inbox cut to what actually needs the owner, with the replies drafted |
+| inbox-manager | triager | — | anthropics/knowledge-work-plugins small-business/skills/inbox-manager; alirezarezvani/claude-skills productivity/email/skills/inbox-setup; alirezarezvani/claude-skills productivity/email/skills/inbox-triage | a full inbox cut to what actually needs the owner, with the replies drafted |
 | ticket-deflector | triager | — | anthropics/knowledge-work-plugins small-business/skills/ticket-deflector | support questions answered from what the business already knows |
 | draft-response | scribe | — | anthropics/knowledge-work-plugins customer-support/skills/draft-response | a customer reply fitted to the situation and to the relationship |
 | ticket-triage | triager | — | anthropics/knowledge-work-plugins customer-support/skills/ticket-triage | a support ticket categorised, given its priority and sent to the team that handles it |
@@ -2684,6 +2703,8 @@ No source yet.
 | meeting-minutes | builder | — | video-db/call.md | turns a meeting transcript into minutes: a summary, the points discussed and action items each with an owner |
 | task-management | aide | — | anthropics/knowledge-work-plugins productivity/skills/task-management | a person's tasks kept in one shared list |
 | view-pdf | scribe | — | anthropics/knowledge-work-plugins pdf-viewer/skills/view-pdf | a PDF read and marked up where it is — annotation, form fields, a signature |
+| meetings | aide | — | alirezarezvani/claude-skills productivity/meetings/skills/meetings | decides whether a meeting earns its cost, then gives it an agenda and owned actions |
+| meeting-analyzer | reviewer | — | alirezarezvani/claude-skills project-management/skills/meeting-analyzer | reads a meeting transcript for speaking share, filler words and what was avoided |
 
 ### 43-9000 Other Office and Administrative Support Workers
 
@@ -2834,7 +2855,7 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2301 (5 built, 2296 not) |
+| rows | +21 (built +0, not +21) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
 | sources assessed | 29 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills; 2026-11-20) |
 
