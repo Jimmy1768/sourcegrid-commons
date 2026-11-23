@@ -732,7 +732,7 @@ No source yet.
 | click-path-audit | reviewer | — | affaan-m/ECC skills/click-path-audit | walks the paths users click and finds where they stall |
 | clickhouse-io | builder | — | affaan-m/ECC skills/clickhouse-io | ClickHouse, the columnar database, put to work |
 | code-tour | builder | — | affaan-m/ECC skills/code-tour | leads a walk through unfamiliar code and explains it |
-| codebase-onboarding | builder | — | affaan-m/ECC skills/codebase-onboarding | the path a newcomer into a codebase takes |
+| codebase-onboarding | builder | — | affaan-m/ECC skills/codebase-onboarding; alirezarezvani/claude-skills engineering/skills/codebase-onboarding | the path a newcomer into a codebase takes |
 | coding-standards | aide | — | affaan-m/ECC skills/coding-standards | sets and guards the standards a codebase is held to |
 | compose-multiplatform-patterns | builder | — | affaan-m/ECC skills/compose-multiplatform-patterns | Compose UI across the platforms that share it |
 | config-gc | builder | — | affaan-m/ECC skills/config-gc | clears out configuration that is no longer used |
@@ -1156,7 +1156,7 @@ No source yet.
 | web-security-testing | builder | — | sickn33/agentic-awesome-skills; mukul975/Anthropic-Cybersecurity-Skills skills/performing-web-application-penetration-test | web application security testing across the OWASP Top 10 classes |
 | dos-verify-done-claims | reviewer | — | sickn33/agentic-awesome-skills | a done claim verified against ground truth before it is accepted |
 | pre-ship-gate | reviewer | — | sickn33/agentic-awesome-skills | the silent failure modes checked before a deploy |
-| browser-automation | builder | — | sickn33/agentic-awesome-skills | reliable browser checks from observed UI state, semantic locators and bounded waits |
+| browser-automation | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering/skills/browser-automation | reliable browser checks from observed UI state, semantic locators and bounded waits |
 | e2e-testing-patterns | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/generate | end-to-end suites built fast and maintainable |
 | playwright-skill | builder | — | sickn33/agentic-awesome-skills; anthropics/skills skills/webapp-testing; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/fix; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/pw-init; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/pw-review; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/report | Playwright browser automation, screenshots and login flows |
 | ab-testing | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/skills/senior-data-scientist | an A/B test or growth experiment planned, designed and implemented |
@@ -1244,7 +1244,7 @@ No source yet.
 | go-rust-reverse | builder | — | sickn33/agentic-awesome-skills | stripped Go and Rust binaries taken apart |
 | graceful-shutdown | builder | — | sickn33/agentic-awesome-skills | servers and workers that drain and release cleanly |
 | grpc-golang | builder | — | sickn33/agentic-awesome-skills | gRPC services with streaming, mutual TLS and observability |
-| i18n-localization | builder | — | sickn33/agentic-awesome-skills | strings, locales and translations carried through an app |
+| i18n-localization | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering/skills/i18n-localization | strings, locales and translations carried through an app |
 | implement | builder | — | sickn33/agentic-awesome-skills | a piece of work built from a brief or a set of issues |
 | improve-codebase-architecture | builder | — | sickn33/agentic-awesome-skills | places a codebase could be deepened, found and worked through |
 | incremental-implementation | builder | — | sickn33/agentic-awesome-skills | a change delivered in small steps that each stand |
@@ -2007,6 +2007,50 @@ No source yet.
 | product-analytics | aide | — | alirezarezvani/claude-skills product-team/skills/product-analytics | sets a product's measures and reads cohorts, retention and adoption from them |
 | roadmap-communicator | scribe | — | alirezarezvani/claude-skills product-team/skills/roadmap-communicator | writes the roadmap's story out as release notes, changelogs and updates for each audience |
 | spec-to-repo | builder | — | alirezarezvani/claude-skills product-team/skills/spec-to-repo | turns a written spec into a started repository with its first structure |
+| agent-designer | builder | — | alirezarezvani/claude-skills engineering/skills/agent-designer | designs multi-agent systems and finds bottlenecks in their run logs |
+| agent-regression-evals | builder | — | alirezarezvani/claude-skills engineering/skills/agent-regression-evals | gates an agent change against a baseline with repeated trials and paired statistics |
+| agent-run-forensics | builder | — | alirezarezvani/claude-skills engineering/skills/agent-run-forensics | answers what an agent run did from its recorded transcript |
+| agent-workflow-designer | builder | — | alirezarezvani/claude-skills engineering/skills/agent-workflow-designer | scaffolds a multi-step agent pipeline with handoff contracts and failure handling |
+| api-design-reviewer | reviewer | — | alirezarezvani/claude-skills engineering/skills/api-design-reviewer | reviews REST endpoint changes for convention breaks and breaking changes |
+| api-test-suite-builder | builder | — | alirezarezvani/claude-skills engineering/skills/api-test-suite-builder | writes API and contract tests from a set of routes |
+| changelog-generator | scribe | — | alirezarezvani/claude-skills engineering/skills/changelog-generator | writes release notes and the changelog from commits and picks the next version |
+| chaos-engineering | reviewer | — | alirezarezvani/claude-skills engineering/skills/chaos-engineering | designs a fault experiment with steady state and abort criteria and writes it up |
+| ci-cd-pipeline-builder | builder | — | alirezarezvani/claude-skills engineering/skills/ci-cd-pipeline-builder | generates a CI workflow from a repository's detected stack |
+| cloud-finops | reviewer | — | alirezarezvani/claude-skills engineering/skills/cloud-finops | finds why a cloud bill rose and sets cost alert thresholds |
+| coding-agent-rollout | builder | — | alirezarezvani/claude-skills engineering/skills/coding-agent-rollout | rolls a coding agent out to a team with settings, approvals and layered instructions |
+| commit-craft | builder | — | alirezarezvani/claude-skills engineering/skills/commit-craft | splits mixed changes into clean reviewable commits and blocks staged secrets |
+| database-designer | builder | — | alirezarezvani/claude-skills engineering/skills/database-designer | designs a schema, its relationships, indexes and migration plan |
+| database-schema-designer | builder | — | alirezarezvani/claude-skills engineering/skills/database-schema-designer | draws an entity-relationship diagram and the normalised DDL with migration steps |
+| dependency-auditor | reviewer | — | alirezarezvani/claude-skills engineering/skills/dependency-auditor | audits dependencies for known vulnerabilities and licences and plans safe upgrades |
+| engineering-advanced-skills | aide | — | alirezarezvani/claude-skills engineering/skills/engineering-advanced-skills | points at the advanced engineering skill that fits a task |
+| env-secrets-manager | reviewer | — | alirezarezvani/claude-skills engineering/skills/env-secrets-manager | finds committed secrets and drift and plans credential rotation |
+| feature-flags-architect | builder | — | alirezarezvani/claude-skills engineering/skills/feature-flags-architect | plans a flag rollout, finds stale flags and audits flag debt |
+| focused-fix | builder | — | alirezarezvani/claude-skills engineering/skills/focused-fix | maps a broken area before fixing it end to end |
+| full-page-screenshot | builder | — | alirezarezvani/claude-skills engineering/skills/full-page-screenshot | captures a full-page screenshot of a web page through the browser's debugging protocol |
+| game-universe-studio | builder | — | alirezarezvani/claude-skills engineering/skills/game-universe-studio | builds a browser game prototype with its sprites and procedural sound |
+| git-worktree-manager | builder | — | alirezarezvani/claude-skills engineering/skills/git-worktree-manager | creates and removes worktrees with their own ports and environment |
+| interview-system-designer | builder | — | alirezarezvani/claude-skills engineering/skills/interview-system-designer | designs a hiring loop, competency matrix and scoring rubric |
+| kubernetes-operator | builder | — | alirezarezvani/claude-skills engineering/skills/kubernetes-operator | builds a Kubernetes operator or custom resource before writing the controller |
+| mcp-oauth-triage | reviewer | — | alirezarezvani/claude-skills engineering/skills/mcp-oauth-triage | classifies why a connector that used to authenticate now fails |
+| mcp-server-builder | builder | — | alirezarezvani/claude-skills engineering/skills/mcp-server-builder | exposes an API as a tool server and validates the tools it generates |
+| migration-architect | builder | — | alirezarezvani/claude-skills engineering/skills/migration-architect | plans a migration with little downtime, compatibility checks and rollback |
+| mobile-release | reviewer | — | alirezarezvani/claude-skills engineering/skills/mobile-release | readies a phone app release and answers a store rejection |
+| monorepo-navigator | builder | — | alirezarezvani/claude-skills engineering/skills/monorepo-navigator | maps the packages and dependency graph of a monorepo |
+| observability-designer | builder | — | alirezarezvani/claude-skills engineering/skills/observability-designer | designs service indicators, tunes noisy alerts and builds dashboards |
+| performance-profiler | builder | — | alirezarezvani/claude-skills engineering/skills/performance-profiler | measures a slow endpoint or leak before and after an optimisation |
+| pr-review-expert | reviewer | — | alirezarezvani/claude-skills engineering/skills/pr-review-expert | reviews a pull request file by file and gives a merge verdict |
+| rag-architect | builder | — | alirezarezvani/claude-skills engineering/skills/rag-architect | designs a retrieval pipeline's chunking, embeddings, store and quality metrics |
+| runbook-generator | scribe | — | alirezarezvani/claude-skills engineering/skills/runbook-generator | writes deploy, incident, maintenance and rollback runbooks per environment |
+| secrets-vault-manager | builder | — | alirezarezvani/claude-skills engineering/skills/secrets-vault-manager | sets up and rotates secrets in a vault or a cloud secret store |
+| self-eval | reviewer | — | alirezarezvani/claude-skills engineering/skills/self-eval | grades finished work on two axes with a devil's-advocate pass |
+| ship-gate | reviewer | — | alirezarezvani/claude-skills engineering/skills/ship-gate | scans a codebase before going live and gives a preflight verdict |
+| skill-security-auditor | reviewer | — | alirezarezvani/claude-skills engineering/skills/skill-security-auditor | scans a skill or plugin for exfiltration, dangerous calls and prompt injection |
+| skill-tester | reviewer | — | alirezarezvani/claude-skills engineering/skills/skill-tester | validates a skill's structure, runs its scripts and grades its quality |
+| slo-architect | builder | — | alirezarezvani/claude-skills engineering/skills/slo-architect | defines service level objectives, error budgets and burn-rate alerts |
+| spec-driven-workflow | builder | — | alirezarezvani/claude-skills engineering/skills/spec-driven-workflow | writes a specification with acceptance criteria and extracts its tests |
+| sql-database-assistant | builder | — | alirezarezvani/claude-skills engineering/skills/sql-database-assistant | writes, fixes and speeds up SQL and ORM migrations |
+| tc-tracker | scribe | — | alirezarezvani/claude-skills engineering/skills/tc-tracker | creates and validates records of technical changes and hands them between sessions |
+| tech-debt-tracker | reviewer | — | alirezarezvani/claude-skills engineering/skills/tech-debt-tracker | finds, ranks and tracks technical debt in a codebase |
 
 ### 15-2000 Mathematical Science Occupations
 
@@ -2855,7 +2899,7 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2322 (5 built, 2317 not) |
+| rows | 2366 (5 built, 2361 not) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
 | sources assessed | 30 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills, cathrynlavery/diagram-design; 2026-11-20) |
 
