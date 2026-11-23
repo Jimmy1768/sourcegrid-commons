@@ -117,7 +117,7 @@ above.
 | visual-content | builder | — | cbrock84/headcount plugins/marketing/skills/visual-content | designs carousels, infographics and social imagery |
 | youtube-producer | builder | — | cbrock84/headcount plugins/marketing/skills/youtube-producer | picks, packages and scripts long-form video for growth |
 | account-based-marketing | builder | — | cbrock84/headcount plugins/demand-generation/skills/account-based-marketing | puts sales effort on a named account list with fitting economics |
-| ai-search-optimization | builder | — | cbrock84/headcount plugins/demand-generation/skills/ai-search-optimization | makes a brand findable and cited accurately by AI answers |
+| ai-search-optimization | builder | — | cbrock84/headcount plugins/demand-generation/skills/ai-search-optimization; zubair-trabzada/geo-seo-claude geo | makes a brand findable and cited accurately by AI answers |
 | app-store-optimization | builder | — | cbrock84/headcount plugins/demand-generation/skills/app-store-optimization | improves store visibility and conversion through metadata and assets |
 | experimentation | builder | — | cbrock84/headcount plugins/demand-generation/skills/experimentation | designs honest A/B tests with sample size and duration |
 | landing-page-cro-expert | builder | — | cbrock84/headcount plugins/demand-generation/skills/landing-page-cro-expert | finds why a page does not convert and rewrites it |
@@ -183,6 +183,42 @@ above.
 | weekly-wrap | scribe | — | anthropics/knowledge-work-plugins sales/skills/weekly-wrap | the week's closed, moved and slipped, with Monday's list |
 | win-loss-review | reviewer | — | anthropics/knowledge-work-plugins sales/skills/win-loss-review | patterns in what wins and what loses, read off deals already closed |
 | guideline-generation | scribe | — | anthropics/knowledge-work-plugins partner-built/brand-voice/skills/guideline-generation | brand voice guidelines written out of the material a brand already has |
+| blog-brand | builder | — | AgriciDaniel/claude-blog skills/blog-brand | sets the brand and voice context a blog's writing is held to |
+| blog-calendar | builder | — | AgriciDaniel/claude-blog skills/blog-calendar | a dated editorial calendar of what to publish or review when |
+| blog-flow | builder | — | AgriciDaniel/claude-blog skills/blog-flow | runs a post through a find, optimise, win loop stage by stage |
+| blog-strategy | builder | — | AgriciDaniel/claude-blog skills/blog-strategy | a blog's strategy: audience, pillars, gaps, measurement and a quarter's plan |
+| ads-amazon | reviewer | — | AgriciDaniel/claude-ads skills/ads-amazon | Amazon Ads audits: targeting, budgets, return and retail readiness |
+| ads-apple | reviewer | — | AgriciDaniel/claude-ads skills/ads-apple | Apple Ads audits: measurement, keywords, placements and bidding |
+| ads-attribution | reviewer | — | AgriciDaniel/claude-ads skills/ads-attribution | checks how conversions are counted and reconciled across platforms |
+| ads-audit | reviewer | — | AgriciDaniel/claude-ads skills/ads-audit | a sourced audit of paid-ad accounts across the named platforms |
+| ads-budget | builder | — | AgriciDaniel/claude-ads skills/ads-budget | plans and reviews paid-media budgets, bidding and pacing |
+| ads-competitor | aide | — | AgriciDaniel/claude-ads skills/ads-competitor | reads rivals' ad presence, messaging and creative for the gaps |
+| ads-create | builder | — | AgriciDaniel/claude-ads skills/ads-create | turns a brand profile and an objective into campaign concepts, copy and briefs |
+| ads-creative | reviewer | — | AgriciDaniel/claude-ads skills/ads-creative | audits ad copy, images and video for fit, fatigue and policy |
+| ads-dna | builder | — | AgriciDaniel/claude-ads skills/ads-dna | draws a public-safe brand and offer profile for ad work |
+| ads-google | reviewer | — | AgriciDaniel/claude-ads skills/ads-google | Google Ads audits: search, shopping, demand and measurement |
+| ads-landing | reviewer | — | AgriciDaniel/claude-ads skills/ads-landing | audits an ad's landing page for message match and conversion friction |
+| ads-launch | builder | — | AgriciDaniel/claude-ads skills/ads-launch | drafts or applies a campaign launch; would change a person's ad account |
+| ads-linkedin | reviewer | — | AgriciDaniel/claude-ads skills/ads-linkedin | LinkedIn Ads audits: audiences, lead generation and measurement |
+| ads-math | aide | — | AgriciDaniel/claude-ads skills/ads-math | works the ad numbers: cost per result, return, break-even and forecasts |
+| ads-meta | reviewer | — | AgriciDaniel/claude-ads skills/ads-meta | Meta Ads audits: pixel, audiences, creative and account structure |
+| ads-microsoft | reviewer | — | AgriciDaniel/claude-ads skills/ads-microsoft | Microsoft Advertising audits: search, audiences, imports and policy |
+| ads-monitor | reviewer | — | AgriciDaniel/claude-ads skills/ads-monitor | watches pacing, delivery, creative fatigue and data quality over time |
+| ads-optimize | builder | — | AgriciDaniel/claude-ads skills/ads-optimize | diagnoses ad performance and drafts or applies changes; would change a person's ad account |
+| ads-pinterest | reviewer | — | AgriciDaniel/claude-ads skills/ads-pinterest | Pinterest Ads audits: tag, catalog, creative and audiences |
+| ads-plan | builder | — | AgriciDaniel/claude-ads skills/ads-plan | writes a paid-advertising strategy: platforms, audiences, budget and measurement |
+| ads-reddit | reviewer | — | AgriciDaniel/claude-ads skills/ads-reddit | Reddit Ads audits: communities, targeting and creative fit |
+| ads-report | builder | — | AgriciDaniel/claude-ads skills/ads-report | renders paid-ad reports as Markdown, HTML or PDF from a run's data |
+| ads-research | aide | — | AgriciDaniel/claude-ads skills/ads-research | refreshes the platform, policy and benchmark evidence an ad audit rests on |
+| ads-server-side-tracking | reviewer | — | AgriciDaniel/claude-ads skills/ads-server-side-tracking | audits server-side conversion tracking, deduplication and consent |
+| ads-setup | builder | — | AgriciDaniel/claude-ads skills/ads-setup | sets up a client's accounts, data sources and change guardrails |
+| ads-snapchat | reviewer | — | AgriciDaniel/claude-ads skills/ads-snapchat | Snapchat Ads audits: pixel, formats, audiences and budgets |
+| ads-test | builder | — | AgriciDaniel/claude-ads skills/ads-test | designs and reads paid-ad experiments with guardrails and a decision rule |
+| ads-tiktok | reviewer | — | AgriciDaniel/claude-ads skills/ads-tiktok | TikTok Ads audits: pixel, creative, commerce and pacing |
+| ads-validate | reviewer | — | AgriciDaniel/claude-ads skills/ads-validate | checks an ads run's inputs, capabilities and release readiness |
+| ads-x | reviewer | — | AgriciDaniel/claude-ads skills/ads-x | X Ads audits: measurement, targeting, creative and brand safety |
+| ads-youtube | reviewer | — | AgriciDaniel/claude-ads skills/ads-youtube | YouTube Ads audits: video inventory, formats, targeting and measurement |
+| youtube | builder | — | AgriciDaniel/claude-youtube skills/claude-youtube | channel audits, video search, scripts, hooks and thumbnail briefs for a channel |
 
 ### 11-3000 Operations Specialties Managers
 
@@ -387,15 +423,15 @@ No source yet.
 | duplicate-content-checker | reviewer | — | sickn33/agentic-awesome-skills technical seo/duplicate-content-checker | finds duplicate content and near-duplicate pages |
 | email-systems | builder | — | sickn33/agentic-awesome-skills marketing/email-systems | designs and builds marketing email systems and workflows |
 | featured-snippet-optimizer | builder | — | sickn33/agentic-awesome-skills seo/featured-snippet-optimizer | rewrites content to win featured snippets |
-| geo-audit | reviewer | — | sickn33/agentic-awesome-skills local seo/geo-audit | audits content for AI answer-engine readiness |
-| geo-brand-mentions | reviewer | — | sickn33/agentic-awesome-skills local seo/geo-brand-mentions | finds brand mentions relevant to AI answers |
-| geo-citability | reviewer | — | sickn33/agentic-awesome-skills local seo/geo-citability | checks sources and facts that AI engines can cite |
-| geo-compare | reviewer | — | sickn33/agentic-awesome-skills local seo/geo-compare | compares AI engine visibility across pages |
-| geo-content | builder | — | sickn33/agentic-awesome-skills local seo/geo-content | shapes content so AI answer engines cite it |
-| geo-crawlers | reviewer | — | sickn33/agentic-awesome-skills local seo/geo-crawlers | checks whether AI crawlers can reach key content |
-| geo-llmstxt | builder | — | sickn33/agentic-awesome-skills local seo/geo-llmstxt | builds or checks llms.txt for AI crawler access |
-| geo-platform-optimizer | builder | — | sickn33/agentic-awesome-skills local seo/geo-platform-optimizer | optimizes content for a named AI platform |
-| geo-report | builder | — | sickn33/agentic-awesome-skills local seo/geo-report | writes a report on AI answer-engine visibility |
+| geo-audit | reviewer | — | sickn33/agentic-awesome-skills local seo/geo-audit; zubair-trabzada/geo-seo-claude skills/geo-audit | audits content for AI answer-engine readiness |
+| geo-brand-mentions | reviewer | — | sickn33/agentic-awesome-skills local seo/geo-brand-mentions; zubair-trabzada/geo-seo-claude skills/geo-brand-mentions | finds brand mentions relevant to AI answers |
+| geo-citability | reviewer | — | sickn33/agentic-awesome-skills local seo/geo-citability; zubair-trabzada/geo-seo-claude skills/geo-citability | checks sources and facts that AI engines can cite |
+| geo-compare | reviewer | — | sickn33/agentic-awesome-skills local seo/geo-compare; zubair-trabzada/geo-seo-claude skills/geo-compare | compares AI engine visibility across pages |
+| geo-content | builder | — | sickn33/agentic-awesome-skills local seo/geo-content; zubair-trabzada/geo-seo-claude skills/geo-content | shapes content so AI answer engines cite it |
+| geo-crawlers | reviewer | — | sickn33/agentic-awesome-skills local seo/geo-crawlers; zubair-trabzada/geo-seo-claude skills/geo-crawlers | checks whether AI crawlers can reach key content |
+| geo-llmstxt | builder | — | sickn33/agentic-awesome-skills local seo/geo-llmstxt; zubair-trabzada/geo-seo-claude skills/geo-llmstxt | builds or checks llms.txt for AI crawler access |
+| geo-platform-optimizer | builder | — | sickn33/agentic-awesome-skills local seo/geo-platform-optimizer; zubair-trabzada/geo-seo-claude skills/geo-platform-optimizer | optimizes content for a named AI platform |
+| geo-report | builder | — | sickn33/agentic-awesome-skills local seo/geo-report; zubair-trabzada/geo-seo-claude skills/geo-report | writes a report on AI answer-engine visibility |
 | gmb-optimization-helper | builder | — | sickn33/agentic-awesome-skills local seo/gmb-optimization-helper | improves a Google Business Profile listing |
 | guest-posting-opportunity-finder | builder | — | sickn33/agentic-awesome-skills backlink & link-building/guest-posting-opportunity-finder | finds sites that accept guest posts and ranks the fit |
 | heading-analyzer | reviewer | — | sickn33/agentic-awesome-skills on-page optimization/heading-analyzer | checks heading structure and wording on a page |
@@ -483,6 +519,22 @@ No source yet.
 | compliance-tracking | aide | — | anthropics/knowledge-work-plugins operations/skills/compliance-tracking | which compliance requirements apply tracked, with how ready the evidence is for an audit |
 | people-report | scribe | — | anthropics/knowledge-work-plugins human-resources/skills/people-report | headcount, attrition and representation read off the people data, for leadership |
 | policy-lookup | aide | — | anthropics/knowledge-work-plugins human-resources/skills/policy-lookup | a company policy found and explained in plain words |
+| blog-analyze | reviewer | — | AgriciDaniel/claude-blog skills/blog-analyze | scores one post on content, search, experience, technical and AI-citation readiness |
+| blog-audit | reviewer | — | AgriciDaniel/claude-blog skills/blog-audit | a whole blog's health: scores, orphan pages, competing posts and stale content |
+| blog-brief | builder | — | AgriciDaniel/claude-blog skills/blog-brief | a brief for one planned post: terms, intent, competitors' gaps and section plan |
+| blog-cannibalization | reviewer | — | AgriciDaniel/claude-blog skills/blog-cannibalization | finds posts that compete with each other for the same search terms |
+| blog-cluster | builder | — | AgriciDaniel/claude-blog skills/blog-cluster | plans and builds topic clusters around a hub page |
+| blog-decay | reviewer | — | AgriciDaniel/claude-blog skills/blog-decay | flags posts whose clicks or impressions fell, with a hint on what to do |
+| blog-discourse | aide | — | AgriciDaniel/claude-blog skills/blog-discourse | what people are saying about a topic now, gathered from public conversation |
+| blog-geo | reviewer | — | AgriciDaniel/claude-blog skills/blog-geo | audits one post for being quoted by AI answers |
+| blog-locale-audit | reviewer | — | AgriciDaniel/claude-blog skills/blog-locale-audit | audits a set of translated posts for parity, hreflang and stale wording |
+| blog-schema | builder | — | AgriciDaniel/claude-blog skills/blog-schema | writes and checks a post's structured data |
+| blog-seo-check | reviewer | — | AgriciDaniel/claude-blog skills/blog-seo-check | a pass or fail search checklist over a written post |
+| blog-taxonomy | builder | — | AgriciDaniel/claude-blog skills/blog-taxonomy | suggests tags and categories, and audits a site's taxonomy |
+| geo-proposal | builder | — | zubair-trabzada/geo-seo-claude skills/geo-proposal | a client-ready service proposal built from an audit |
+| geo-report-pdf | builder | — | zubair-trabzada/geo-seo-claude skills/geo-report-pdf | a styled PDF of an audit report, from its Markdown |
+| geo-schema | builder | — | zubair-trabzada/geo-seo-claude skills/geo-schema | finds, checks and writes structured data for AI discoverability |
+| geo-technical | reviewer | — | zubair-trabzada/geo-seo-claude skills/geo-technical | technical search audit with the AI crawler checks added |
 
 ### 13-2000 Financial Specialists
 
@@ -1924,6 +1976,7 @@ No source yet.
 | metrics-review | reviewer | — | anthropics/knowledge-work-plugins product-management/skills/metrics-review | a product's numbers read for trend and anomaly, with what to do next |
 | roadmap-update | builder | — | anthropics/knowledge-work-plugins product-management/skills/roadmap-update | a product roadmap reprioritised, with what moved to make room |
 | sprint-planning | builder | — | anthropics/knowledge-work-plugins product-management/skills/sprint-planning | a sprint scoped to the team's real capacity, with its goal |
+| geo-update | builder | — | zubair-trabzada/geo-seo-claude skills/geo-update | brings an installed AI-search skill set up to the library's release |
 
 ### 15-2000 Mathematical Science Occupations
 
@@ -2272,6 +2325,7 @@ No source yet.
 | design-taste-frontend | builder | — | Leonxlnx/taste-skill skills/taste-skill | a company website built to one system, with real photographs and product UI, checked in a real browser at four widths until no fixable failure is left |
 | ui-ux-pro-max | builder | — | nextlevelbuilder/ui-ux-pro-max-skill | picks a product's style, palette, font pairing and UX rules from searchable tables, kept on the machine |
 | design-md | builder | — | VoltAgent/awesome-design-md (the DESIGN.md format, Google Stitch's) | writes a project's DESIGN.md, one plain file of its colours, type, components and layout rules that the builder builds to |
+| blog-chart | builder | — | AgriciDaniel/claude-blog skills/blog-chart | draws inline charts from a post's research data |
 
 ### 27-2000 Entertainers and Performers, Sports and Related Workers
 
@@ -2351,6 +2405,15 @@ No source yet.
 | redteam-report-template | builder | — | sickn33/agentic-awesome-skills security/redteam-report-template | the client-facing format for a red-team deliverable |
 | report-writing | builder | — | sickn33/agentic-awesome-skills security/report-writing; anthropics/knowledge-work-plugins operations/skills/status-report | bug-bounty report writing for HackerOne, Bugcrowd, Intigriti and Immunefi |
 | runbook-creation | builder | — | sickn33/agentic-awesome-skills security/runbook-creation; anthropics/knowledge-work-plugins operations/skills/runbook | writes operational runbooks and standard operating procedures, with troubleshooting and recovery guides |
+| blog-factcheck | reviewer | — | AgriciDaniel/claude-blog skills/blog-factcheck | checks a post's claims against the sources it cites |
+| blog-localize | builder | — | AgriciDaniel/claude-blog skills/blog-localize | adapts a translated post to one market's examples, tone and law |
+| blog-outline | builder | — | AgriciDaniel/claude-blog skills/blog-outline | an outline built from the search results' gaps, heading by heading |
+| blog-persona | builder | — | AgriciDaniel/claude-blog skills/blog-persona | writing personas with tone, readability and vocabulary targets |
+| blog-repurpose | builder | — | AgriciDaniel/claude-blog skills/blog-repurpose | one post turned into draft text for other channels |
+| blog-rewrite | builder | — | AgriciDaniel/claude-blog skills/blog-rewrite | rewrites an existing post for search rankings and AI citations |
+| blog-style | builder | — | AgriciDaniel/claude-blog skills/blog-style | measures how someone writes and turns it into a voice profile |
+| blog-translate | builder | — | AgriciDaniel/claude-blog skills/blog-translate | translates posts into other languages with the markup and data kept |
+| blog-write | builder | — | AgriciDaniel/claude-blog skills/blog-write | writes a new post for search rankings and AI citations |
 
 ### 27-4000 Media and Communication Equipment Workers
 
@@ -2760,9 +2823,9 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2227 (5 built, 2222 not) |
+| rows | 2290 (5 built, 2285 not) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
-| sources assessed | 24 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md; 2026-11-20) |
+| sources assessed | 28 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude; 2026-11-20) |
 
 Which rows are built, and in what order, follows his word and the
 Blueprints being built; the registry only says what exists and what does not.
