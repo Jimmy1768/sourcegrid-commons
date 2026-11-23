@@ -643,32 +643,32 @@ No source yet.
 | api-design | builder | — | cbrock84/headcount plugins/technology/skills/api-design | designs interfaces that survive their consumers |
 | branch-and-worktree-workflow | builder | — | cbrock84/headcount plugins/technology/skills/branch-and-worktree-workflow | isolates work in its own branch or worktree and integrates cleanly |
 | chief-technology-officer | aide | — | cbrock84/headcount plugins/technology/skills/chief-technology-officer | owns architecture, delivery, infrastructure and data platform |
-| cloud-infrastructure | builder | — | cbrock84/headcount plugins/technology/skills/cloud-infrastructure | designs and runs cloud infrastructure as code with isolation and cost in view |
-| code-review | reviewer | — | cbrock84/headcount plugins/technology/skills/code-review; anthropics/knowledge-work-plugins engineering/skills/code-review | reviews a change for correctness, design and risk, and answers feedback |
+| cloud-infrastructure | builder | — | cbrock84/headcount plugins/technology/skills/cloud-infrastructure; alirezarezvani/claude-skills engineering-team/skills/aws-solution-architect; alirezarezvani/claude-skills engineering-team/skills/azure-cloud-architect; alirezarezvani/claude-skills engineering-team/skills/gcp-cloud-architect | designs and runs cloud infrastructure as code with isolation and cost in view |
+| code-review | reviewer | — | cbrock84/headcount plugins/technology/skills/code-review; anthropics/knowledge-work-plugins engineering/skills/code-review; alirezarezvani/claude-skills engineering-team/skills/code-reviewer | reviews a change for correctness, design and risk, and answers feedback |
 | completion-verification | reviewer | — | cbrock84/headcount plugins/technology/skills/completion-verification | verifies work is complete by running its checks and reading the output |
 | data-migration | builder | — | cbrock84/headcount plugins/technology/skills/data-migration | moves data between systems without loss or corruption |
 | implementation-planning | aide | — | cbrock84/headcount plugins/technology/skills/implementation-planning | turns a spec into an executable plan and drives it through review |
 | observability-and-reliability | builder | — | cbrock84/headcount plugins/technology/skills/observability-and-reliability | makes systems debuggable with instrumenting and honest alerting |
 | parallel-agent-delivery | builder | — | cbrock84/headcount plugins/technology/skills/parallel-agent-delivery | splits work across agents with disjoint surfaces that merge cleanly |
-| prompt-optimizer | builder | — | cbrock84/headcount plugins/technology/skills/prompt-optimizer | turns rough intent into reliable prompts by fixing inconsistency |
+| prompt-optimizer | builder | — | cbrock84/headcount plugins/technology/skills/prompt-optimizer; alirezarezvani/claude-skills engineering-team/skills/senior-prompt-engineer | turns rough intent into reliable prompts by fixing inconsistency |
 | release-and-deployment | builder | — | cbrock84/headcount plugins/technology/skills/release-and-deployment | ships changes with pipelines, flags, rollback and database steps |
 | skill-authoring | builder | — | cbrock84/headcount plugins/technology/skills/skill-authoring; anthropics/skills skills/skill-creator | writes agent skills that trigger at the right moments |
-| solution-architecture | aide | — | cbrock84/headcount plugins/technology/skills/solution-architecture | designs system boundaries and records why the trade-offs hold |
+| solution-architecture | aide | — | cbrock84/headcount plugins/technology/skills/solution-architecture; alirezarezvani/claude-skills engineering-team/skills/senior-architect | designs system boundaries and records why the trade-offs hold |
 | solution-exploration | aide | — | cbrock84/headcount plugins/technology/skills/solution-exploration | explores the problem and its approaches before code is written |
 | systematic-debugging | builder | — | cbrock84/headcount plugins/technology/skills/systematic-debugging | finds the root cause before proposing a fix |
 | technical-debt-management | aide | — | cbrock84/headcount plugins/technology/skills/technical-debt-management | makes debt visible, quantified and decidable in business terms |
-| test-driven-development | builder | — | cbrock84/headcount plugins/technology/skills/test-driven-development | writes the failing test first, then the smallest passing code |
+| test-driven-development | builder | — | cbrock84/headcount plugins/technology/skills/test-driven-development; alirezarezvani/claude-skills engineering-team/skills/tdd-guide | writes the failing test first, then the smallest passing code |
 | access-and-identity | reviewer | — | cbrock84/headcount plugins/security/skills/access-and-identity; mukul975/Anthropic-Cybersecurity-Skills skills/performing-service-account-audit | audits who can reach what, from authentication to credentials |
 | chief-information-security-officer | aide | — | cbrock84/headcount plugins/security/skills/chief-information-security-officer | owns the security posture and the authority to stop work at risk |
 | data-protection-and-encryption | reviewer | — | cbrock84/headcount plugins/security/skills/data-protection-and-encryption; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-gdpr-data-protection-controls; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-aes-encryption-for-data-at-rest | reviews how data is classified, encrypted in transit and at rest |
 | detection-and-monitoring | builder | — | cbrock84/headcount plugins/security/skills/detection-and-monitoring; mukul975/Anthropic-Cybersecurity-Skills skills/analyzing-linux-audit-logs-for-intrusion | builds logging and detections that notice an attack in progress |
-| incident-response | builder | — | cbrock84/headcount plugins/security/skills/incident-response; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-ot-incident-response-playbook; anthropics/knowledge-work-plugins engineering/skills/incident-response | runs a security incident from triage through closure and review |
+| incident-response | builder | — | cbrock84/headcount plugins/security/skills/incident-response; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-ot-incident-response-playbook; anthropics/knowledge-work-plugins engineering/skills/incident-response; alirezarezvani/claude-skills engineering-team/skills/incident-response | runs a security incident from triage through closure and review |
 | security-architecture-review | reviewer | — | cbrock84/headcount plugins/security/skills/security-architecture-review | reviews a design for security before it ships |
-| threat-modeling | reviewer | — | cbrock84/headcount plugins/security/skills/threat-modeling; mukul975/Anthropic-Cybersecurity-Skills skills/performing-threat-modeling-with-owasp-threat-dragon | finds the assets, entry points and trust boundaries worth attacking |
+| threat-modeling | reviewer | — | cbrock84/headcount plugins/security/skills/threat-modeling; mukul975/Anthropic-Cybersecurity-Skills skills/performing-threat-modeling-with-owasp-threat-dragon; alirezarezvani/claude-skills engineering-team/skills/senior-security | finds the assets, entry points and trust boundaries worth attacking |
 | vulnerability-management | reviewer | — | cbrock84/headcount plugins/security/skills/vulnerability-management; mukul975/Anthropic-Cybersecurity-Skills skills/performing-ot-vulnerability-assessment-with-claroty | tracks weaknesses from discovery to confirmed fix by exploitability |
 | backup-and-recovery | builder | — | cbrock84/headcount plugins/it-operations/skills/backup-and-recovery | protects and proves restores with coverage, retention and tests |
 | chief-information-officer | aide | — | cbrock84/headcount plugins/it-operations/skills/chief-information-officer | runs the technology the company works on, its quality and spend |
-| cloud-administration | builder | — | cbrock84/headcount plugins/it-operations/skills/cloud-administration | administers tenants, the SaaS estate and who owns each app |
+| cloud-administration | builder | — | cbrock84/headcount plugins/it-operations/skills/cloud-administration; alirezarezvani/claude-skills engineering-team/skills/ms365-tenant-manager | administers tenants, the SaaS estate and who owns each app |
 | collaboration-platform-administration | builder | — | cbrock84/headcount plugins/it-operations/skills/collaboration-platform-administration | administers email, chat, meeting and file platforms with mail authentication |
 | endpoint-management | builder | — | cbrock84/headcount plugins/it-operations/skills/endpoint-management | manages devices through enrollment, patching and lost-device handling |
 | identity-lifecycle-administration | builder | — | cbrock84/headcount plugins/it-operations/skills/identity-lifecycle-administration | runs joiner, mover and leaver provisioning to full deprovisioning |
@@ -689,7 +689,7 @@ No source yet.
 | ai-ml-governance | reviewer | — | cbrock84/headcount plugins/data-analytics/skills/ai-ml-governance | governs models in production with intended use, evaluation, monitoring and oversight |
 | business-intelligence | builder | — | cbrock84/headcount plugins/data-analytics/skills/business-intelligence | builds reporting and self-serve analytics people actually use |
 | chief-data-officer | aide | — | cbrock84/headcount plugins/data-analytics/skills/chief-data-officer | owns data as an asset: governance, quality, warehouse and model oversight |
-| data-engineering | builder | — | cbrock84/headcount plugins/data-analytics/skills/data-engineering | builds and runs reliable data pipelines |
+| data-engineering | builder | — | cbrock84/headcount plugins/data-analytics/skills/data-engineering; alirezarezvani/claude-skills engineering-team/skills/senior-data-engineer; alirezarezvani/claude-skills engineering-team/snowflake-development/skills/snowflake-development | builds and runs reliable data pipelines |
 | data-governance | reviewer | — | cbrock84/headcount plugins/data-analytics/skills/data-governance | sets ownership, definitions, quality, access and lineage for data |
 | accessibility | builder | — | affaan-m/ECC skills/accessibility | software made usable by people with disabilities, held to standards |
 | agent-eval | builder | — | affaan-m/ECC skills/agent-eval | builds and runs the measurements that show how an agent performs |
@@ -706,7 +706,7 @@ No source yet.
 | api-connector-builder | builder | — | affaan-m/ECC skills/api-connector-builder | connectors that talk to an outside API |
 | architecture-decision-records | builder | — | affaan-m/ECC skills/architecture-decision-records | keeps the records of why a design was chosen |
 | automation-audit-ops | reviewer | — | affaan-m/ECC skills/automation-audit-ops | audits running automations for safety, cost and effect |
-| backend-patterns | builder | — | affaan-m/ECC skills/backend-patterns | the shared patterns a back end is built on |
+| backend-patterns | builder | — | affaan-m/ECC skills/backend-patterns; alirezarezvani/claude-skills engineering-team/skills/senior-backend | the shared patterns a back end is built on |
 | benchmark-methodology | aide | — | affaan-m/ECC skills/benchmark-methodology | the method of a fair benchmark, before it is run |
 | benchmark-optimization-loop | builder | — | affaan-m/ECC skills/benchmark-optimization-loop | turns benchmark runs into a loop that improves the system |
 | benchmark | builder | — | affaan-m/ECC skills/benchmark | measures a system against a fixed yardstick |
@@ -762,7 +762,7 @@ No source yet.
 | fastapi-patterns | builder | — | affaan-m/ECC skills/fastapi-patterns | the patterns a FastAPI service is built on |
 | flox-environments | builder | — | affaan-m/ECC skills/flox-environments | Flox environments, reproducible as built |
 | foundation-models-on-device | builder | — | affaan-m/ECC skills/foundation-models-on-device | foundation models run on the device itself |
-| frontend-a11y | builder | — | affaan-m/ECC skills/frontend-a11y | the front end made accessible |
+| frontend-a11y | builder | — | affaan-m/ECC skills/frontend-a11y; alirezarezvani/claude-skills engineering-team/a11y-audit/skills/a11y-audit | the front end made accessible |
 | frontend-patterns | builder | — | affaan-m/ECC skills/frontend-patterns | the patterns a front end is built on |
 | fsharp-testing | builder | — | affaan-m/ECC skills/fsharp-testing | tests for F# code, written and run |
 | generating-python-installer | builder | — | affaan-m/ECC skills/generating-python-installer | a Python app turned into an installer |
@@ -770,7 +770,7 @@ No source yet.
 | github-ops | builder | — | affaan-m/ECC skills/github-ops | GitHub repos and workflows operated |
 | golang-patterns | builder | — | affaan-m/ECC skills/golang-patterns | the patterns Go code is built on |
 | golang-testing | builder | — | affaan-m/ECC skills/golang-testing | tests for Go code, written and run |
-| google-workspace-ops | builder | — | affaan-m/ECC skills/google-workspace-ops | Google Workspace administered |
+| google-workspace-ops | builder | — | affaan-m/ECC skills/google-workspace-ops; alirezarezvani/claude-skills engineering-team/google-workspace-cli/skills/google-workspace-cli | Google Workspace administered |
 | growth-log | builder | — | affaan-m/ECC skills/growth-log | the growth log kept and read back |
 | healthcare-cdss-patterns | builder | — | affaan-m/ECC skills/healthcare-cdss-patterns | clinical decision support built to its patterns |
 | healthcare-emr-patterns | builder | — | affaan-m/ECC skills/healthcare-emr-patterns | electronic medical records built to their patterns |
@@ -848,7 +848,7 @@ No source yet.
 | react-native-patterns | builder | — | affaan-m/ECC skills/react-native-patterns | the patterns React Native apps are built on |
 | react-patterns | builder | — | affaan-m/ECC skills/react-patterns | the patterns React is built on |
 | react-performance | builder | — | affaan-m/ECC skills/react-performance | React kept fast where renders are costly |
-| react-testing | builder | — | affaan-m/ECC skills/react-testing | tests for React code, written and run |
+| react-testing | builder | — | affaan-m/ECC skills/react-testing; alirezarezvani/claude-skills engineering-team/skills/senior-qa | tests for React code, written and run |
 | recsys-pipeline-architect | builder | — | affaan-m/ECC skills/recsys-pipeline-architect | recommendation pipelines architected end to end |
 | recursive-decision-ledger | builder | — | affaan-m/ECC skills/recursive-decision-ledger | decisions kept in a ledger that reads itself |
 | redis-patterns | builder | — | affaan-m/ECC skills/redis-patterns | the patterns Redis is run under |
@@ -1045,7 +1045,7 @@ No source yet.
 | object-storage | builder | — | sickn33/agentic-awesome-skills | runs object storage |
 | observability-and-instrumentation | builder | — | sickn33/agentic-awesome-skills | instruments and observes systems |
 | performance-tuning | builder | — | sickn33/agentic-awesome-skills | tunes performance |
-| platform-engineering | builder | — | sickn33/agentic-awesome-skills | builds and runs the internal platform |
+| platform-engineering | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/skills/senior-devops | builds and runs the internal platform |
 | postgresql-devsec | builder | — | sickn33/agentic-awesome-skills | runs PostgreSQL with development security |
 | postmortem-writing | builder | — | sickn33/agentic-awesome-skills; mukul975/Anthropic-Cybersecurity-Skills skills/conducting-post-incident-lessons-learned | writes incident postmortems |
 | production-runtime-certification | reviewer | — | sickn33/agentic-awesome-skills | certifies production runtime readiness |
@@ -1091,7 +1091,7 @@ No source yet.
 | nodejs-backend-patterns | builder | — | sickn33/agentic-awesome-skills | the patterns a Node.js backend is built on |
 | nosql-expert | builder | — | sickn33/agentic-awesome-skills | NoSQL databases chosen, modelled and run |
 | openapi-spec-generation | builder | — | sickn33/agentic-awesome-skills | generates an OpenAPI specification from a live API |
-| payment-integration | builder | — | sickn33/agentic-awesome-skills | integrates payment providers into a product |
+| payment-integration | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/skills/stripe-integration-expert | integrates payment providers into a product |
 | saas-multi-tenant | builder | — | sickn33/agentic-awesome-skills | a SaaS product built for many tenants with isolation and pricing |
 | spark-optimization | builder | — | sickn33/agentic-awesome-skills | optimizes Spark jobs and clusters |
 | sql-optimization-patterns | builder | — | sickn33/agentic-awesome-skills | the patterns SQL queries are optimized under |
@@ -1139,15 +1139,15 @@ No source yet.
 | linux-troubleshooting | builder | — | sickn33/agentic-awesome-skills | Linux performance and system faults diagnosed |
 | postgresql-optimization | builder | — | sickn33/agentic-awesome-skills | query tuning, indexing and performance analysis |
 | rag-implementation | builder | — | sickn33/agentic-awesome-skills | retrieval-augmented generation, from embedding choice to retrieval |
-| react-nextjs-development | builder | — | sickn33/agentic-awesome-skills | React and Next.js apps with the app router and server components |
+| react-nextjs-development | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/skills/senior-frontend | React and Next.js apps with the app router and server components |
 | terraform-infrastructure | builder | — | sickn33/agentic-awesome-skills | infrastructure as code with reusable modules |
 | web-security-testing | builder | — | sickn33/agentic-awesome-skills; mukul975/Anthropic-Cybersecurity-Skills skills/performing-web-application-penetration-test | web application security testing across the OWASP Top 10 classes |
 | dos-verify-done-claims | reviewer | — | sickn33/agentic-awesome-skills | a done claim verified against ground truth before it is accepted |
 | pre-ship-gate | reviewer | — | sickn33/agentic-awesome-skills | the silent failure modes checked before a deploy |
 | browser-automation | builder | — | sickn33/agentic-awesome-skills | reliable browser checks from observed UI state, semantic locators and bounded waits |
-| e2e-testing-patterns | builder | — | sickn33/agentic-awesome-skills | end-to-end suites built fast and maintainable |
-| playwright-skill | builder | — | sickn33/agentic-awesome-skills; anthropics/skills skills/webapp-testing | Playwright browser automation, screenshots and login flows |
-| ab-testing | builder | — | sickn33/agentic-awesome-skills | an A/B test or growth experiment planned, designed and implemented |
+| e2e-testing-patterns | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/generate | end-to-end suites built fast and maintainable |
+| playwright-skill | builder | — | sickn33/agentic-awesome-skills; anthropics/skills skills/webapp-testing; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/fix; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/pw-init; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/pw-review; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/report | Playwright browser automation, screenshots and login flows |
+| ab-testing | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/skills/senior-data-scientist | an A/B test or growth experiment planned, designed and implemented |
 | agentic-test-audit | reviewer | — | sickn33/agentic-awesome-skills | a test suite audited for mutants, order dependence, flakiness and slowness |
 | agentic-verify | builder | — | sickn33/agentic-awesome-skills | a change proved caught by tests, tests written until it is |
 | bats-testing-patterns | builder | — | sickn33/agentic-awesome-skills | shell scripts tested with the Bash Automated Testing System |
@@ -1208,7 +1208,7 @@ No source yet.
 | code-polish | builder | — | sickn33/agentic-awesome-skills | comments and small untidiness cleaned without changing behaviour |
 | code-refactoring-context-restore | builder | — | sickn33/agentic-awesome-skills | interrupted work resumed from a handoff and the checkout |
 | code-refactoring-tech-debt | builder | — | sickn33/agentic-awesome-skills | technical debt found, sized and prioritised from real code |
-| code-review-and-quality | reviewer | — | sickn33/agentic-awesome-skills | a multi-axis review before a change is merged |
+| code-review-and-quality | reviewer | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/skills/adversarial-reviewer; alirezarezvani/claude-skills engineering-team/skills/named-persona-adversarial-review | a multi-axis review before a change is merged |
 | code-simplification | builder | — | sickn33/agentic-awesome-skills | code made simpler without changing what it does |
 | codebase-cleanup-deps-audit | reviewer | — | sickn33/agentic-awesome-skills | dependencies checked for vulnerabilities and licences |
 | cross-platform-contract-propagation-audit | reviewer | — | sickn33/agentic-awesome-skills | whether a contract reaches every layer that must carry it |
@@ -1226,7 +1226,7 @@ No source yet.
 | error-debugging-multi-agent-review | reviewer | — | sickn33/agentic-awesome-skills | a diff reviewed from several viewpoints at once |
 | error-detective | builder | — | sickn33/agentic-awesome-skills | error patterns and stack traces hunted across logs and code |
 | error-handling-patterns | builder | — | sickn33/agentic-awesome-skills | failures handled as part of the design |
-| framework-migration-code-migrate | builder | — | sickn33/agentic-awesome-skills | code moved from one framework to another |
+| framework-migration-code-migrate | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/migrate | code moved from one framework to another |
 | git-commit-message | builder | — | sickn33/agentic-awesome-skills | a commit message in the conventional shape |
 | go-concurrency-patterns | builder | — | sickn33/agentic-awesome-skills | goroutines, channels and context used well |
 | go-rust-reverse | builder | — | sickn33/agentic-awesome-skills | stripped Go and Rust binaries taken apart |
@@ -1312,11 +1312,11 @@ No source yet.
 | goal-instruction-writer | builder | — | sickn33/agentic-awesome-skills | Previews, drafts, refines and audits durable agent goals, with acceptance evidence, drift controls and proportional checks. |
 | agent-creator | builder | — | sickn33/agentic-awesome-skills | Creates custom AI subagents with a proper plugin structure, a generated persona and companion routing skills. |
 | computer-use-agents | builder | — | sickn33/agentic-awesome-skills | Builds agents that use a computer as a person does: viewing the screen, moving the cursor and clicking. |
-| agent-memory | builder | — | sickn33/agentic-awesome-skills | A hybrid memory system giving AI agents persistent, searchable knowledge. |
+| agent-memory | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/self-improving-agent/skills/remember; alirezarezvani/claude-skills engineering-team/self-improving-agent/skills/memory-review; alirezarezvani/claude-skills engineering-team/self-improving-agent/skills/promote | A hybrid memory system giving AI agents persistent, searchable knowledge. |
 | prompt-engineering | builder | — | sickn33/agentic-awesome-skills | Prompt engineering patterns, practices and optimisation techniques, and when each of them applies. |
 | tool-design | builder | — | sickn33/agentic-awesome-skills | Builds tools agents can use well, including the reduction patterns that keep a tool set small. |
 | llm-structured-output | builder | — | sickn33/agentic-awesome-skills | Gets reliable JSON, enums and typed objects out of a model through response formats, tool use and schema constraints. |
-| llm-security | builder | — | sickn33/agentic-awesome-skills | Assesses LLM applications and AI agents for prompt injection, tool abuse and retrieval exposure. |
+| llm-security | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/skills/ai-security | Assesses LLM applications and AI agents for prompt injection, tool abuse and retrieval exposure. |
 | llm-app-patterns | builder | — | sickn33/agentic-awesome-skills | Architecture and integration sketches for LLM applications, with explicit retrieval, tool, privacy and verification choices. |
 | embedding-strategies | builder | — | sickn33/agentic-awesome-skills | How to choose and tune embedding models for a vector search application. |
 | vector-index-tuning | builder | — | sickn33/agentic-awesome-skills | Tunes a vector index for latency, recall and memory, from its parameters to the choice of index. |
@@ -1414,7 +1414,7 @@ No source yet.
 | hunt-captcha-bypass | reviewer | — | sickn33/agentic-awesome-skills security/hunt-captcha-bypass | hunts CAPTCHA bypass |
 | hunt-cicd | reviewer | — | sickn33/agentic-awesome-skills security/hunt-cicd; mukul975/Anthropic-Cybersecurity-Skills skills/detecting-supply-chain-attacks-in-ci-cd | hunts CI/CD pipeline vulnerabilities |
 | hunt-clickjacking | reviewer | — | sickn33/agentic-awesome-skills security/hunt-clickjacking; mukul975/Anthropic-Cybersecurity-Skills skills/performing-clickjacking-attack-test | hunts clickjacking |
-| hunt-cloud-misconfig | reviewer | — | sickn33/agentic-awesome-skills security/hunt-cloud-misconfig | hunts cloud and infrastructure misconfiguration |
+| hunt-cloud-misconfig | reviewer | — | sickn33/agentic-awesome-skills security/hunt-cloud-misconfig; alirezarezvani/claude-skills engineering-team/skills/cloud-security | hunts cloud and infrastructure misconfiguration |
 | hunt-cors | reviewer | — | sickn33/agentic-awesome-skills security/hunt-cors; mukul975/Anthropic-Cybersecurity-Skills skills/testing-cors-misconfiguration | hunts CORS misconfiguration |
 | hunt-csrf | reviewer | — | sickn33/agentic-awesome-skills security/hunt-csrf; mukul975/Anthropic-Cybersecurity-Skills skills/performing-csrf-attack-simulation | hunts CSRF vulnerabilities |
 | hunt-deserialization | reviewer | — | sickn33/agentic-awesome-skills security/hunt-deserialization; mukul975/Anthropic-Cybersecurity-Skills skills/exploiting-insecure-deserialization | hunts insecure deserialization |
@@ -1483,7 +1483,7 @@ No source yet.
 | osint-methodology | builder | — | sickn33/agentic-awesome-skills security/osint-methodology; mukul975/Anthropic-Cybersecurity-Skills skills/performing-open-source-intelligence-gathering | OSINT method for external red-team operations and authorised attack-surface assessment |
 | ot-ics | reviewer | — | sickn33/agentic-awesome-skills security/ot-ics | an authorised OT and ICS security assessment covering Purdue-model zoning review and PLC and SCADA exposure |
 | patch-diff-exploit | builder | — | sickn33/agentic-awesome-skills security/patch-diff-exploit | finds vulnerability fixes in vendor patches, diffs binaries across versions and builds N-day proofs of concept |
-| penetration-testing | builder | — | sickn33/agentic-awesome-skills security/penetration-testing; mukul975/Anthropic-Cybersecurity-Skills skills/exploiting-vulnerabilities-with-metasploit-framework; mukul975/Anthropic-Cybersecurity-Skills skills/performing-ssrf-vulnerability-exploitation; mukul975/Anthropic-Cybersecurity-Skills skills/conducting-network-penetration-test | basic penetration testing and security assessment |
+| penetration-testing | builder | — | sickn33/agentic-awesome-skills security/penetration-testing; mukul975/Anthropic-Cybersecurity-Skills skills/exploiting-vulnerabilities-with-metasploit-framework; mukul975/Anthropic-Cybersecurity-Skills skills/performing-ssrf-vulnerability-exploitation; mukul975/Anthropic-Cybersecurity-Skills skills/conducting-network-penetration-test; alirezarezvani/claude-skills engineering-team/skills/security-pen-testing | basic penetration testing and security assessment |
 | pentest-checklist | builder | — | sickn33/agentic-awesome-skills security/pentest-checklist; mukul975/Anthropic-Cybersecurity-Skills skills/executing-red-team-engagement-planning | a checklist for planning, running and following up a penetration test |
 | permission-manager | builder | — | sickn33/agentic-awesome-skills security/permission-manager | manages opencode permissions: reviews always-allow lists and suggests safe read-only commands |
 | policy-as-code | builder | — | sickn33/agentic-awesome-skills security/policy-as-code; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-policy-as-code-with-open-policy-agent | implements policy as code with OPA, Sentinel and Kyverno, and automates enforcement in CI/CD |
@@ -1493,14 +1493,14 @@ No source yet.
 | protocol-reverse | builder | — | sickn33/agentic-awesome-skills security/protocol-reverse | authorised reverse engineering of custom binary protocols, Protobuf and gRPC schemas and WebSocket frames |
 | pwn-chain | builder | — | sickn33/agentic-awesome-skills security/pwn-chain; mukul975/Anthropic-Cybersecurity-Skills skills/performing-binary-exploitation-analysis | goes from reverse engineering to a working exploit: stack, heap and kernel pwn workflows with pwntools |
 | recon-scope-triage | reviewer | — | sickn33/agentic-awesome-skills security/recon-scope-triage | triages reconnaissance and attack-surface output for ownership before anything is tested |
-| red-team-tactics | builder | — | sickn33/agentic-awesome-skills security/red-team-tactics | red-team tactics from MITRE ATT&CK: attack phases, detection evasion and reporting |
+| red-team-tactics | builder | — | sickn33/agentic-awesome-skills security/red-team-tactics; alirezarezvani/claude-skills engineering-team/skills/red-team | red-team tactics from MITRE ATT&CK: attack phases, detection evasion and reporting |
 | redteam-mindset | builder | — | sickn33/agentic-awesome-skills security/redteam-mindset | red-team operator discipline |
 | reverse-engineer | builder | — | sickn33/agentic-awesome-skills security/reverse-engineer | binary analysis, disassembly, decompilation and software analysis |
 | sast-configuration | builder | — | sickn33/agentic-awesome-skills security/sast-configuration; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-semgrep-for-custom-sast-rules | sets up static application security testing tools and writes their custom rules |
 | sast-scanning | reviewer | — | sickn33/agentic-awesome-skills security/sast-scanning; mukul975/Anthropic-Cybersecurity-Skills skills/integrating-sast-into-github-actions-pipeline | static application security testing with Semgrep, CodeQL and SonarQube |
 | sbom-supply-chain | builder | — | sickn33/agentic-awesome-skills security/sbom-supply-chain; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-supply-chain-security-with-in-toto | generates, signs and verifies SBOMs and provenance attestations to secure the software supply chain |
 | secrets-management | builder | — | sickn33/agentic-awesome-skills security/secrets-management; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-secrets-management-with-vault | secure secrets management for CI/CD pipelines with Vault, AWS Secrets Manager and other tools |
-| security-and-hardening | builder | — | sickn33/agentic-awesome-skills security/security-and-hardening | hardens code against vulnerabilities in user input, authentication and data storage |
+| security-and-hardening | builder | — | sickn33/agentic-awesome-skills security/security-and-hardening; alirezarezvani/claude-skills engineering-team/skills/senior-secops | hardens code against vulnerabilities in user input, authentication and data storage |
 | security-auditor | reviewer | — | sickn33/agentic-awesome-skills security/security-auditor; mukul975/Anthropic-Cybersecurity-Skills skills/performing-soc2-type2-audit-preparation; mukul975/Anthropic-Cybersecurity-Skills skills/achieving-cmmc-level-2-compliance | security audit across DevSecOps, cybersecurity and compliance frameworks |
 | security-automation | builder | — | sickn33/agentic-awesome-skills security/security-automation; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-patch-management-workflow | automates security workflows and remediation: security pipelines and automated compliance checks |
 | sharp-edges | reviewer | — | sickn33/agentic-awesome-skills security/sharp-edges | reviews misuse-prone security APIs, configuration defaults and cryptographic interfaces |
@@ -1515,7 +1515,7 @@ No source yet.
 | supply-chain-attack-response | builder | — | sickn33/agentic-awesome-skills security/supply-chain-attack-response; mukul975/Anthropic-Cybersecurity-Skills skills/hunting-for-supply-chain-compromise | detects, responds to and prevents software supply-chain attacks on package registries and container images |
 | supply-chain-security | builder | — | sickn33/agentic-awesome-skills security/supply-chain-security; mukul975/Anthropic-Cybersecurity-Skills skills/analyzing-sbom-for-supply-chain-vulnerabilities; mukul975/Anthropic-Cybersecurity-Skills skills/verifying-build-provenance-with-slsa-sigstore | supply-chain security assessment: SBOM generation, SCA scanning and CI/CD pipeline review |
 | thick-client | reviewer | — | sickn33/agentic-awesome-skills security/thick-client; mukul975/Anthropic-Cybersecurity-Skills skills/performing-thick-client-application-penetration-test | authorised security testing of desktop thick clients: local storage, update channels, IPC and traffic interception |
-| threat-hunting | builder | — | sickn33/agentic-awesome-skills security/threat-hunting; mukul975/Anthropic-Cybersecurity-Skills skills/building-threat-hunt-hypothesis-framework | blue-team threat hunting: detection engineering with Sigma and YARA, and SIEM query design |
+| threat-hunting | builder | — | sickn33/agentic-awesome-skills security/threat-hunting; mukul975/Anthropic-Cybersecurity-Skills skills/building-threat-hunt-hypothesis-framework; alirezarezvani/claude-skills engineering-team/skills/threat-detection | blue-team threat hunting: detection engineering with Sigma and YARA, and SIEM query design |
 | threat-intelligence | builder | — | sickn33/agentic-awesome-skills security/threat-intelligence; mukul975/Anthropic-Cybersecurity-Skills skills/automating-ioc-enrichment | authorised OSINT and cyber threat intelligence: enriching IOCs, campaigns, impersonation and scams |
 | threat-mitigation-mapping | builder | — | sickn33/agentic-awesome-skills security/threat-mitigation-mapping; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-threat-modeling-with-mitre-attack; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-mitre-attack-coverage-mapping | maps identified threats to the controls and mitigations that answer them |
 | top-web-vulnerabilities | builder | — | sickn33/agentic-awesome-skills security/top-web-vulnerabilities | an overlapping reference of common web-application vulnerability patterns |
@@ -1977,6 +1977,17 @@ No source yet.
 | roadmap-update | builder | — | anthropics/knowledge-work-plugins product-management/skills/roadmap-update | a product roadmap reprioritised, with what moved to make room |
 | sprint-planning | builder | — | anthropics/knowledge-work-plugins product-management/skills/sprint-planning | a sprint scoped to the team's real capacity, with its goal |
 | geo-update | builder | — | zubair-trabzada/geo-seo-claude skills/geo-update | brings an installed AI-search skill set up to the library's release |
+| test-coverage-audit | reviewer | — | alirezarezvani/claude-skills engineering-team/playwright-pro/skills/coverage | finds the pages, flows and branches no test covers and reports the gaps |
+| skill-extraction | builder | — | alirezarezvani/claude-skills engineering-team/self-improving-agent/skills/extract | turns a fix that keeps recurring into a reusable skill with its references |
+| email-template-system | builder | — | alirezarezvani/claude-skills engineering-team/skills/email-template-builder | builds transactional email templates with preview, dark mode and deliverability in view |
+| embedded-iot-mentor | aide | — | alirezarezvani/claude-skills engineering-team/skills/embedded-iot-mentor | picks the board, chip and toolchain for an embedded build before parts are bought |
+| epic-design | builder | — | alirezarezvani/claude-skills engineering-team/skills/epic-design | plans a cinematic landing page, scroll-driven and parallax, before it is coded |
+| incident-commander | builder | — | alirezarezvani/claude-skills engineering-team/skills/incident-commander | declares a production incident, sets its severity and runs its timeline and review |
+| red-green-proof | reviewer | — | alirezarezvani/claude-skills engineering-team/skills/red-green-proof | proves a suspected bug with a test that fails before the fix and passes after |
+| senior-computer-vision | builder | — | alirezarezvani/claude-skills engineering-team/skills/senior-computer-vision | trains, tunes and deploys detection and segmentation models |
+| fullstack-scaffolding | builder | — | alirezarezvani/claude-skills engineering-team/skills/senior-fullstack | picks a stack, scaffolds the app and scores the code it starts from |
+| ml-model-deployment | builder | — | alirezarezvani/claude-skills engineering-team/skills/senior-ml-engineer | puts a model or a model-backed feature into production with drift and cost in view |
+| tech-stack-evaluator | aide | — | alirezarezvani/claude-skills engineering-team/skills/tech-stack-evaluator | weighs two stacks on cost, ecosystem and migration risk before one is chosen |
 
 ### 15-2000 Mathematical Science Occupations
 
@@ -2823,9 +2834,9 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2290 (5 built, 2285 not) |
+| rows | 2301 (5 built, 2296 not) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
-| sources assessed | 28 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude; 2026-11-20) |
+| sources assessed | 29 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills; 2026-11-20) |
 
 Which rows are built, and in what order, follows his word and the
 Blueprints being built; the registry only says what exists and what does not.
