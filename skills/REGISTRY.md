@@ -344,7 +344,7 @@ No source yet.
 | inventory-demand-planning | aide | — | affaan-m/ECC skills/inventory-demand-planning | what will be needed and when, planned against demand |
 | lead-intelligence | aide | — | affaan-m/ECC skills/lead-intelligence | leads known before the call: who they are and what they want |
 | logistics-exception-management | builder | — | affaan-m/ECC skills/logistics-exception-management | shipments gone wrong found, fixed and watched |
-| market-research | aide | — | affaan-m/ECC skills/market-research; anthropics/knowledge-work-plugins product-management/skills/synthesize-research | a market read honestly: who buys, who sells and why |
+| market-research | aide | — | affaan-m/ECC skills/market-research; anthropics/knowledge-work-plugins product-management/skills/synthesize-research; alirezarezvani/claude-skills research-ops/skills/market-research | a market read honestly: who buys, who sells and why |
 | production-scheduling | builder | — | affaan-m/ECC skills/production-scheduling | production laid out so machines and people meet their dates |
 | quality-nonconformance | reviewer | — | affaan-m/ECC skills/quality-nonconformance | work that fell short of quality found, named and traced to its cause |
 | returns-reverse-logistics | builder | — | affaan-m/ECC skills/returns-reverse-logistics | returns moved backward through the chain without losing value |
@@ -544,15 +544,15 @@ No source yet.
 | cyber-audit | reviewer | — | sickn33/agentic-awesome-skills security/cyber-audit | read-only exposure checks for security advisories, written up as a structured local audit report |
 | fedramp-compliance | builder | — | sickn33/agentic-awesome-skills security/fedramp-compliance | implements FedRAMP requirements for federal cloud services with NIST 800-53 controls and continuous monitoring |
 | fsi-compliance-checker | reviewer | — | sickn33/agentic-awesome-skills security/fsi-compliance-checker | maps code, architecture and infrastructure changes to control IDs in PCI-DSS v4.0.1 and MAS TRM |
-| gdpr-compliance | builder | — | sickn33/agentic-awesome-skills security/gdpr-compliance | implements GDPR data-protection requirements with consent management and data-subject rights |
+| gdpr-compliance | builder | — | sickn33/agentic-awesome-skills security/gdpr-compliance; alirezarezvani/claude-skills ra-qm-team/skills/gdpr-dsgvo-expert | implements GDPR data-protection requirements with consent management and data-subject rights |
 | gdpr-data-handling | builder | — | sickn33/agentic-awesome-skills security/gdpr-data-handling | a practical guide to GDPR-oriented data-processing design, consent management and privacy controls |
-| iso27001-compliance | builder | — | sickn33/agentic-awesome-skills security/iso27001-compliance | implements an ISO 27001 information security management system with ISMS controls and risk management |
+| iso27001-compliance | builder | — | sickn33/agentic-awesome-skills security/iso27001-compliance; alirezarezvani/claude-skills ra-qm-team/skills/information-security-manager-iso27001 | implements an ISO 27001 information security management system with ISMS controls and risk management |
 | launch-check | reviewer | — | sickn33/agentic-awesome-skills security/launch-check | a bounded pre-launch audit of a live URL for AI-built apps: exposed secret keys and open Supabase or Firebase tables |
 | pci-compliance | reviewer | — | sickn33/agentic-awesome-skills security/pci-compliance | reviews payment data flows and engineering control evidence for a scoped PCI assessment |
 | privacy-by-design | builder | — | sickn33/agentic-awesome-skills security/privacy-by-design | builds privacy protection into an app from the start when it collects user data |
 | security-compliance-compliance-check | reviewer | — | sickn33/agentic-awesome-skills security/security-compliance-compliance-check | checks a system against the regulatory requirements that govern it |
 | security-requirement-extraction | builder | — | sickn33/agentic-awesome-skills security/security-requirement-extraction | derives security requirements from threat models and business context |
-| soc2-compliance | builder | — | sickn33/agentic-awesome-skills security/soc2-compliance | implements SOC 2 Trust Services Criteria: security, availability and processing-integrity controls |
+| soc2-compliance | builder | — | sickn33/agentic-awesome-skills security/soc2-compliance; alirezarezvani/claude-skills ra-qm-team/skills/soc2-compliance | implements SOC 2 Trust Services Criteria: security, availability and processing-integrity controls |
 | supply-chain-risk-auditor | reviewer | — | sickn33/agentic-awesome-skills security/supply-chain-risk-auditor | identifies dependencies at heightened risk of exploitation or takeover |
 | brand-style | scribe | — | anthropics/knowledge-work-plugins small-business/skills/brand-style | a brand's look and voice held once, so every page and document follows it |
 | business-pulse | scribe | — | anthropics/knowledge-work-plugins small-business/skills/business-pulse | one page of cash, sales, pipeline and customers for an owner |
@@ -569,7 +569,7 @@ No source yet.
 | renewal-radar | aide | — | anthropics/knowledge-work-plugins sales/skills/renewal-radar | the renewals coming up, with their timing, risk and room to grow |
 | report-builder | builder | — | anthropics/knowledge-work-plugins small-business/skills/report-builder | a plain-English description of a recurring report turned into a report that runs |
 | seo-ai-visibility | reviewer | — | anthropics/knowledge-work-plugins small-business/skills/seo-ai-visibility | how a business is found in search and in AI answers, and what to fix |
-| compliance-tracking | aide | — | anthropics/knowledge-work-plugins operations/skills/compliance-tracking | which compliance requirements apply tracked, with how ready the evidence is for an audit |
+| compliance-tracking | aide | — | anthropics/knowledge-work-plugins operations/skills/compliance-tracking; alirezarezvani/claude-skills compliance-os/skills/compliance-readiness | which compliance requirements apply tracked, with how ready the evidence is for an audit |
 | people-report | scribe | — | anthropics/knowledge-work-plugins human-resources/skills/people-report | headcount, attrition and representation read off the people data, for leadership |
 | policy-lookup | aide | — | anthropics/knowledge-work-plugins human-resources/skills/policy-lookup | a company policy found and explained in plain words |
 | blog-analyze | reviewer | — | AgriciDaniel/claude-blog skills/blog-analyze | scores one post on content, search, experience, technical and AI-citation readiness |
@@ -593,6 +593,13 @@ No source yet.
 | confluence-expert | builder | — | alirezarezvani/claude-skills project-management/skills/confluence-expert | structures a Confluence space: its page tree, permissions, templates and content audit |
 | team-communications | scribe | — | alirezarezvani/claude-skills project-management/skills/team-communications | writes internal updates — status, FAQ, incident and leadership notes — for their audience |
 | site-architecture | builder | — | alirezarezvani/claude-skills marketing-skill/skills/site-architecture | URL structure, navigation, internal links and hub pages, read from the sitemap and link graph |
+| cmmc-readiness | reviewer | — | alirezarezvani/claude-skills ra-qm-team/cmmc-readiness/skills/cmmc-readiness | prepares a defense supplier for CMMC Level 2 and checks its SPRS score against NIST 800-171 |
+| eu-ai-act-specialist | reviewer | — | alirezarezvani/claude-skills ra-qm-team/compliance-team-eu-ai-act/skills/eu-ai-act-specialist | sorts an AI system into its EU AI Act risk tier and its duties by role |
+| iso42001-specialist | reviewer | — | alirezarezvani/claude-skills ra-qm-team/compliance-team-iso42001/skills/iso42001-specialist | checks an AI management system against ISO 42001's clauses, risk register and controls |
+| cra-readiness | reviewer | — | alirezarezvani/claude-skills ra-qm-team/cra-readiness/skills/cra-readiness | says whether the EU Cyber Resilience Act applies and what it demands before a sale |
+| dora-readiness | reviewer | — | alirezarezvani/claude-skills ra-qm-team/dora-readiness/skills/dora-readiness | readies a financial firm for EU DORA's resilience and incident-reporting duties |
+| nis2-readiness | reviewer | — | alirezarezvani/claude-skills ra-qm-team/nis2-readiness/skills/nis2-readiness | readies an essential-services firm to report and respond under NIS2 |
+| isms-audit-expert | reviewer | — | alirezarezvani/claude-skills ra-qm-team/skills/isms-audit-expert | plans and runs ISO 27001 internal and surveillance audits, nonconformities and all |
 
 ### 13-2000 Financial Specialists
 
@@ -684,6 +691,7 @@ No source yet.
 | journal-entry | scribe | — | anthropics/knowledge-work-plugins finance/skills/journal-entry | journal entries with their debits, credits and supporting detail, ready to post |
 | variance-analysis | builder | — | anthropics/knowledge-work-plugins finance/skills/variance-analysis | a variance broken into its drivers and told as a story, with a waterfall |
 | passive-deal-screener | reviewer | — | alirezarezvani/claude-skills finance/skills/passive-deal-screener | screens a private deal offered to a passive investor, fees and all |
+| research-finance | builder | — | alirezarezvani/claude-skills research-ops/skills/research-finance | builds an R&D programme's budget and tracks burn against its milestones |
 
 ## 15-0000 Computer and Mathematical Occupations
 
@@ -1425,7 +1433,7 @@ No source yet.
 | release-checklist | reviewer | — | Donchitos/Claude-Code-Game-Studios skills/release-checklist | the pre-release checks: the build, certification, store metadata, launch readiness |
 | gdd-authoring | builder | — | Donchitos/Claude-Code-Game-Studios skills/design-system | one system's design document written section by section, its dependencies cross-referenced |
 | 007 | reviewer | — | sickn33/agentic-awesome-skills security/007 | security audit, hardening and threat modeling with STRIDE and PASTA, red- and blue-team work, OWASP checks and code review |
-| access-review | reviewer | — | sickn33/agentic-awesome-skills security/access-review; mukul975/Anthropic-Cybersecurity-Skills skills/performing-access-review-and-certification; mukul975/Anthropic-Cybersecurity-Skills skills/performing-entitlement-review-with-sailpoint-iiq | runs periodic access reviews and certifications, with access governance and recertification workflows |
+| access-review | reviewer | — | sickn33/agentic-awesome-skills security/access-review; mukul975/Anthropic-Cybersecurity-Skills skills/performing-access-review-and-certification; mukul975/Anthropic-Cybersecurity-Skills skills/performing-entitlement-review-with-sailpoint-iiq; alirezarezvani/claude-skills ra-qm-team/access-lifecycle/skills/access-lifecycle | runs periodic access reviews and certifications, with access governance and recertification workflows |
 | active-directory-attacks | reviewer | — | sickn33/agentic-awesome-skills security/active-directory-attacks; mukul975/Anthropic-Cybersecurity-Skills skills/performing-active-directory-vulnerability-assessment; mukul975/Anthropic-Cybersecurity-Skills skills/executing-active-directory-attack-simulation; mukul975/Anthropic-Cybersecurity-Skills skills/analyzing-active-directory-acl-abuse | assesses Active Directory attack paths through scoped configuration review and controlled lab validation |
 | ai-agent-security | builder | — | sickn33/agentic-awesome-skills security/ai-agent-security; mukul975/Anthropic-Cybersecurity-Skills skills/securing-agentic-ai-tool-invocation | secures AI agents against prompt injection, tool abuse and data exfiltration with defence in depth |
 | ai-coding-agent-guardrails | builder | — | sickn33/agentic-awesome-skills security/ai-coding-agent-guardrails; alirezarezvani/claude-skills engineering/security-guidance/skills/security-guidance | secures AI coding agents with permission boundaries and secret protection |
@@ -2118,6 +2126,12 @@ No source yet.
 | strict-api | reviewer | — | alirezarezvani/claude-skills engineering/strict-api | demands proof that every method, import and variable exists before it is used |
 | workflow-builder | builder | — | alirezarezvani/claude-skills engineering/workflow-builder/skills/workflow-builder | writes workflow scripts for fan-out, pipeline, loop and judge panels |
 | write-a-skill | builder | — | alirezarezvani/claude-skills engineering/write-a-skill/skills/write-a-skill | creates a new skill with its structure, disclosure and bundled files |
+| grade-iterate | reviewer | — | alirezarezvani/claude-skills agent-launcher/skills/grade-iterate | grades a launched agent against a rubric and improves what the grade shows |
+| agent-interview | aide | — | alirezarezvani/claude-skills agent-launcher/skills/interview | scopes one agent idea into a build sheet before any of it is launched |
+| run-without-you | builder | — | alirezarezvani/claude-skills agent-launcher/skills/run-without-you | puts a graded agent on a schedule, an event trigger or on demand |
+| stage-launch | builder | — | alirezarezvani/claude-skills agent-launcher/skills/stage-launch | validates a finished build sheet and launches the agent from it |
+| wrap-up | scribe | — | alirezarezvani/claude-skills agent-launcher/skills/wrap-up | closes out a launched agent and lists what its owner now runs |
+| agent-decision-receipts | scribe | — | alirezarezvani/claude-skills ra-qm-team/skills/agent-decision-receipts | keeps a signed, tamper-evident receipt for each side-effecting action an agent takes |
 
 ### 15-2000 Mathematical Science Occupations
 
@@ -2196,15 +2210,22 @@ No source yet.
 | Skill | role | status | source | what it is |
 | --- | --- | --- | --- | --- |
 | viboscope | reviewer | — | sickn33/agentic-awesome-skills collaboration/viboscope | weighs whether two people would work or get along well together, only with their agreement |
-| deep-research-framework | builder | — | sickn33/agentic-awesome-skills research/deep-research-framework | lays out a research report around a question, ranked source tiers and cross-checks |
-| dsh-deepread | reviewer | — | sickn33/agentic-awesome-skills research/dsh-deepread | reads a paper, article or book closely, tying each claim to evidence and drawing a map of it |
+| deep-research-framework | builder | — | sickn33/agentic-awesome-skills research/deep-research-framework; alirezarezvani/claude-skills research/meta-research/skills/meta-research | lays out a research report around a question, ranked source tiers and cross-checks |
+| dsh-deepread | reviewer | — | sickn33/agentic-awesome-skills research/dsh-deepread; alirezarezvani/claude-skills research/deepread | reads a paper, article or book closely, tying each claim to evidence and drawing a map of it |
 | efficient-web-research | reviewer | — | sickn33/agentic-awesome-skills research/efficient-web-research | reads web pages economically so research does not use up the context window |
 | fact-check-x-complete | reviewer | — | sickn33/agentic-awesome-skills research/fact-check-x-complete | tests a claim against the original sources behind it |
 | ii-commons | builder | — | sickn33/agentic-awesome-skills research/ii-commons | runs repeatable searches over scholarly and policy collections |
-| last30days | builder | — | sickn33/agentic-awesome-skills research/last30days; mvanhorn/last30days-skill skills/last30days | collects what people said about a topic over the past month and writes a briefing |
+| last30days | builder | — | sickn33/agentic-awesome-skills research/last30days; mvanhorn/last30days-skill skills/last30days; alirezarezvani/claude-skills research/pulse/skills/pulse | collects what people said about a topic over the past month and writes a briefing |
 | multi-source-search | builder | — | sickn33/agentic-awesome-skills research/multi-source-search | compares results from several web sources and records them in an evidence table |
 | research-prompt | aide | — | sickn33/agentic-awesome-skills research/research-prompt | sharpens a fuzzy research need into one exact brief |
 | survey-generator | builder | — | sickn33/agentic-awesome-skills research/survey-generator | writes a survey of a field in which every claim points to a source |
+| clinical-research | builder | — | alirezarezvani/claude-skills research-ops/skills/clinical-research | designs a prospective clinical study: endpoints, sample size and feasibility |
+| interview-mapper | aide | — | alirezarezvani/claude-skills research-ops/skills/interview-mapper | codes one interview transcript into findings that keep their verbatim quotes |
+| product-research | aide | — | alirezarezvani/claude-skills research-ops/skills/product-research | picks the user-research method, sizes the study and turns coded notes into insights |
+| dossier | aide | — | alirezarezvani/claude-skills research/dossier/skills/dossier | preps a diligence or meeting brief on one company or person, testing a stated hypothesis |
+| grants | aide | — | alirezarezvani/claude-skills research/grants/skills/grants | maps a research idea to the NIH institutes, mechanisms and open calls that fit it |
+| litreview | builder | — | alirezarezvani/claude-skills research/litreview/skills/litreview | plans a literature review's search and writes it with its sources |
+| syllabus | builder | — | alirezarezvani/claude-skills research/syllabus/skills/syllabus | finds recent peer-reviewed readings for the topics a course outline lists |
 
 ### 19-4000 Life, Physical, and Social Science Technicians
 
@@ -2253,6 +2274,7 @@ No source yet.
 | brief | scribe | — | anthropics/knowledge-work-plugins legal/skills/brief | a legal briefing of the day's items, or of one topic |
 | legal-response | scribe | — | anthropics/knowledge-work-plugins legal/skills/legal-response | a reply to a common legal request, with the cases that must not be templated flagged |
 | triage-nda | triager | — | anthropics/knowledge-work-plugins legal/skills/triage-nda | an incoming NDA sorted into standard approval, counsel review or full review |
+| patent | builder | — | alirezarezvani/claude-skills research/patent/skills/patent | searches prior art and maps a patent landscape for one stated use case |
 
 ### 23-2000 Legal Support Workers
 
@@ -2615,6 +2637,16 @@ No source yet.
 | tcm-constitution-analyzer | reviewer | — | sickn33/agentic-awesome-skills health/tcm-constitution-analyzer | judges a person's traditional-medicine body type and offers daily-life tips |
 | travel-health-analyzer | reviewer | — | sickn33/agentic-awesome-skills health/travel-health-analyzer | assesses the health dangers of a destination and what to pack or arrange |
 | weightloss-analyzer | reviewer | — | sickn33/agentic-awesome-skills health/weightloss-analyzer | goes over weight logs for the pace of loss and the balance of energy |
+| medical-device-software | reviewer | — | alirezarezvani/claude-skills ra-qm-team/medical-device-software/skills/medical-device-software | sorts device software into its IEC 62304 safety class and says what that class needs |
+| capa-officer | reviewer | — | alirezarezvani/claude-skills ra-qm-team/skills/capa-officer | runs a corrective action from root cause through its effectiveness check |
+| fda-consultant-specialist | reviewer | — | alirezarezvani/claude-skills ra-qm-team/skills/fda-consultant-specialist | works an FDA device route: 510(k), De Novo or PMA, and QMSR duties |
+| mdr-745-specialist | reviewer | — | alirezarezvani/claude-skills ra-qm-team/skills/mdr-745-specialist | classifies a device under EU MDR and readies its technical file and post-market duties |
+| qms-audit-expert | reviewer | — | alirezarezvani/claude-skills ra-qm-team/skills/qms-audit-expert | plans and runs ISO 13485 internal audits and classifies their findings |
+| quality-documentation-manager | scribe | — | alirezarezvani/claude-skills ra-qm-team/skills/quality-documentation-manager | controls QMS documents: numbering, versioning, change control and e-signatures |
+| quality-manager-qmr | reviewer | — | alirezarezvani/claude-skills ra-qm-team/skills/quality-manager-qmr | runs the management review, quality objectives and cost of quality a QMR owes |
+| quality-manager-qms-iso13485 | builder | — | alirezarezvani/claude-skills ra-qm-team/skills/quality-manager-qms-iso13485 | builds and keeps an ISO 13485 quality management system through its audits |
+| regulatory-affairs-head | aide | — | alirezarezvani/claude-skills ra-qm-team/skills/regulatory-affairs-head | plans device market access across the FDA and MDR routes and answers agency findings |
+| risk-management-specialist | reviewer | — | alirezarezvani/claude-skills ra-qm-team/skills/risk-management-specialist | runs ISO 14971 device risk management: hazards, FMEA and residual risk |
 
 ## 31-0000 Healthcare Support Occupations
 
@@ -2994,7 +3026,7 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2461 (5 built, 2456 not) |
+| rows | 2493 (5 built, 2488 not) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
 | sources assessed | 35 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills, cathrynlavery/diagram-design, coreyhaines31/marketingskills, blader/humanizer, charlie947/social-media-skills, mvanhorn/last30days-skill, wondelai/skills; 2026-11-20) |
 
