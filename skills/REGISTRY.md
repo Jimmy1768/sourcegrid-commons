@@ -101,10 +101,31 @@ above.
 | agent-hierarchy | builder | — | cbrock84/headcount plugins/executive/skills/agent-hierarchy | splits a repo's agents by write surface and pairs each producer with a checker |
 | ai-research-analyst | aide | — | cbrock84/headcount plugins/executive/skills/ai-research-analyst | cited executive research on markets, competitors and trends |
 | business-growth-consultant | aide | — | cbrock84/headcount plugins/executive/skills/business-growth-consultant | finds the one constraint holding growth and the best moves against it |
-| ceo-advisor | aide | — | cbrock84/headcount plugins/executive/skills/ceo-advisor | stresses a decision against its assumptions and the case against it |
+| ceo-advisor | aide | — | cbrock84/headcount plugins/executive/skills/ceo-advisor; alirezarezvani/claude-skills c-level-advisor/skills/ceo-advisor | stresses a decision against its assumptions and the case against it |
 | chief-executive | aide | — | cbrock84/headcount plugins/executive/skills/chief-executive | sets direction and makes the calls no one else can |
 | fundraising-and-investor-relations | builder | — | cbrock84/headcount plugins/executive/skills/fundraising-and-investor-relations | raises capital and keeps investors informed afterward |
 | saas-idea-validator | reviewer | — | cbrock84/headcount plugins/executive/skills/saas-idea-validator | checks a software idea against problem, market and economics and gives a verdict |
+| arquiteto-de-empresa | aide | — | alirezarezvani/claude-skills c-level-advisor/arquiteto-de-empresa/skills/arquiteto-de-empresa | writes a whole company down as version-controlled documents an agent can read |
+| chief-ai-officer-advisor | aide | — | alirezarezvani/claude-skills c-level-advisor/chief-ai-officer-advisor/skills/chief-ai-officer-advisor | weighs AI build, buy or fine-tune, and the rules that now apply to it |
+| board-deck-builder | builder | — | alirezarezvani/claude-skills c-level-advisor/skills/board-deck-builder | builds the board or investor deck from every executive's view |
+| brief | scribe | — | alirezarezvani/claude-skills c-level-agents/skills/brief | frames a strategic question as one page: options, assumptions, what success is |
+| boardroom | builder | — | alirezarezvani/claude-skills c-level-agents/skills/boardroom | runs a structured deliberation across the executives and writes the memo |
+| challenge | reviewer | — | alirezarezvani/claude-skills c-level-advisor/executive-mentor/skills/challenge | assumes a plan failed and works back to what broke it |
+| company-os | builder | — | alirezarezvani/claude-skills c-level-advisor/skills/company-os | sets how the company runs: its operating system, scorecard and meeting rhythm |
+| cs-onboard | builder | — | alirezarezvani/claude-skills c-level-advisor/skills/cs-onboard | interviews the founder and writes the company context the advisors work from |
+| decision-logger | scribe | — | alirezarezvani/claude-skills c-level-advisor/skills/decision-logger | keeps decisions and their follow-ups apart from the talk around them |
+| execute | builder | — | alirezarezvani/claude-skills c-level-agents/skills/execute | turns an approved decision into a 90-day plan with owners and milestones |
+| founder-coach | aide | — | alirezarezvani/claude-skills c-level-advisor/skills/founder-coach | works the founder's own bottleneck: delegating, energy, the move to running the company |
+| freeze | reviewer | — | alirezarezvani/claude-skills c-level-agents/skills/freeze | holds an irreversible decision under a cooling-off period |
+| hard-call | aide | — | alirezarezvani/claude-skills c-level-advisor/executive-mentor/skills/hard-call | works a decision where every option costs something |
+| internal-narrative | scribe | — | alirezarezvani/claude-skills c-level-advisor/skills/internal-narrative | keeps one company story across every audience and flags where it drifts |
+| intl-expansion | aide | — | alirezarezvani/claude-skills c-level-advisor/skills/intl-expansion | picks a country, an entry mode and the local rules for going there |
+| ma-playbook | aide | — | alirezarezvani/claude-skills c-level-advisor/skills/ma-playbook | runs a purchase or a sale from diligence through to integration |
+| org-health-diagnostic | reviewer | — | alirezarezvani/claude-skills c-level-advisor/skills/org-health-diagnostic | scores the whole company's health before a board review |
+| postmortem | reviewer | — | alirezarezvani/claude-skills c-level-advisor/executive-mentor/skills/postmortem | traces a failed launch, quarter or hire to its cause, blamelessly, and records the change |
+| strategic-alignment | reviewer | — | alirezarezvani/claude-skills c-level-advisor/skills/strategic-alignment | finds where goals are orphaned and teams pull apart |
+| stress-test | reviewer | — | alirezarezvani/claude-skills c-level-advisor/executive-mentor/skills/stress-test | tests a plan's untested assumptions before it is bet on |
+| vpe-advisor | aide | — | alirezarezvani/claude-skills c-level-advisor/skills/vpe-advisor | engineering leadership: delivery speed, hiring order and team shape |
 
 ### 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers
 
@@ -113,7 +134,7 @@ above.
 | behavioral-marketing | aide | — | cbrock84/headcount plugins/marketing/skills/behavioral-marketing | uses how people actually choose to sharpen marketing decisions |
 | brand-voice | builder | — | cbrock84/headcount plugins/marketing/skills/brand-voice; anthropics/knowledge-work-plugins marketing/skills/brand-review; anthropics/knowledge-work-plugins partner-built/brand-voice/skills/brand-voice-enforcement | captures how a person or brand writes as reusable voice rules |
 | chief-content-officer | aide | — | cbrock84/headcount plugins/marketing/skills/chief-content-officer | runs content production, calendar and reuse from one place |
-| chief-marketing-officer | aide | — | cbrock84/headcount plugins/marketing/skills/chief-marketing-officer | owns brand, demand, content and communications |
+| chief-marketing-officer | aide | — | cbrock84/headcount plugins/marketing/skills/chief-marketing-officer; alirezarezvani/claude-skills c-level-advisor/skills/cmo-advisor | owns brand, demand, content and communications |
 | content-strategy | aide | — | cbrock84/headcount plugins/marketing/skills/content-strategy; anthropics/knowledge-work-plugins small-business/skills/content-strategy; alirezarezvani/claude-skills marketing-skill/skills/content-strategy; coreyhaines31/marketingskills skills/content-strategy | decides what content to make and ties it to a business outcome |
 | customer-research | aide | — | cbrock84/headcount plugins/marketing/skills/customer-research; anthropics/knowledge-work-plugins customer-support/skills/customer-research; alirezarezvani/claude-skills product-team/skills/ux-researcher-designer; coreyhaines31/marketingskills skills/customer-research | plans and reads interviews and surveys into findings |
 | events-and-field-marketing | builder | — | cbrock84/headcount plugins/marketing/skills/events-and-field-marketing; alirezarezvani/claude-skills marketing-skill/skills/webinar-marketing; coreyhaines31/marketingskills skills/events | runs conferences and field programs that produce pipeline |
@@ -183,7 +204,7 @@ above.
 | trust-calibrator | aide | — | sickn33/agentic-awesome-skills marketing/trust-calibrator | finds what trust is missing and how to show it |
 | viral-generator-builder | builder | — | sickn33/agentic-awesome-skills growth/viral-generator-builder | builds a loop that turns users into bringers |
 | account-tiering | reviewer | — | anthropics/knowledge-work-plugins sales/skills/account-tiering | accounts scored and tiered against fit and engagement, so time goes where it pays |
-| competitive-intelligence | aide | — | anthropics/knowledge-work-plugins sales/skills/competitive-intelligence; coreyhaines31/marketingskills skills/competitor-profiling | the play against a named competitor, and the patterns across won and lost deals |
+| competitive-intelligence | aide | — | anthropics/knowledge-work-plugins sales/skills/competitive-intelligence; coreyhaines31/marketingskills skills/competitor-profiling; alirezarezvani/claude-skills c-level-advisor/skills/competitive-intel | the play against a named competitor, and the patterns across won and lost deals |
 | customer-health | reviewer | — | anthropics/knowledge-work-plugins sales/skills/customer-health; alirezarezvani/claude-skills business-growth/skills/customer-success-manager | an account's health read from its engagement and risk signals, with the agenda for its review |
 | customer-voice | aide | — | anthropics/knowledge-work-plugins sales/skills/customer-voice | what customers actually say, in their own words, gathered across calls and mail |
 | forecast | scribe | — | anthropics/knowledge-work-plugins sales/skills/forecast; alirezarezvani/claude-skills commercial/skills/commercial-forecaster | the commit, best-case and pipeline story for a forecast call |
@@ -254,11 +275,11 @@ above.
 
 | Skill | role | status | source | what it is |
 | --- | --- | --- | --- | --- |
-| chief-product-officer | aide | — | cbrock84/headcount plugins/product/skills/chief-product-officer; alirezarezvani/claude-skills product-team/skills/product-strategist | owns what gets built and why, from strategy to the measure of success |
+| chief-product-officer | aide | — | cbrock84/headcount plugins/product/skills/chief-product-officer; alirezarezvani/claude-skills product-team/skills/product-strategist; alirezarezvani/claude-skills c-level-advisor/skills/cpo-advisor | owns what gets built and why, from strategy to the measure of success |
 | product-discovery | aide | — | cbrock84/headcount plugins/product/skills/product-discovery; anthropics/knowledge-work-plugins product-management/skills/product-brainstorming; alirezarezvani/claude-skills product-team/skills/product-discovery | finds whether a problem is real and a solution would work before building |
 | product-requirements | aide | — | cbrock84/headcount plugins/product/skills/product-requirements; anthropics/knowledge-work-plugins product-management/skills/write-spec | writes what is being built so a team can build it and know when done |
 | business-continuity | builder | — | sickn33/agentic-awesome-skills security/business-continuity | develops business-continuity plans and impact analysis, with BCP testing and communication procedures |
-| change-management | builder | — | sickn33/agentic-awesome-skills security/change-management; anthropics/knowledge-work-plugins operations/skills/change-request | implements change management with CAB reviews, change windows and rollback procedures |
+| change-management | builder | — | sickn33/agentic-awesome-skills security/change-management; anthropics/knowledge-work-plugins operations/skills/change-request; alirezarezvani/claude-skills c-level-advisor/skills/change-management | implements change management with CAB reviews, change windows and rollback procedures |
 | disaster-recovery | builder | — | sickn33/agentic-awesome-skills security/disaster-recovery | implements disaster-recovery strategies and runbooks, with RPO and RTO targets and failover procedures |
 | security-bluebook-builder | builder | — | sickn33/agentic-awesome-skills security/security-bluebook-builder | builds a minimal but real security policy for a sensitive app as one coherent Blue Book |
 | scrum-master | aide | — | alirezarezvani/claude-skills project-management/skills/scrum-master | forecasts a sprint's finish and scores its health from its own numbers |
@@ -278,10 +299,10 @@ No source yet.
 | market-entry | aide | — | cbrock84/headcount plugins/corporate-strategy/skills/market-entry | sizes a new market from the bottom up and tests the advantage before deciding to enter |
 | mergers-and-acquisitions | builder | — | cbrock84/headcount plugins/corporate-strategy/skills/mergers-and-acquisitions | runs a deal from thesis and screening through diligence to integration |
 | portfolio-strategy | aide | — | cbrock84/headcount plugins/corporate-strategy/skills/portfolio-strategy | decides what to fund, hold, harvest or exit across business lines on evidence |
-| scenario-planning | aide | — | cbrock84/headcount plugins/corporate-strategy/skills/scenario-planning | builds load-bearing scenarios with early-warning indicators under uncertainty |
+| scenario-planning | aide | — | cbrock84/headcount plugins/corporate-strategy/skills/scenario-planning; alirezarezvani/claude-skills c-level-advisor/skills/scenario-war-room | builds load-bearing scenarios with early-warning indicators under uncertainty |
 | strategic-alliances | builder | — | cbrock84/headcount plugins/corporate-strategy/skills/strategic-alliances | structures partnerships, channels and ventures that change what the business can do |
 | benefits-and-leave | builder | — | cbrock84/headcount plugins/people/skills/benefits-and-leave | designs and runs benefits and leave so they stay right and affordable |
-| chief-human-resources-officer | aide | — | cbrock84/headcount plugins/people/skills/chief-human-resources-officer | owns org design, hiring, performance, pay, development and employee relations |
+| chief-human-resources-officer | aide | — | cbrock84/headcount plugins/people/skills/chief-human-resources-officer; alirezarezvani/claude-skills c-level-advisor/skills/chro-advisor | owns org design, hiring, performance, pay, development and employee relations |
 | compensation-and-leveling | builder | — | cbrock84/headcount plugins/people/skills/compensation-and-leveling; anthropics/knowledge-work-plugins human-resources/skills/comp-analysis | builds levels, bands and pay equity so raises and promotions stay fair |
 | employee-relations | aide | — | cbrock84/headcount plugins/people/skills/employee-relations | handles grievances, complaints, investigations and separations properly |
 | employment-compliance | reviewer | — | cbrock84/headcount plugins/people/skills/employment-compliance | checks classification, overtime and hiring rules that carry real penalties |
@@ -294,16 +315,16 @@ No source yet.
 | workforce-planning | aide | — | cbrock84/headcount plugins/people/skills/workforce-planning | plans role demand, build-versus-buy and attrition against budget and needs |
 | business-continuity-and-resilience | builder | — | cbrock84/headcount plugins/operations/skills/business-continuity-and-resilience | plans impact, recovery objectives and exercises for operating through disruption |
 | capacity-and-demand-planning | aide | — | cbrock84/headcount plugins/operations/skills/capacity-and-demand-planning; anthropics/knowledge-work-plugins operations/skills/capacity-plan | matches capacity to expected demand and decides when to add |
-| chief-operating-officer | aide | — | cbrock84/headcount plugins/operations/skills/chief-operating-officer | owns how work gets done: process, programs, capacity, vendors and supply |
+| chief-operating-officer | aide | — | cbrock84/headcount plugins/operations/skills/chief-operating-officer; alirezarezvani/claude-skills c-level-advisor/skills/coo-advisor | owns how work gets done: process, programs, capacity, vendors and supply |
 | facilities-and-workplace | builder | — | cbrock84/headcount plugins/operations/skills/facilities-and-workplace | runs the physical and hybrid workplace, space, safety and office services |
 | incident-management | builder | — | cbrock84/headcount plugins/operations/skills/incident-management | runs an incident from declaration to closed actions with a named commander |
 | operating-cadence | builder | — | cbrock84/headcount plugins/operations/skills/operating-cadence | designs which reviews run when, what each decides and who owns its numbers |
-| process-design | builder | — | cbrock84/headcount plugins/operations/skills/process-design; anthropics/knowledge-work-plugins operations/skills/process-doc; anthropics/knowledge-work-plugins operations/skills/process-optimization | maps where work stalls, redesigns the flow and documents the process |
-| procurement-and-sourcing | builder | — | cbrock84/headcount plugins/operations/skills/procurement-and-sourcing | specifies need, runs competitive sourcing and negotiates before contracts |
+| process-design | builder | — | cbrock84/headcount plugins/operations/skills/process-design; anthropics/knowledge-work-plugins operations/skills/process-doc; anthropics/knowledge-work-plugins operations/skills/process-optimization; alirezarezvani/claude-skills business-operations/skills/process-mapper | maps where work stalls, redesigns the flow and documents the process |
+| procurement-and-sourcing | builder | — | cbrock84/headcount plugins/operations/skills/procurement-and-sourcing; alirezarezvani/claude-skills business-operations/skills/procurement-optimizer | specifies need, runs competitive sourcing and negotiates before contracts |
 | quality-management | builder | — | cbrock84/headcount plugins/operations/skills/quality-management | builds quality in with standards, early defect capture and root cause |
 | service-level-management | builder | — | cbrock84/headcount plugins/operations/skills/service-level-management | sets honest service targets and handles breaches |
 | supply-chain-and-logistics | builder | — | cbrock84/headcount plugins/operations/skills/supply-chain-and-logistics | manages sourcing, inventory, lead times and supply risk |
-| vendor-management | builder | — | cbrock84/headcount plugins/operations/skills/vendor-management; anthropics/knowledge-work-plugins operations/skills/vendor-review | selects, contracts and manages suppliers from need to exit |
+| vendor-management | builder | — | cbrock84/headcount plugins/operations/skills/vendor-management; anthropics/knowledge-work-plugins operations/skills/vendor-review; alirezarezvani/claude-skills business-operations/skills/vendor-management | selects, contracts and manages suppliers from need to exit |
 | benefits-realization | reviewer | — | cbrock84/headcount plugins/pmo/skills/benefits-realization | checks delivered projects against the value they were approved on |
 | change-and-adoption | builder | — | cbrock84/headcount plugins/pmo/skills/change-and-adoption | gets people to use what was delivered with stakeholders and training |
 | dependency-and-risk-management | aide | — | cbrock84/headcount plugins/pmo/skills/dependency-and-risk-management | identifies and sizes what could stop the work and escalates it |
@@ -356,17 +377,17 @@ No source yet.
 | alumni-re-hire-tracker | builder | — | sickn33/agentic-awesome-skills business/alumni-re-hire-tracker | tracks former staff and re-hire prospects |
 | announcement-board | builder | — | sickn33/agentic-awesome-skills business/announcement-board | runs an internal announcement board |
 | attendance | builder | — | sickn33/agentic-awesome-skills business/attendance | tracks attendance and time at work |
-| board-governance | builder | — | sickn33/agentic-awesome-skills business/board-governance | supports board meetings and governance records |
+| board-governance | builder | — | sickn33/agentic-awesome-skills business/board-governance; alirezarezvani/claude-skills c-level-advisor/executive-mentor/skills/board-prep | supports board meetings and governance records |
 | buddy-program-manager | builder | — | sickn33/agentic-awesome-skills business/buddy-program-manager | pairs new starters with buddies and tracks it |
 | business-analyst | aide | — | sickn33/agentic-awesome-skills business/business-analyst | turns business needs into clear requirements |
 | candidate-talent-pool | builder | — | sickn33/agentic-awesome-skills business/candidate-talent-pool | keeps a pool of candidates ready for openings |
-| capacity-workload-planner | aide | — | sickn33/agentic-awesome-skills business/capacity-workload-planner | plans team capacity against expected workload |
+| capacity-workload-planner | aide | — | sickn33/agentic-awesome-skills business/capacity-workload-planner; alirezarezvani/claude-skills business-operations/skills/capacity-planner | plans team capacity against expected workload |
 | code-of-conduct | builder | — | sickn33/agentic-awesome-skills business/code-of-conduct | drafts and maintains the code of conduct |
 | competency-matrix | builder | — | sickn33/agentic-awesome-skills business/competency-matrix | maps skills and levels across a team |
 | competitive-landscape | aide | — | sickn33/agentic-awesome-skills business/competitive-landscape; alirezarezvani/claude-skills product-team/skills/competitive-teardown | maps competitors and how they differ |
 | competitor-alternatives | builder | — | sickn33/agentic-awesome-skills business/competitor-alternatives; alirezarezvani/claude-skills marketing-skill/skills/competitor-alternatives; coreyhaines31/marketingskills skills/competitors | writes comparison and alternative pages for search |
 | course-upskilling-requests | builder | — | sickn33/agentic-awesome-skills business/course-upskilling-requests | handles course and upskilling requests |
-| culture-retention | builder | — | sickn33/agentic-awesome-skills business/culture-retention | runs culture and retention programs |
+| culture-retention | builder | — | sickn33/agentic-awesome-skills business/culture-retention; alirezarezvani/claude-skills c-level-advisor/skills/culture-architect | runs culture and retention programs |
 | disciplinary-pip-tracker | builder | — | sickn33/agentic-awesome-skills business/disciplinary-pip-tracker | tracks disciplinary cases and performance plans |
 | employee-suggestion-hub | builder | — | sickn33/agentic-awesome-skills business/employee-suggestion-hub | collects and routes staff suggestions |
 | gamification-engine | builder | — | sickn33/agentic-awesome-skills business/gamification-engine | adds points, levels and badges for staff |
@@ -578,20 +599,20 @@ No source yet.
 | Skill | role | status | source | what it is |
 | --- | --- | --- | --- | --- |
 | budgeting-and-forecasting | builder | — | cbrock84/headcount plugins/finance/skills/budgeting-and-forecasting | runs the annual budget, rolling forecast and the variance checks against actuals |
-| capital-allocation | aide | — | cbrock84/headcount plugins/finance/skills/capital-allocation | judges competing uses of limited capital with hurdle rates and payback |
+| capital-allocation | aide | — | cbrock84/headcount plugins/finance/skills/capital-allocation; alirezarezvani/claude-skills finance/business-investment-advisor/skills/business-investment-advisor | judges competing uses of limited capital with hurdle rates and payback |
 | capital-structure-and-covenants | aide | — | cbrock84/headcount plugins/finance/skills/capital-structure-and-covenants | decides debt versus equity and what that financing then requires |
-| chief-financial-officer | aide | — | cbrock84/headcount plugins/finance/skills/chief-financial-officer | owns planning, cash, unit economics and the numbers the business runs on |
+| chief-financial-officer | aide | — | cbrock84/headcount plugins/finance/skills/chief-financial-officer; alirezarezvani/claude-skills c-level-advisor/skills/cfo-advisor | owns planning, cash, unit economics and the numbers the business runs on |
 | cost-accounting | builder | — | cbrock84/headcount plugins/finance/skills/cost-accounting | says what something actually costs across fixed, variable and activity |
 | financial-modeling | builder | — | cbrock84/headcount plugins/finance/skills/financial-modeling | builds and stress-tests revenue, cost and driver models for decisions |
-| financial-reporting-and-close | builder | — | cbrock84/headcount plugins/finance/skills/financial-reporting-and-close; anthropics/knowledge-work-plugins finance/skills/financial-statements | runs the period-end close, reconciliations and reporting people read |
-| financial-statement-analysis | reviewer | — | cbrock84/headcount plugins/finance/skills/financial-statement-analysis | reads statements and says what changed and why, against period and budget |
+| financial-reporting-and-close | builder | — | cbrock84/headcount plugins/finance/skills/financial-reporting-and-close; anthropics/knowledge-work-plugins finance/skills/financial-statements; alirezarezvani/claude-skills finance/month-end-close/skills/month-end-close | runs the period-end close, reconciliations and reporting people read |
+| financial-statement-analysis | reviewer | — | cbrock84/headcount plugins/finance/skills/financial-statement-analysis; alirezarezvani/claude-skills finance/skills/financial-analyst | reads statements and says what changed and why, against period and budget |
 | internal-controls-and-audit | reviewer | — | cbrock84/headcount plugins/finance/skills/internal-controls-and-audit; anthropics/knowledge-work-plugins finance/skills/audit-support | designs and tests segregation, limits and evidence over financial reporting |
 | revenue-recognition | reviewer | — | cbrock84/headcount plugins/finance/skills/revenue-recognition | decides when and how revenue is recognized across contract terms |
 | tax | aide | — | cbrock84/headcount plugins/finance/skills/tax | works the tax obligations a growing business faces, from income to payroll |
 | treasury-and-liquidity | builder | — | cbrock84/headcount plugins/finance/skills/treasury-and-liquidity | manages cash, runway, working capital and currency exposure |
-| unit-economics | builder | — | cbrock84/headcount plugins/finance/skills/unit-economics | says whether the business makes money on each customer or unit |
+| unit-economics | builder | — | cbrock84/headcount plugins/finance/skills/unit-economics; alirezarezvani/claude-skills finance/skills/saas-metrics-coach | says whether the business makes money on each customer or unit |
 | trade-pipeline | builder | — | The-Swarm-Corporation/AutoHedge | a trading decision as separate steps with structured output between them: a thesis, its quantitative test, position sizing under a risk limit, then an order; execution is the step the Gate holds, never the agent |
-| fundamental-analysis | reviewer | — | TauricResearch/TradingAgents | reads a company's financials and performance and says what they support |
+| fundamental-analysis | reviewer | — | TauricResearch/TradingAgents; alirezarezvani/claude-skills finance/skills/stock-analysis | reads a company's financials and performance and says what they support |
 | technical-analysis | reviewer | — | TauricResearch/TradingAgents | reads price trends and indicators and says what they show |
 | news-analysis | reviewer | — | TauricResearch/TradingAgents | weighs news and market events and says what a decision should take in |
 | sentiment-analysis | reviewer | — | TauricResearch/TradingAgents | weighs the market's public mood from what people say and write |
@@ -662,6 +683,7 @@ No source yet.
 | tax-season-organizer | builder | — | anthropics/knowledge-work-plugins small-business/skills/tax-season-organizer | the quarterly estimate worked out, or the filing's papers assembled |
 | journal-entry | scribe | — | anthropics/knowledge-work-plugins finance/skills/journal-entry | journal entries with their debits, credits and supporting detail, ready to post |
 | variance-analysis | builder | — | anthropics/knowledge-work-plugins finance/skills/variance-analysis | a variance broken into its drivers and told as a story, with a waterfall |
+| passive-deal-screener | reviewer | — | alirezarezvani/claude-skills finance/skills/passive-deal-screener | screens a private deal offered to a passive investor, fees and all |
 
 ## 15-0000 Computer and Mathematical Occupations
 
@@ -679,7 +701,7 @@ No source yet.
 | ai-workflow-architect | builder | — | cbrock84/headcount plugins/technology/skills/ai-workflow-architect | designs automations and agent workflows for work worth automating |
 | api-design | builder | — | cbrock84/headcount plugins/technology/skills/api-design | designs interfaces that survive their consumers |
 | branch-and-worktree-workflow | builder | — | cbrock84/headcount plugins/technology/skills/branch-and-worktree-workflow | isolates work in its own branch or worktree and integrates cleanly |
-| chief-technology-officer | aide | — | cbrock84/headcount plugins/technology/skills/chief-technology-officer | owns architecture, delivery, infrastructure and data platform |
+| chief-technology-officer | aide | — | cbrock84/headcount plugins/technology/skills/chief-technology-officer; alirezarezvani/claude-skills c-level-advisor/skills/cto-advisor | owns architecture, delivery, infrastructure and data platform |
 | cloud-infrastructure | builder | — | cbrock84/headcount plugins/technology/skills/cloud-infrastructure; alirezarezvani/claude-skills engineering-team/skills/aws-solution-architect; alirezarezvani/claude-skills engineering-team/skills/azure-cloud-architect; alirezarezvani/claude-skills engineering-team/skills/gcp-cloud-architect | designs and runs cloud infrastructure as code with isolation and cost in view |
 | code-review | reviewer | — | cbrock84/headcount plugins/technology/skills/code-review; anthropics/knowledge-work-plugins engineering/skills/code-review; alirezarezvani/claude-skills engineering-team/skills/code-reviewer | reviews a change for correctness, design and risk, and answers feedback |
 | completion-verification | reviewer | — | cbrock84/headcount plugins/technology/skills/completion-verification | verifies work is complete by running its checks and reading the output |
@@ -696,7 +718,7 @@ No source yet.
 | technical-debt-management | aide | — | cbrock84/headcount plugins/technology/skills/technical-debt-management | makes debt visible, quantified and decidable in business terms |
 | test-driven-development | builder | — | cbrock84/headcount plugins/technology/skills/test-driven-development; alirezarezvani/claude-skills engineering-team/skills/tdd-guide | writes the failing test first, then the smallest passing code |
 | access-and-identity | reviewer | — | cbrock84/headcount plugins/security/skills/access-and-identity; mukul975/Anthropic-Cybersecurity-Skills skills/performing-service-account-audit | audits who can reach what, from authentication to credentials |
-| chief-information-security-officer | aide | — | cbrock84/headcount plugins/security/skills/chief-information-security-officer | owns the security posture and the authority to stop work at risk |
+| chief-information-security-officer | aide | — | cbrock84/headcount plugins/security/skills/chief-information-security-officer; alirezarezvani/claude-skills c-level-advisor/skills/ciso-advisor | owns the security posture and the authority to stop work at risk |
 | data-protection-and-encryption | reviewer | — | cbrock84/headcount plugins/security/skills/data-protection-and-encryption; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-gdpr-data-protection-controls; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-aes-encryption-for-data-at-rest | reviews how data is classified, encrypted in transit and at rest |
 | detection-and-monitoring | builder | — | cbrock84/headcount plugins/security/skills/detection-and-monitoring; mukul975/Anthropic-Cybersecurity-Skills skills/analyzing-linux-audit-logs-for-intrusion | builds logging and detections that notice an attack in progress |
 | incident-response | builder | — | cbrock84/headcount plugins/security/skills/incident-response; mukul975/Anthropic-Cybersecurity-Skills skills/implementing-ot-incident-response-playbook; anthropics/knowledge-work-plugins engineering/skills/incident-response; alirezarezvani/claude-skills engineering-team/skills/incident-response | runs a security incident from triage through closure and review |
@@ -725,7 +747,7 @@ No source yet.
 | visual-reference-generation | builder | — | cbrock84/headcount plugins/product/skills/visual-reference-generation | makes screen concepts and flows from a brief before implementation |
 | ai-ml-governance | reviewer | — | cbrock84/headcount plugins/data-analytics/skills/ai-ml-governance | governs models in production with intended use, evaluation, monitoring and oversight |
 | business-intelligence | builder | — | cbrock84/headcount plugins/data-analytics/skills/business-intelligence | builds reporting and self-serve analytics people actually use |
-| chief-data-officer | aide | — | cbrock84/headcount plugins/data-analytics/skills/chief-data-officer | owns data as an asset: governance, quality, warehouse and model oversight |
+| chief-data-officer | aide | — | cbrock84/headcount plugins/data-analytics/skills/chief-data-officer; alirezarezvani/claude-skills c-level-advisor/chief-data-officer-advisor/skills/chief-data-officer-advisor | owns data as an asset: governance, quality, warehouse and model oversight |
 | data-engineering | builder | — | cbrock84/headcount plugins/data-analytics/skills/data-engineering; alirezarezvani/claude-skills engineering-team/skills/senior-data-engineer; alirezarezvani/claude-skills engineering-team/snowflake-development/skills/snowflake-development | builds and runs reliable data pipelines |
 | data-governance | reviewer | — | cbrock84/headcount plugins/data-analytics/skills/data-governance | sets ownership, definitions, quality, access and lineage for data |
 | accessibility | builder | — | affaan-m/ECC skills/accessibility | software made usable by people with disabilities, held to standards |
@@ -827,7 +849,7 @@ No source yet.
 | java-coding-standards | aide | — | affaan-m/ECC skills/java-coding-standards | the standards a Java codebase is held to |
 | jira-integration | builder | — | affaan-m/ECC skills/jira-integration; alirezarezvani/claude-skills project-management/skills/jira-expert | Jira wired into the work |
 | jpa-patterns | builder | — | affaan-m/ECC skills/jpa-patterns | the patterns JPA persistence is built on |
-| knowledge-ops | builder | — | affaan-m/ECC skills/knowledge-ops | knowledge kept, found and current |
+| knowledge-ops | builder | — | affaan-m/ECC skills/knowledge-ops; alirezarezvani/claude-skills business-operations/skills/knowledge-ops | knowledge kept, found and current |
 | kotlin-coroutines-flows | builder | — | affaan-m/ECC skills/kotlin-coroutines-flows | coroutines and flows done the Kotlin way |
 | kotlin-exposed-patterns | builder | — | affaan-m/ECC skills/kotlin-exposed-patterns | the patterns Kotlin Exposed is built on |
 | kotlin-ktor-patterns | builder | — | affaan-m/ECC skills/kotlin-ktor-patterns | the patterns a Ktor service is built on |
@@ -2211,7 +2233,7 @@ No source yet.
 
 | Skill | role | status | source | what it is |
 | --- | --- | --- | --- | --- |
-| chief-legal-and-risk-officer | aide | — | cbrock84/headcount plugins/legal-risk/skills/chief-legal-and-risk-officer | owns legal, contracts, IP, compliance, privacy, security governance and audit readiness |
+| chief-legal-and-risk-officer | aide | — | cbrock84/headcount plugins/legal-risk/skills/chief-legal-and-risk-officer; alirezarezvani/claude-skills c-level-advisor/general-counsel-advisor/skills/general-counsel-advisor | owns legal, contracts, IP, compliance, privacy, security governance and audit readiness |
 | contract-review | reviewer | — | cbrock84/headcount plugins/legal-risk/skills/contract-review; anthropics/knowledge-work-plugins small-business/skills/contract-review; anthropics/knowledge-work-plugins legal/skills/review-contract | reviews and negotiates commercial agreements to flag and fix material risk |
 | corporate-governance | builder | — | cbrock84/headcount plugins/legal-risk/skills/corporate-governance | keeps entity records, board support, resolutions and delegations in order |
 | disputes-and-legal-holds | builder | — | cbrock84/headcount plugins/legal-risk/skills/disputes-and-legal-holds | handles a dispute from first signs: sees when holds apply and scopes them |
@@ -2476,7 +2498,7 @@ No source yet.
 | documentation-and-adrs | builder | — | sickn33/agentic-awesome-skills | recording decisions and writing documentation |
 | emotional-arc-designer | builder | — | sickn33/agentic-awesome-skills | mapping the emotional progression of a narrative or campaign |
 | humanize-chinese | builder | — | sickn33/agentic-awesome-skills | detecting and rewriting AI-like Chinese text |
-| internal-comms | builder | — | sickn33/agentic-awesome-skills; anthropics/skills skills/internal-comms | status reports, leadership updates, newsletters and FAQs |
+| internal-comms | builder | — | sickn33/agentic-awesome-skills; anthropics/skills skills/internal-comms; alirezarezvani/claude-skills business-operations/skills/internal-comms | status reports, leadership updates, newsletters and FAQs |
 | professional-proofreader | reviewer | — | sickn33/agentic-awesome-skills | reviewer |
 | readme | builder | — | sickn33/agentic-awesome-skills | writing an accurate project README |
 | scientific-writing | builder | — | sickn33/agentic-awesome-skills | drafting and revising scientific manuscripts |
@@ -2716,7 +2738,7 @@ No source yet.
 | Skill | role | status | source | what it is |
 | --- | --- | --- | --- | --- |
 | activation | builder | — | cbrock84/headcount plugins/revenue/skills/activation | gets new users from signup to their first real value |
-| chief-revenue-officer | aide | — | cbrock84/headcount plugins/revenue/skills/chief-revenue-officer | owns the revenue engine end to end: sales, pricing, success, retention |
+| chief-revenue-officer | aide | — | cbrock84/headcount plugins/revenue/skills/chief-revenue-officer; alirezarezvani/claude-skills c-level-advisor/skills/cro-advisor | owns the revenue engine end to end: sales, pricing, success, retention |
 | deal-negotiation | builder | — | cbrock84/headcount plugins/revenue/skills/deal-negotiation | negotiates a deal without giving away the terms that matter |
 | outbound-prospecting | builder | — | cbrock84/headcount plugins/revenue/skills/outbound-prospecting; coreyhaines31/marketingskills skills/prospecting | finds and qualifies prospects through cold, multi-channel outreach |
 | pricing-and-packaging | builder | — | cbrock84/headcount plugins/revenue/skills/pricing-and-packaging; coreyhaines31/marketingskills skills/pricing | sets price, packages and tiers with upgrade paths and paywalls |
@@ -2787,7 +2809,7 @@ No source yet.
 
 | Skill | role | status | source | what it is |
 | --- | --- | --- | --- | --- |
-| chief-customer-officer | aide | — | cbrock84/headcount plugins/customer-experience/skills/chief-customer-officer | owns the customer's experience after the sale and the feedback loop into product |
+| chief-customer-officer | aide | — | cbrock84/headcount plugins/customer-experience/skills/chief-customer-officer; alirezarezvani/claude-skills c-level-advisor/chief-customer-officer-advisor/skills/chief-customer-officer-advisor | owns the customer's experience after the sale and the feedback loop into product |
 | customer-onboarding-and-implementation | builder | — | cbrock84/headcount plugins/customer-experience/skills/customer-onboarding-and-implementation | takes a new customer from signature to working against an agreed definition of live |
 | customer-success-management | builder | — | cbrock84/headcount plugins/customer-experience/skills/customer-success-management | runs ongoing accounts with coverage, health scores and renewal risk |
 | escalation-management | builder | — | cbrock84/headcount plugins/customer-experience/skills/escalation-management; anthropics/knowledge-work-plugins customer-support/skills/customer-escalation | handles exceeded situations with severity, incident talk and recovery |
@@ -2972,7 +2994,7 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2439 (5 built, 2434 not) |
+| rows | 2461 (5 built, 2456 not) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
 | sources assessed | 35 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills, cathrynlavery/diagram-design, coreyhaines31/marketingskills, blader/humanizer, charlie947/social-media-skills, mvanhorn/last30days-skill, wondelai/skills; 2026-11-20) |
 
