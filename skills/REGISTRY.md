@@ -108,7 +108,7 @@ above.
 | arquiteto-de-empresa | aide | — | alirezarezvani/claude-skills c-level-advisor/arquiteto-de-empresa/skills/arquiteto-de-empresa | writes a whole company down as version-controlled documents an agent can read |
 | chief-ai-officer-advisor | aide | — | alirezarezvani/claude-skills c-level-advisor/chief-ai-officer-advisor/skills/chief-ai-officer-advisor | weighs AI build, buy or fine-tune, and the rules that now apply to it |
 | board-deck-builder | builder | — | alirezarezvani/claude-skills c-level-advisor/skills/board-deck-builder | builds the board or investor deck from every executive's view |
-| brief | scribe | — | alirezarezvani/claude-skills c-level-agents/skills/brief | frames a strategic question as one page: options, assumptions, what success is |
+| strategy-brief | scribe | — | alirezarezvani/claude-skills c-level-agents/skills/brief | frames a strategic question as one page: options, assumptions, what success is |
 | boardroom | builder | — | alirezarezvani/claude-skills c-level-agents/skills/boardroom | runs a structured deliberation across the executives and writes the memo |
 | challenge | reviewer | — | alirezarezvani/claude-skills c-level-advisor/executive-mentor/skills/challenge | assumes a plan failed and works back to what broke it |
 | company-os | builder | — | alirezarezvani/claude-skills c-level-advisor/skills/company-os | sets how the company runs: its operating system, scorecard and meeting rhythm |
