@@ -2328,6 +2328,10 @@ No source yet.
 | Skill | role | status | source | what it is |
 | --- | --- | --- | --- | --- |
 
+| hyperframes | builder | — | heygen-com/hyperframes skills/hyperframes | makes, edits, animates and renders a video from a web page written as a composition: films, explainers, music videos, charts, maps, vertical clips, title cards, captions |
+| hyperframes-registry | aide | — | heygen-com/hyperframes skills/hyperframes-registry | finds and installs a ready-made block as editable source: transitions, overlays, titles, kinetic type, captions, charts, maps, 3D and camera moves |
+| figma | builder | — | heygen-com/hyperframes skills/figma | brings Figma into a video: rendered assets, brand tokens, components, and storyboard frames rebuilt as motion |
+
 | isometric-figure | builder | — | wheresryan22/anatomy SKILL.md and references/ | explaining a thing as an isometric figure: what to draw, what to leave out, the kit's conventions |
 | frontend-design-direction | aide | — | affaan-m/ECC skills/frontend-design-direction; anthropics/skills skills/frontend-design | the visual direction of a front end, set and held |
 | frontend-slides | builder | — | affaan-m/ECC skills/frontend-slides | slides that present front-end work |
@@ -2338,7 +2342,7 @@ No source yet.
 | brand-kit-print-collateral | builder | — | sickn33/agentic-awesome-skills business/brand-kit-print-collateral | designs brand print collateral from the brand kit |
 | design-theme-guide | builder | — | sickn33/agentic-awesome-skills business/design-theme-guide | writes a visual design theme guide |
 | logo-image-design | builder | — | sickn33/agentic-awesome-skills business/logo-image-design | designs logos and image assets |
-| presentation-deck | builder | — | sickn33/agentic-awesome-skills business/presentation-deck; Owl-Listener/designer-skills designer-toolkit/skills/presentation-deck; nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/slides | builds presentation decks to a visual standard |
+| presentation-deck | builder | — | sickn33/agentic-awesome-skills business/presentation-deck; Owl-Listener/designer-skills designer-toolkit/skills/presentation-deck; nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/slides; heygen-com/hyperframes skills/slideshow | builds presentation decks to a visual standard |
 | product-design | builder | — | sickn33/agentic-awesome-skills business/product-design | designs product visuals, user flows and accessibility |
 | product-inventor | builder | — | sickn33/agentic-awesome-skills business/product-inventor | invents a product across thinking and interface craft |
 | product-design-harness | builder | — | sickn33/agentic-awesome-skills product/product-design-harness | harnesses product design work end to end |
@@ -2605,6 +2609,11 @@ No source yet.
 | video-beat-board | builder | — | alirezarezvani/claude-skills video/skills/video-beat-board | a script timed into a shot list, so a voice-over fits its length |
 | video-conform | builder | — | alirezarezvani/claude-skills video/skills/video-conform | finishes a video for delivery: mix, loudness, captions and a checked MP4 |
 | video-director | builder | — | alirezarezvani/claude-skills video/skills/video-director | plans and produces a whole video from a brief, a changelog or data |
+| hyperframes-cli | builder | — | heygen-com/hyperframes skills/hyperframes-cli | drives the HyperFrames command line: scaffold, check frames, edit timelines, preview, render, share, project history |
+| media-use | builder | — | heygen-com/hyperframes skills/media-use | gets or makes the media a video needs: music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts and colour grades |
+| remotion-to-hyperframes | builder | — | heygen-com/hyperframes skills/remotion-to-hyperframes | brings existing video code or footage into HyperFrames and checks it frame by frame against the original |
+| reverse-any-video | builder | — | heygen-com/hyperframes skills/reverse-any-video | rebuilds a video file as an editable HyperFrames project, checked against the original frame by frame |
+| style-sampling | builder | — | heygen-com/hyperframes skills/style-sampling | makes a new episode in a proven video style on the person's topic |
 
 ## 29-0000 Healthcare Practitioners and Technical Occupations
 
@@ -3026,9 +3035,9 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2493 (5 built, 2488 not) |
+| rows | 2501 (5 built, 2496 not) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
-| sources assessed | 35 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills, cathrynlavery/diagram-design, coreyhaines31/marketingskills, blader/humanizer, charlie947/social-media-skills, mvanhorn/last30days-skill, wondelai/skills; 2026-11-20) |
+| sources assessed | 36 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills, cathrynlavery/diagram-design, coreyhaines31/marketingskills, blader/humanizer, charlie947/social-media-skills, mvanhorn/last30days-skill, wondelai/skills, heygen-com/hyperframes; 2026-11-20) |
 
 Which rows are built, and in what order, follows his word and the
 Blueprints being built; the registry only says what exists and what does not.
