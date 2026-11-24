@@ -81,6 +81,7 @@ first non-software family is built.
 | md-document | builder | — | alirezarezvani/claude-skills markdown-html/skills/md-document | a long markdown document turned into one HTML page with contents, search and code copy |
 | md-review | builder | — | alirezarezvani/claude-skills markdown-html/skills/md-review | a markdown code review turned into a two-column HTML page |
 | md-slides | builder | — | alirezarezvani/claude-skills markdown-html/skills/md-slides | a markdown file turned into a single-file HTML slide deck with presenter notes |
+| humanizer | builder | — | blader/humanizer . | Takes the signs of machine writing out of a text without changing what it says. |
 
 Experiment is general because the loop holds wherever success can be
 measured: a slow page, an email's open rate, a quiz's pass rate. It is told
@@ -113,40 +114,40 @@ above.
 | brand-voice | builder | — | cbrock84/headcount plugins/marketing/skills/brand-voice; anthropics/knowledge-work-plugins marketing/skills/brand-review; anthropics/knowledge-work-plugins partner-built/brand-voice/skills/brand-voice-enforcement | captures how a person or brand writes as reusable voice rules |
 | chief-content-officer | aide | — | cbrock84/headcount plugins/marketing/skills/chief-content-officer | runs content production, calendar and reuse from one place |
 | chief-marketing-officer | aide | — | cbrock84/headcount plugins/marketing/skills/chief-marketing-officer | owns brand, demand, content and communications |
-| content-strategy | aide | — | cbrock84/headcount plugins/marketing/skills/content-strategy; anthropics/knowledge-work-plugins small-business/skills/content-strategy; alirezarezvani/claude-skills marketing-skill/skills/content-strategy | decides what content to make and ties it to a business outcome |
-| customer-research | aide | — | cbrock84/headcount plugins/marketing/skills/customer-research; anthropics/knowledge-work-plugins customer-support/skills/customer-research; alirezarezvani/claude-skills product-team/skills/ux-researcher-designer | plans and reads interviews and surveys into findings |
-| events-and-field-marketing | builder | — | cbrock84/headcount plugins/marketing/skills/events-and-field-marketing; alirezarezvani/claude-skills marketing-skill/skills/webinar-marketing | runs conferences and field programs that produce pipeline |
+| content-strategy | aide | — | cbrock84/headcount plugins/marketing/skills/content-strategy; anthropics/knowledge-work-plugins small-business/skills/content-strategy; alirezarezvani/claude-skills marketing-skill/skills/content-strategy; coreyhaines31/marketingskills skills/content-strategy | decides what content to make and ties it to a business outcome |
+| customer-research | aide | — | cbrock84/headcount plugins/marketing/skills/customer-research; anthropics/knowledge-work-plugins customer-support/skills/customer-research; alirezarezvani/claude-skills product-team/skills/ux-researcher-designer; coreyhaines31/marketingskills skills/customer-research | plans and reads interviews and surveys into findings |
+| events-and-field-marketing | builder | — | cbrock84/headcount plugins/marketing/skills/events-and-field-marketing; alirezarezvani/claude-skills marketing-skill/skills/webinar-marketing; coreyhaines31/marketingskills skills/events | runs conferences and field programs that produce pipeline |
 | marketing-campaign-planner | builder | — | cbrock84/headcount plugins/marketing/skills/marketing-campaign-planner; anthropics/knowledge-work-plugins marketing/skills/campaign-plan | designs a multi-channel launch around one story |
-| marketing-copywriting | builder | — | cbrock84/headcount plugins/marketing/skills/marketing-copywriting; anthropics/knowledge-work-plugins marketing/skills/content-creation; alirezarezvani/claude-skills marketing-skill/skills/copywriting | writes copy for any marketing surface and sharpens existing copy |
-| marketing-planning | aide | — | cbrock84/headcount plugins/marketing/skills/marketing-planning | builds the plan of record with channel mix, budget and measures |
+| marketing-copywriting | builder | — | cbrock84/headcount plugins/marketing/skills/marketing-copywriting; anthropics/knowledge-work-plugins marketing/skills/content-creation; alirezarezvani/claude-skills marketing-skill/skills/copywriting; coreyhaines31/marketingskills skills/copywriting | writes copy for any marketing surface and sharpens existing copy |
+| marketing-planning | aide | — | cbrock84/headcount plugins/marketing/skills/marketing-planning; coreyhaines31/marketingskills skills/marketing-plan | builds the plan of record with channel mix, budget and measures |
 | newsletter-writer | builder | — | cbrock84/headcount plugins/marketing/skills/newsletter-writer | writes emails and newsletters people open and act on |
 | partnership-marketing | builder | — | cbrock84/headcount plugins/marketing/skills/partnership-marketing | grows reach through co-marketing and creators |
 | positioning-and-messaging | builder | — | cbrock84/headcount plugins/marketing/skills/positioning-and-messaging; alirezarezvani/claude-skills marketing-skill/skills/marketing-strategy-pmm | sets what a product is and turns it into shared wording |
-| product-launch | builder | — | cbrock84/headcount plugins/marketing/skills/product-launch | takes a finished thing to market in steps matched to its worth |
-| public-relations | builder | — | cbrock84/headcount plugins/marketing/skills/public-relations | plans press outreach and crisis response |
-| social-post-craft | builder | — | cbrock84/headcount plugins/marketing/skills/social-post-craft; alirezarezvani/claude-skills marketing-skill/skills/social-content | writes and checks social posts end to end |
-| video-content | builder | — | cbrock84/headcount plugins/marketing/skills/video-content; alirezarezvani/claude-skills marketing-skill/video-content-strategist/skills/video-content-strategist | plans and scripts video and designs its packaging |
-| visual-content | builder | — | cbrock84/headcount plugins/marketing/skills/visual-content | designs carousels, infographics and social imagery |
+| product-launch | builder | — | cbrock84/headcount plugins/marketing/skills/product-launch; coreyhaines31/marketingskills skills/launch | takes a finished thing to market in steps matched to its worth |
+| public-relations | builder | — | cbrock84/headcount plugins/marketing/skills/public-relations; coreyhaines31/marketingskills skills/public-relations | plans press outreach and crisis response |
+| social-post-craft | builder | — | cbrock84/headcount plugins/marketing/skills/social-post-craft; alirezarezvani/claude-skills marketing-skill/skills/social-content; coreyhaines31/marketingskills skills/social | writes and checks social posts end to end |
+| video-content | builder | — | cbrock84/headcount plugins/marketing/skills/video-content; alirezarezvani/claude-skills marketing-skill/video-content-strategist/skills/video-content-strategist; coreyhaines31/marketingskills skills/video | plans and scripts video and designs its packaging |
+| visual-content | builder | — | cbrock84/headcount plugins/marketing/skills/visual-content; coreyhaines31/marketingskills skills/image | designs carousels, infographics and social imagery |
 | youtube-producer | builder | — | cbrock84/headcount plugins/marketing/skills/youtube-producer; alirezarezvani/claude-skills marketing-skill/skills/youtube-full | picks, packages and scripts long-form video for growth |
 | account-based-marketing | builder | — | cbrock84/headcount plugins/demand-generation/skills/account-based-marketing | puts sales effort on a named account list with fitting economics |
-| ai-search-optimization | builder | — | cbrock84/headcount plugins/demand-generation/skills/ai-search-optimization; zubair-trabzada/geo-seo-claude geo; alirezarezvani/claude-skills marketing-skill/skills/aeo | makes a brand findable and cited accurately by AI answers |
-| app-store-optimization | builder | — | cbrock84/headcount plugins/demand-generation/skills/app-store-optimization; alirezarezvani/claude-skills marketing-skill/skills/app-store-optimization | improves store visibility and conversion through metadata and assets |
+| ai-search-optimization | builder | — | cbrock84/headcount plugins/demand-generation/skills/ai-search-optimization; zubair-trabzada/geo-seo-claude geo; alirezarezvani/claude-skills marketing-skill/skills/aeo; coreyhaines31/marketingskills skills/ai-seo | makes a brand findable and cited accurately by AI answers |
+| app-store-optimization | builder | — | cbrock84/headcount plugins/demand-generation/skills/app-store-optimization; alirezarezvani/claude-skills marketing-skill/skills/app-store-optimization; coreyhaines31/marketingskills skills/aso | improves store visibility and conversion through metadata and assets |
 | experimentation | builder | — | cbrock84/headcount plugins/demand-generation/skills/experimentation | designs honest A/B tests with sample size and duration |
-| landing-page-cro-expert | builder | — | cbrock84/headcount plugins/demand-generation/skills/landing-page-cro-expert; alirezarezvani/claude-skills marketing-skill/skills/page-cro | finds why a page does not convert and rewrites it |
+| landing-page-cro-expert | builder | — | cbrock84/headcount plugins/demand-generation/skills/landing-page-cro-expert; alirezarezvani/claude-skills marketing-skill/skills/page-cro; coreyhaines31/marketingskills skills/cro | finds why a page does not convert and rewrites it |
 | lead-capture | builder | — | cbrock84/headcount plugins/demand-generation/skills/lead-capture | turns anonymous traffic into known contacts through offers |
-| lifecycle-messaging | builder | — | cbrock84/headcount plugins/demand-generation/skills/lifecycle-messaging; anthropics/knowledge-work-plugins marketing/skills/email-sequence | designs automated email and SMS by where a person is in the journey |
-| listing-distribution | builder | — | cbrock84/headcount plugins/demand-generation/skills/listing-distribution | gets a product listed where buyers and crawlers look |
-| marketing-analytics | builder | — | cbrock84/headcount plugins/demand-generation/skills/marketing-analytics; anthropics/knowledge-work-plugins marketing/skills/performance-report | sets up tracking and attribution that shows what marketing did |
+| lifecycle-messaging | builder | — | cbrock84/headcount plugins/demand-generation/skills/lifecycle-messaging; anthropics/knowledge-work-plugins marketing/skills/email-sequence; coreyhaines31/marketingskills skills/emails | designs automated email and SMS by where a person is in the journey |
+| listing-distribution | builder | — | cbrock84/headcount plugins/demand-generation/skills/listing-distribution; coreyhaines31/marketingskills skills/directory-submissions | gets a product listed where buyers and crawlers look |
+| marketing-analytics | builder | — | cbrock84/headcount plugins/demand-generation/skills/marketing-analytics; anthropics/knowledge-work-plugins marketing/skills/performance-report; coreyhaines31/marketingskills skills/analytics | sets up tracking and attribution that shows what marketing did |
 | paid-advertising | builder | — | cbrock84/headcount plugins/demand-generation/skills/paid-advertising | plans and runs paid ads across search, social and display |
-| programmatic-seo | builder | — | cbrock84/headcount plugins/demand-generation/skills/programmatic-seo; alirezarezvani/claude-skills marketing-skill/skills/programmatic-seo | builds many search-targeted pages from templates and data |
+| programmatic-seo | builder | — | cbrock84/headcount plugins/demand-generation/skills/programmatic-seo; alirezarezvani/claude-skills marketing-skill/skills/programmatic-seo; coreyhaines31/marketingskills skills/programmatic-seo | builds many search-targeted pages from templates and data |
 | seo-strategy | aide | — | cbrock84/headcount plugins/demand-generation/skills/seo-strategy | audits and improves organic search across site and content |
 | ab-test-setup | builder | — | sickn33/agentic-awesome-skills growth/ab-test-setup; alirezarezvani/claude-skills product-team/skills/experiment-designer; alirezarezvani/claude-skills marketing-skill/skills/ab-test-setup | sets up an A/B test with one change, a measure and a pass check |
 | ad-campaign-analyzer | reviewer | — | sickn33/agentic-awesome-skills marketing/ad-campaign-analyzer; alirezarezvani/claude-skills marketing-skill/skills/campaign-analytics | reads a paid campaign's numbers and names what to change |
 | awareness-stage-mapper | aide | — | sickn33/agentic-awesome-skills marketing/awareness-stage-mapper | maps buyers by awareness stage and picks the next message |
 | brand-perception-psychologist | aide | — | sickn33/agentic-awesome-skills marketing/brand-perception-psychologist | reads how people see a brand and finds the gaps |
-| churn-prevention | aide | — | sickn33/agentic-awesome-skills growth/churn-prevention; alirezarezvani/claude-skills marketing-skill/skills/churn-prevention | finds why customers leave and designs ways to keep them |
-| co-marketing | builder | — | sickn33/agentic-awesome-skills marketing/co-marketing | plans and runs a campaign with a partner |
-| community-building | builder | — | sickn33/agentic-awesome-skills marketing/community-building | grows and keeps an active community around a product |
+| churn-prevention | aide | — | sickn33/agentic-awesome-skills growth/churn-prevention; alirezarezvani/claude-skills marketing-skill/skills/churn-prevention; coreyhaines31/marketingskills skills/churn-prevention | finds why customers leave and designs ways to keep them |
+| co-marketing | builder | — | sickn33/agentic-awesome-skills marketing/co-marketing; coreyhaines31/marketingskills skills/co-marketing | plans and runs a campaign with a partner |
+| community-building | builder | — | sickn33/agentic-awesome-skills marketing/community-building; coreyhaines31/marketingskills skills/community-marketing | grows and keeps an active community around a product |
 | competitor-analysis | reviewer | — | sickn33/agentic-awesome-skills competitor analysis/competitor-analysis; anthropics/knowledge-work-plugins marketing/skills/competitive-brief | reads competitors to find their choices and weak spots |
 | competitor-gap-analyzer | reviewer | — | sickn33/agentic-awesome-skills competitor analysis/competitor-gap-analyzer | finds the gaps between a product and its competitors |
 | customer-psychographic-profiler | aide | — | sickn33/agentic-awesome-skills marketing/customer-psychographic-profiler | builds a picture of a customer by values and motives |
@@ -157,32 +158,32 @@ above.
 | email-marketing-bible | builder | — | sickn33/agentic-awesome-skills marketing/email-marketing-bible | writes and improves marketing emails end to end |
 | form-cro | builder | — | sickn33/agentic-awesome-skills growth/form-cro; alirezarezvani/claude-skills marketing-skill/skills/form-cro | finds why a form does not convert and fixes it |
 | free-tier-strategy | aide | — | sickn33/agentic-awesome-skills growth/free-tier-strategy | designs a free tier that lets users reach value and upgrade |
-| free-tool-strategy | aide | — | sickn33/agentic-awesome-skills growth/free-tool-strategy; alirezarezvani/claude-skills marketing-skill/skills/free-tool-strategy | plans a free tool to pull in the right users |
+| free-tool-strategy | aide | — | sickn33/agentic-awesome-skills growth/free-tool-strategy; alirezarezvani/claude-skills marketing-skill/skills/free-tool-strategy; coreyhaines31/marketingskills skills/free-tools | plans a free tool to pull in the right users |
 | identity-mirror | aide | — | sickn33/agentic-awesome-skills marketing/identity-mirror | reflects a person's written identity back in their voice |
 | jobs-to-be-done-analyst | aide | — | sickn33/agentic-awesome-skills marketing/jobs-to-be-done-analyst | finds the job a customer hires a product to do |
 | launch-strategy | aide | — | sickn33/agentic-awesome-skills growth/launch-strategy; alirezarezvani/claude-skills marketing-skill/skills/launch-strategy | plans a launch's story, audience and sequence |
-| lead-magnets | builder | — | sickn33/agentic-awesome-skills growth/lead-magnets | creates offers that earn a visitor's contact |
+| lead-magnets | builder | — | sickn33/agentic-awesome-skills growth/lead-magnets; coreyhaines31/marketingskills skills/lead-magnets | creates offers that earn a visitor's contact |
 | location-based-content-idea-generator | builder | — | sickn33/agentic-awesome-skills content seo/location-based-content-idea-generator | invents content ideas tied to places people search |
-| marketing-ideas | aide | — | sickn33/agentic-awesome-skills marketing/marketing-ideas; alirezarezvani/claude-skills marketing-skill/skills/marketing-ideas | generates marketing campaign and tactic ideas |
+| marketing-ideas | aide | — | sickn33/agentic-awesome-skills marketing/marketing-ideas; alirezarezvani/claude-skills marketing-skill/skills/marketing-ideas; coreyhaines31/marketingskills skills/marketing-ideas | generates marketing campaign and tactic ideas |
 | marketing-mindset | aide | — | sickn33/agentic-awesome-skills marketing/marketing-mindset | coaches a team to think in customer problems |
-| marketing-psychology | aide | — | sickn33/agentic-awesome-skills marketing/marketing-psychology; alirezarezvani/claude-skills marketing-skill/skills/marketing-psychology | applies known biases and motives to a message |
+| marketing-psychology | aide | — | sickn33/agentic-awesome-skills marketing/marketing-psychology; alirezarezvani/claude-skills marketing-skill/skills/marketing-psychology; coreyhaines31/marketingskills skills/marketing-psychology | applies known biases and motives to a message |
 | objection-preemptor | aide | — | sickn33/agentic-awesome-skills marketing/objection-preemptor | finds objections and answers them in the copy |
-| offers | builder | — | sickn33/agentic-awesome-skills growth/offers | designs an offer and its price, bundle and guarantee |
-| onboarding | builder | — | sickn33/agentic-awesome-skills growth/onboarding; alirezarezvani/claude-skills marketing-skill/skills/onboarding-cro | designs a first-run path to the product's value |
+| offers | builder | — | sickn33/agentic-awesome-skills growth/offers; coreyhaines31/marketingskills skills/offers | designs an offer and its price, bundle and guarantee |
+| onboarding | builder | — | sickn33/agentic-awesome-skills growth/onboarding; alirezarezvani/claude-skills marketing-skill/skills/onboarding-cro; coreyhaines31/marketingskills skills/onboarding | designs a first-run path to the product's value |
 | open-source-marketing | builder | — | sickn33/agentic-awesome-skills marketing/open-source-marketing | markets an open-source project to users and contributors |
-| paid-ads | builder | — | sickn33/agentic-awesome-skills marketing/paid-ads; alirezarezvani/claude-skills marketing-skill/skills/paid-ads | plans, writes and manages paid search and social ads |
-| paywall-upgrade-cro | reviewer | — | sickn33/agentic-awesome-skills growth/paywall-upgrade-cro; alirezarezvani/claude-skills marketing-skill/skills/paywall-upgrade-cro | finds why users do not upgrade and changes the paywall |
+| paid-ads | builder | — | sickn33/agentic-awesome-skills marketing/paid-ads; alirezarezvani/claude-skills marketing-skill/skills/paid-ads; coreyhaines31/marketingskills skills/ads | plans, writes and manages paid search and social ads |
+| paywall-upgrade-cro | reviewer | — | sickn33/agentic-awesome-skills growth/paywall-upgrade-cro; alirezarezvani/claude-skills marketing-skill/skills/paywall-upgrade-cro; coreyhaines31/marketingskills skills/paywalls | finds why users do not upgrade and changes the paywall |
 | pitch-psychologist | aide | — | sickn33/agentic-awesome-skills marketing/pitch-psychologist | finds the mental hooks that make a pitch land |
-| popup-cro | reviewer | — | sickn33/agentic-awesome-skills growth/popup-cro; alirezarezvani/claude-skills marketing-skill/skills/popup-cro | improves a popup's timing, offer and wording |
+| popup-cro | reviewer | — | sickn33/agentic-awesome-skills growth/popup-cro; alirezarezvani/claude-skills marketing-skill/skills/popup-cro; coreyhaines31/marketingskills skills/popups | improves a popup's timing, offer and wording |
 | power-user-cultivation | builder | — | sickn33/agentic-awesome-skills growth/power-user-cultivation | finds and grows the users who drive word of mouth |
 | scarcity-urgency-psychologist | aide | — | sickn33/agentic-awesome-skills marketing/scarcity-urgency-psychologist | adds honest scarcity and urgency that moves buyers |
 | sequence-psychologist | builder | — | sickn33/agentic-awesome-skills growth/sequence-psychologist | writes an email or message sequence by psychology |
-| signup-flow-cro | reviewer | — | sickn33/agentic-awesome-skills growth/signup-flow-cro; alirezarezvani/claude-skills marketing-skill/skills/signup-flow-cro | finds why signups drop and fixes the flow |
+| signup-flow-cro | reviewer | — | sickn33/agentic-awesome-skills growth/signup-flow-cro; alirezarezvani/claude-skills marketing-skill/skills/signup-flow-cro; coreyhaines31/marketingskills skills/signup | finds why signups drop and fixes the flow |
 | social-proof-architect | builder | — | sickn33/agentic-awesome-skills marketing/social-proof-architect | adds proof that fits the buyer's doubt |
 | trust-calibrator | aide | — | sickn33/agentic-awesome-skills marketing/trust-calibrator | finds what trust is missing and how to show it |
 | viral-generator-builder | builder | — | sickn33/agentic-awesome-skills growth/viral-generator-builder | builds a loop that turns users into bringers |
 | account-tiering | reviewer | — | anthropics/knowledge-work-plugins sales/skills/account-tiering | accounts scored and tiered against fit and engagement, so time goes where it pays |
-| competitive-intelligence | aide | — | anthropics/knowledge-work-plugins sales/skills/competitive-intelligence | the play against a named competitor, and the patterns across won and lost deals |
+| competitive-intelligence | aide | — | anthropics/knowledge-work-plugins sales/skills/competitive-intelligence; coreyhaines31/marketingskills skills/competitor-profiling | the play against a named competitor, and the patterns across won and lost deals |
 | customer-health | reviewer | — | anthropics/knowledge-work-plugins sales/skills/customer-health; alirezarezvani/claude-skills business-growth/skills/customer-success-manager | an account's health read from its engagement and risk signals, with the agenda for its review |
 | customer-voice | aide | — | anthropics/knowledge-work-plugins sales/skills/customer-voice | what customers actually say, in their own words, gathered across calls and mail |
 | forecast | scribe | — | anthropics/knowledge-work-plugins sales/skills/forecast; alirezarezvani/claude-skills commercial/skills/commercial-forecaster | the commit, best-case and pipeline story for a forecast call |
@@ -240,6 +241,14 @@ above.
 | linkedin-analytics | reviewer | — | alirezarezvani/claude-skills marketing/linkedin/skills/linkedin-analytics | why LinkedIn reach moved, which posts worked and whether a pattern is real |
 | linkedin-engagement | builder | — | alirezarezvani/claude-skills marketing/linkedin/skills/linkedin-engagement | LinkedIn comments, connection notes and outreach, kept inside a safe volume |
 | linkedin-strategy | builder | — | alirezarezvani/claude-skills marketing/linkedin/skills/linkedin-strategy | a LinkedIn plan: pillars, positioning, cadence and whether to start a letter |
+| attribution | aide | — | coreyhaines31/marketingskills skills/attribution | Works out which marketing earned the revenue, and which numbers to trust. |
+| conversion-tracking | builder | — | coreyhaines31/marketingskills skills/conversion-tracking | Sets up and repairs conversion tracking, so a sale is counted once, in the right place. |
+| influencer-marketing | builder | — | coreyhaines31/marketingskills skills/influencer-marketing | Picks creators to work with, and settles what they are paid and what rights come with it. |
+| marketing-loops | builder | — | coreyhaines31/marketingskills skills/marketing-loops | Designs a marketing job an assistant repeats on a schedule, and says when it should stop. |
+| reverse-engineer-marketing | aide | — | coreyhaines31/marketingskills skills/reverse-engineer-marketing | Rebuilds how another company grew, as a dated list of their moves. |
+| sms | builder | — | coreyhaines31/marketingskills skills/sms | Plans text and WhatsApp campaigns, and what may lawfully be sent. |
+| link-building | builder | — | coreyhaines31/marketingskills skills/link-building | Earns links to a page through outreach, unlinked mentions and guest posts. |
+| marketing-council | aide | — | coreyhaines31/marketingskills skills/marketing-council | Runs a marketing decision past a panel of marketers' frameworks, over several rounds, before it is made. |
 
 ### 11-3000 Operations Specialties Managers
 
@@ -319,7 +328,7 @@ No source yet.
 | quality-nonconformance | reviewer | — | affaan-m/ECC skills/quality-nonconformance | work that fell short of quality found, named and traced to its cause |
 | returns-reverse-logistics | builder | — | affaan-m/ECC skills/returns-reverse-logistics | returns moved backward through the chain without losing value |
 | seo-agentic | reviewer | — | AgriciDaniel/claude-seo skills/seo-agentic | checks a site for what AI agents need and fixes what blocks them |
-| seo-audit | reviewer | — | AgriciDaniel/claude-seo skills/seo-audit; anthropics/knowledge-work-plugins marketing/skills/seo-audit; alirezarezvani/claude-skills marketing-skill/skills/seo-audit | a scored whole-site search audit, its findings ranked by what to fix first |
+| seo-audit | reviewer | — | AgriciDaniel/claude-seo skills/seo-audit; anthropics/knowledge-work-plugins marketing/skills/seo-audit; alirezarezvani/claude-skills marketing-skill/skills/seo-audit; coreyhaines31/marketingskills skills/seo-audit | a scored whole-site search audit, its findings ranked by what to fix first |
 | seo-backlinks | reviewer | — | AgriciDaniel/claude-seo skills/seo-backlinks | reads a site's backlinks for toxic links, gaps and disavow candidates |
 | seo-cluster | aide | — | AgriciDaniel/claude-seo skills/seo-cluster | groups keywords by search overlap and plans hub pages with internal links |
 | seo-competitor-pages | builder | — | AgriciDaniel/claude-seo skills/seo-competitor-pages | writes comparison and alternatives pages aimed at search |
@@ -355,7 +364,7 @@ No source yet.
 | code-of-conduct | builder | — | sickn33/agentic-awesome-skills business/code-of-conduct | drafts and maintains the code of conduct |
 | competency-matrix | builder | — | sickn33/agentic-awesome-skills business/competency-matrix | maps skills and levels across a team |
 | competitive-landscape | aide | — | sickn33/agentic-awesome-skills business/competitive-landscape; alirezarezvani/claude-skills product-team/skills/competitive-teardown | maps competitors and how they differ |
-| competitor-alternatives | builder | — | sickn33/agentic-awesome-skills business/competitor-alternatives; alirezarezvani/claude-skills marketing-skill/skills/competitor-alternatives | writes comparison and alternative pages for search |
+| competitor-alternatives | builder | — | sickn33/agentic-awesome-skills business/competitor-alternatives; alirezarezvani/claude-skills marketing-skill/skills/competitor-alternatives; coreyhaines31/marketingskills skills/competitors | writes comparison and alternative pages for search |
 | course-upskilling-requests | builder | — | sickn33/agentic-awesome-skills business/course-upskilling-requests | handles course and upskilling requests |
 | culture-retention | builder | — | sickn33/agentic-awesome-skills business/culture-retention | runs culture and retention programs |
 | disciplinary-pip-tracker | builder | — | sickn33/agentic-awesome-skills business/disciplinary-pip-tracker | tracks disciplinary cases and performance plans |
@@ -388,7 +397,7 @@ No source yet.
 | product-manager | aide | — | sickn33/agentic-awesome-skills business/product-manager | owns what to build and why |
 | product-manager-toolkit | builder | — | sickn33/agentic-awesome-skills business/product-manager-toolkit; alirezarezvani/claude-skills product-team/skills/product-manager-toolkit | gives product managers their working tools |
 | product-marketing | builder | — | sickn33/agentic-awesome-skills business/product-marketing | takes a product to market with messaging and launch |
-| product-marketing-context | builder | — | sickn33/agentic-awesome-skills business/product-marketing-context; alirezarezvani/claude-skills marketing-skill/skills/marketing-context | gathers market and product context for messaging |
+| product-marketing-context | builder | — | sickn33/agentic-awesome-skills business/product-marketing-context; alirezarezvani/claude-skills marketing-skill/skills/marketing-context; coreyhaines31/marketingskills skills/product-marketing | gathers market and product context for messaging |
 | project-based-performance | builder | — | sickn33/agentic-awesome-skills business/project-based-performance | reviews performance against project work |
 | projects-work-management | builder | — | sickn33/agentic-awesome-skills business/projects-work-management | manages projects and work in one place |
 | promotion-upgrade-requests | builder | — | sickn33/agentic-awesome-skills business/promotion-upgrade-requests | handles promotion and upgrade requests |
@@ -493,7 +502,7 @@ No source yet.
 | redirect-checker | reviewer | — | sickn33/agentic-awesome-skills technical seo/redirect-checker | follows redirect chains and finds loops |
 | robots-txt-creator | builder | — | sickn33/agentic-awesome-skills technical seo/robots-txt-creator | writes robots.txt rules for a site |
 | robots-txt-validator | reviewer | — | sickn33/agentic-awesome-skills technical seo/robots-txt-validator | checks robots.txt for syntax and blocking mistakes |
-| schema-markup | builder | — | sickn33/agentic-awesome-skills schema & structured data/schema-markup; alirezarezvani/claude-skills marketing-skill/skills/schema-markup | writes and checks Schema.org structured data |
+| schema-markup | builder | — | sickn33/agentic-awesome-skills schema & structured data/schema-markup; alirezarezvani/claude-skills marketing-skill/skills/schema-markup; coreyhaines31/marketingskills skills/schema | writes and checks Schema.org structured data |
 | search-preview-simulator | builder | — | sickn33/agentic-awesome-skills seo utility/search-preview-simulator | shows how a page will look in search results |
 | seo-content-checker | reviewer | — | sickn33/agentic-awesome-skills content seo/seo-content-checker | checks content against search intent and SEO basics |
 | seo-health-score-calculator | reviewer | — | sickn33/agentic-awesome-skills seo performance/seo-health-score-calculator | scores a site's SEO health from key signals |
@@ -963,7 +972,7 @@ No source yet.
 | healthcare-eval-harness | builder | — | affaan-m/ECC skills/healthcare-eval-harness | healthcare models evaluated against the measures that matter |
 | accounting-software-selection | aide | — | sickn33/agentic-awesome-skills business/accounting-software-selection | chooses accounting software against the business's needs |
 | admin-access-register | builder | — | sickn33/agentic-awesome-skills business/admin-access-register | keeps a register of admin access and who holds it |
-| advanced-analytics-dashboard | builder | — | sickn33/agentic-awesome-skills business/advanced-analytics-dashboard | builds advanced analytics dashboards |
+| advanced-analytics-dashboard | builder | — | sickn33/agentic-awesome-skills business/advanced-analytics-dashboard; charlie947/social-media-skills skills/analytics-dashboard | builds advanced analytics dashboards |
 | bamboohr-automation | builder | — | sickn33/agentic-awesome-skills business/bamboohr-automation | runs BambooHR tasks through a hosted connector |
 | business-website-setup | builder | — | sickn33/agentic-awesome-skills business/business-website-setup | sets up a business website |
 | company-email-accounts | builder | — | sickn33/agentic-awesome-skills business/company-email-accounts | runs company email accounts |
@@ -1175,7 +1184,7 @@ No source yet.
 | browser-automation | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering/skills/browser-automation | reliable browser checks from observed UI state, semantic locators and bounded waits |
 | e2e-testing-patterns | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/generate | end-to-end suites built fast and maintainable |
 | playwright-skill | builder | — | sickn33/agentic-awesome-skills; anthropics/skills skills/webapp-testing; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/fix; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/pw-init; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/pw-review; alirezarezvani/claude-skills engineering-team/playwright-pro/skills/report | Playwright browser automation, screenshots and login flows |
-| ab-testing | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/skills/senior-data-scientist | an A/B test or growth experiment planned, designed and implemented |
+| ab-testing | builder | — | sickn33/agentic-awesome-skills; alirezarezvani/claude-skills engineering-team/skills/senior-data-scientist; coreyhaines31/marketingskills skills/ab-testing | an A/B test or growth experiment planned, designed and implemented |
 | agentic-test-audit | reviewer | — | sickn33/agentic-awesome-skills | a test suite audited for mutants, order dependence, flakiness and slowness |
 | agentic-verify | builder | — | sickn33/agentic-awesome-skills | a change proved caught by tests, tests written until it is |
 | bats-testing-patterns | builder | — | sickn33/agentic-awesome-skills | shell scripts tested with the Bash Automated Testing System |
@@ -2170,7 +2179,7 @@ No source yet.
 | efficient-web-research | reviewer | — | sickn33/agentic-awesome-skills research/efficient-web-research | reads web pages economically so research does not use up the context window |
 | fact-check-x-complete | reviewer | — | sickn33/agentic-awesome-skills research/fact-check-x-complete | tests a claim against the original sources behind it |
 | ii-commons | builder | — | sickn33/agentic-awesome-skills research/ii-commons | runs repeatable searches over scholarly and policy collections |
-| last30days | builder | — | sickn33/agentic-awesome-skills research/last30days | collects what people said about a topic over the past month and writes a briefing |
+| last30days | builder | — | sickn33/agentic-awesome-skills research/last30days; mvanhorn/last30days-skill skills/last30days | collects what people said about a topic over the past month and writes a briefing |
 | multi-source-search | builder | — | sickn33/agentic-awesome-skills research/multi-source-search | compares results from several web sources and records them in an evidence table |
 | research-prompt | aide | — | sickn33/agentic-awesome-skills research/research-prompt | sharpens a fuzzy research need into one exact brief |
 | survey-generator | builder | — | sickn33/agentic-awesome-skills research/survey-generator | writes a survey of a field in which every claim points to a source |
@@ -2305,7 +2314,7 @@ No source yet.
 | ui-visual-validator | reviewer | — | sickn33/agentic-awesome-skills | reviewer |
 | ux-audit | reviewer | — | sickn33/agentic-awesome-skills | reviewer |
 | ux-flow | builder | — | sickn33/agentic-awesome-skills | designing user flows and navigation structure |
-| ad-creative | builder | — | sickn33/agentic-awesome-skills marketing/ad-creative; alirezarezvani/claude-skills marketing-skill/skills/ad-creative | writes and designs ad creatives for campaigns |
+| ad-creative | builder | — | sickn33/agentic-awesome-skills marketing/ad-creative; alirezarezvani/claude-skills marketing-skill/skills/ad-creative; coreyhaines31/marketingskills skills/ad-creative | writes and designs ad creatives for campaigns |
 | post | builder | — | sickn33/agentic-awesome-skills marketing/post | writes and designs a social post or image |
 | screenshots | builder | — | sickn33/agentic-awesome-skills seo utility/screenshots | captures and prepares screenshots for search and social |
 | pptx-deck-creation | builder | — | sickn33/agentic-awesome-skills office-productivity/pptx-deck-creation | makes a slide deck that stays fully editable afterwards |
@@ -2416,7 +2425,7 @@ No source yet.
 | design-brief | aide | — | Owl-Listener/designer-skills ux-strategy/skills/design-brief | writes a project brief: problem, constraints, audience and success |
 | design-principles | aide | — | Owl-Listener/designer-skills ux-strategy/skills/design-principles | sets principles that settle the arguments a team keeps repeating |
 | experience-map | aide | — | Owl-Listener/designer-skills ux-strategy/skills/experience-map | maps the whole ecosystem of touchpoints and channels a service has |
-| information-architecture | builder | — | Owl-Listener/designer-skills ux-strategy/skills/information-architecture | designs content structure, hierarchy, labelling and navigation model |
+| information-architecture | builder | — | Owl-Listener/designer-skills ux-strategy/skills/information-architecture; coreyhaines31/marketingskills skills/site-architecture | designs content structure, hierarchy, labelling and navigation model |
 | metrics-definition | aide | — | Owl-Listener/designer-skills ux-strategy/skills/metrics-definition | defines the UX metrics that connect design to outcomes |
 | north-star-vision | aide | — | Owl-Listener/designer-skills ux-strategy/skills/north-star-vision | articulates a long-horizon product vision |
 | opportunity-framework | aide | — | Owl-Listener/designer-skills ux-strategy/skills/opportunity-framework | scores and prioritises design opportunities by impact and effort |
@@ -2485,15 +2494,15 @@ No source yet.
 | blog-title-generator | builder | — | sickn33/agentic-awesome-skills content seo/blog-title-generator | invents blog titles around keywords |
 | comment-to-dm-cta | builder | — | sickn33/agentic-awesome-skills marketing/comment-to-dm-cta | turns commenters into direct-message leads |
 | content-creator | builder | — | sickn33/agentic-awesome-skills marketing/content-creator | creates content from brief to finished piece |
-| copy-editing | builder | — | sickn33/agentic-awesome-skills marketing/copy-editing; alirezarezvani/claude-skills marketing-skill/skills/copy-editing | edits copy for clarity, grammar and style |
+| copy-editing | builder | — | sickn33/agentic-awesome-skills marketing/copy-editing; alirezarezvani/claude-skills marketing-skill/skills/copy-editing; coreyhaines31/marketingskills skills/copy-editing | edits copy for clarity, grammar and style |
 | developer-newsletter | builder | — | sickn33/agentic-awesome-skills marketing/developer-newsletter | writes newsletters for developers |
 | docs-as-marketing | builder | — | sickn33/agentic-awesome-skills marketing/docs-as-marketing | turns docs into marketing content that converts |
 | draft-my-comments | builder | — | sickn33/agentic-awesome-skills marketing/draft-my-comments | drafts social media comments in the writer's voice |
 | email-sequence | builder | — | sickn33/agentic-awesome-skills marketing/email-sequence; alirezarezvani/claude-skills marketing-skill/skills/email-sequence | writes a sequence of marketing emails |
 | get-seen-in-replies | builder | — | sickn33/agentic-awesome-skills marketing/get-seen-in-replies | writes replies that raise visibility |
 | headline-analyzer | reviewer | — | sickn33/agentic-awesome-skills content seo/headline-analyzer | judges headlines for promise, clarity and click |
-| linkedin-content-generator | builder | — | sickn33/agentic-awesome-skills marketing/linkedin-content-generator; alirezarezvani/claude-skills marketing/linkedin/skills/linkedin-content | writes LinkedIn posts and articles |
-| linkedin-profile-optimizer | builder | — | sickn33/agentic-awesome-skills marketing/linkedin-profile-optimizer; alirezarezvani/claude-skills marketing/linkedin/skills/linkedin-profile | improves a LinkedIn profile for search and visitors |
+| linkedin-content-generator | builder | — | sickn33/agentic-awesome-skills marketing/linkedin-content-generator; alirezarezvani/claude-skills marketing/linkedin/skills/linkedin-content; charlie947/social-media-skills skills/post-writer | writes LinkedIn posts and articles |
+| linkedin-profile-optimizer | builder | — | sickn33/agentic-awesome-skills marketing/linkedin-profile-optimizer; alirezarezvani/claude-skills marketing/linkedin/skills/linkedin-profile; charlie947/social-media-skills skills/profile-optimizer | improves a LinkedIn profile for search and visitors |
 | meta-description-writer | builder | — | sickn33/agentic-awesome-skills on-page optimization/meta-description-writer | writes meta descriptions under search length limits |
 | paragraph-keyword-optimizer | builder | — | sickn33/agentic-awesome-skills on-page optimization/paragraph-keyword-optimizer | rewrites paragraphs to include keywords naturally |
 | postel-writing | builder | — | sickn33/agentic-awesome-skills marketing/postel-writing | writes in the Postel style, plain and precise |
@@ -2529,6 +2538,18 @@ No source yet.
 | blog-write | builder | — | AgriciDaniel/claude-blog skills/blog-write | writes a new post for search rankings and AI citations |
 | content-humanizer | builder | — | alirezarezvani/claude-skills marketing-skill/skills/content-humanizer | makes a draft sound less like a machine: rhythm, specifics, voice |
 | source-audit | reviewer | — | alirezarezvani/claude-skills marketing-skill/skills/source-audit | checks link by link that each claim a draft cites is supported by its source |
+| content-matrix | builder | — | charlie947/social-media-skills skills/content-matrix | Turns a writer's themes and a set of post formats into a table of ideas. |
+| gemini-carousel | builder | — | charlie947/social-media-skills skills/gemini-carousel | Plans a post carousel slide by slide, with the image brief for each slide. |
+| graphic-designer | builder | — | charlie947/social-media-skills skills/graphic-designer | Makes the picture beside a post, choosing a drawn layout or a generated image. |
+| hook-generator | builder | — | charlie947/social-media-skills skills/hook-generator | Writes opening lines for a post, several of them to choose from. |
+| newsletter-voice | builder | — | charlie947/social-media-skills skills/newsletter-voice | Writes down how one person's newsletters should sound, as a guide for drafting them. |
+| niche-research | aide | — | charlie947/social-media-skills skills/niche-research | Finds the stories worth sharing in a subject from the past week, with links. |
+| pinned-comment | builder | — | charlie947/social-media-skills skills/pinned-comment | Writes the first comment under a post, in the writer's own voice. |
+| post-scorer | reviewer | — | charlie947/social-media-skills skills/post-scorer | Scores a draft post against what has worked for that writer before. |
+| quote-post | builder | — | charlie947/social-media-skills skills/quote-post | Makes a quote post: a short original line, and the picture that carries it. |
+| reels-scripting | builder | — | charlie947/social-media-skills skills/reels-scripting | Turns a short video worth copying into a script for the writer's own. |
+| voice-builder | builder | — | charlie947/social-media-skills skills/voice-builder | Builds a written profile of how one person writes, from samples and a short interview. |
+| youtube-thumbnail | builder | — | charlie947/social-media-skills skills/youtube-thumbnail | Plans a video thumbnail and the brief for making the image. |
 
 ### 27-4000 Media and Communication Equipment Workers
 
@@ -2697,14 +2718,14 @@ No source yet.
 | activation | builder | — | cbrock84/headcount plugins/revenue/skills/activation | gets new users from signup to their first real value |
 | chief-revenue-officer | aide | — | cbrock84/headcount plugins/revenue/skills/chief-revenue-officer | owns the revenue engine end to end: sales, pricing, success, retention |
 | deal-negotiation | builder | — | cbrock84/headcount plugins/revenue/skills/deal-negotiation | negotiates a deal without giving away the terms that matter |
-| outbound-prospecting | builder | — | cbrock84/headcount plugins/revenue/skills/outbound-prospecting | finds and qualifies prospects through cold, multi-channel outreach |
-| pricing-and-packaging | builder | — | cbrock84/headcount plugins/revenue/skills/pricing-and-packaging | sets price, packages and tiers with upgrade paths and paywalls |
-| referral-programs | builder | — | cbrock84/headcount plugins/revenue/skills/referral-programs; alirezarezvani/claude-skills marketing-skill/skills/referral-program | designs referral and affiliate programs with incentives and fraud control |
+| outbound-prospecting | builder | — | cbrock84/headcount plugins/revenue/skills/outbound-prospecting; coreyhaines31/marketingskills skills/prospecting | finds and qualifies prospects through cold, multi-channel outreach |
+| pricing-and-packaging | builder | — | cbrock84/headcount plugins/revenue/skills/pricing-and-packaging; coreyhaines31/marketingskills skills/pricing | sets price, packages and tiers with upgrade paths and paywalls |
+| referral-programs | builder | — | cbrock84/headcount plugins/revenue/skills/referral-programs; alirezarezvani/claude-skills marketing-skill/skills/referral-program; coreyhaines31/marketingskills skills/referrals | designs referral and affiliate programs with incentives and fraud control |
 | retention | builder | — | cbrock84/headcount plugins/revenue/skills/retention | diagnoses and reduces churn across cancellation, recovery and at-risk detection |
-| revenue-operations | builder | — | cbrock84/headcount plugins/revenue/skills/revenue-operations; alirezarezvani/claude-skills business-growth/skills/revenue-operations | runs lead routing, CRM hygiene and forecasting mechanics |
+| revenue-operations | builder | — | cbrock84/headcount plugins/revenue/skills/revenue-operations; alirezarezvani/claude-skills business-growth/skills/revenue-operations; coreyhaines31/marketingskills skills/revops | runs lead routing, CRM hygiene and forecasting mechanics |
 | sales-compensation-and-territory | builder | — | cbrock84/headcount plugins/revenue/skills/sales-compensation-and-territory | designs quotas, territories and commission plans that drive the behavior needed |
-| sales-enablement | builder | — | cbrock84/headcount plugins/revenue/skills/sales-enablement | builds pitch decks, battlecards, objections and demo scripts for sales |
-| cold-email | builder | — | sickn33/agentic-awesome-skills marketing/cold-email; alirezarezvani/claude-skills marketing-skill/skills/cold-email | writes cold outreach emails that get replies |
+| sales-enablement | builder | — | cbrock84/headcount plugins/revenue/skills/sales-enablement; coreyhaines31/marketingskills skills/sales-enablement | builds pitch decks, battlecards, objections and demo scripts for sales |
+| cold-email | builder | — | sickn33/agentic-awesome-skills marketing/cold-email; alirezarezvani/claude-skills marketing-skill/skills/cold-email; coreyhaines31/marketingskills skills/cold-email | writes cold outreach emails that get replies |
 | daily-gift | builder | — | sickn33/agentic-awesome-skills productivity/daily-gift | suggests a present suited to who it is for and what is being celebrated |
 | account-context | aide | — | anthropics/knowledge-work-plugins sales/skills/account-context | one account's whole picture, records, threads, documents and chatter, in a brief |
 | account-plan | builder | — | anthropics/knowledge-work-plugins sales/skills/account-plan | a strategic account plan: where it stands, who matters, what to do next |
@@ -2951,9 +2972,9 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2418 (5 built, 2413 not) |
+| rows | 2439 (5 built, 2434 not) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
-| sources assessed | 30 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills, cathrynlavery/diagram-design; 2026-11-20) |
+| sources assessed | 35 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills, cathrynlavery/diagram-design, coreyhaines31/marketingskills, blader/humanizer, charlie947/social-media-skills, mvanhorn/last30days-skill, wondelai/skills; 2026-11-20) |
 
 Which rows are built, and in what order, follows his word and the
 Blueprints being built; the registry only says what exists and what does not.
