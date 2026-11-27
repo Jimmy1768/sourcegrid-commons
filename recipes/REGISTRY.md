@@ -247,7 +247,7 @@ of a Recipe, never copied as a list.
 
 | id | one line | tier | status | source |
 | --- | --- | --- | --- | --- |
-| animation-video | animation written as code (Canvas, Three.js, HTML, or a Remotion or HyperFrames composition), the page recorded to video: motion graphics, explainers, 3D product scenes | 3 | — | Remotion; HyperFrames |
+| animation-video | animation written as code (Canvas, Three.js, HTML, or a Remotion or HyperFrames composition), the page recorded to video: motion graphics, explainers, 3D product scenes | 3 | — | Remotion; HyperFrames; cth9191/animate |
 
 ### B16. Figures (fits static-site)
 
