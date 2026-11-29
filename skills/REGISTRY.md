@@ -711,7 +711,7 @@ No source yet.
 | branch-and-worktree-workflow | builder | — | cbrock84/headcount plugins/technology/skills/branch-and-worktree-workflow | isolates work in its own branch or worktree and integrates cleanly |
 | chief-technology-officer | aide | — | cbrock84/headcount plugins/technology/skills/chief-technology-officer; alirezarezvani/claude-skills c-level-advisor/skills/cto-advisor | owns architecture, delivery, infrastructure and data platform |
 | cloud-infrastructure | builder | — | cbrock84/headcount plugins/technology/skills/cloud-infrastructure; alirezarezvani/claude-skills engineering-team/skills/aws-solution-architect; alirezarezvani/claude-skills engineering-team/skills/azure-cloud-architect; alirezarezvani/claude-skills engineering-team/skills/gcp-cloud-architect | designs and runs cloud infrastructure as code with isolation and cost in view |
-| code-review | reviewer | — | cbrock84/headcount plugins/technology/skills/code-review; anthropics/knowledge-work-plugins engineering/skills/code-review; alirezarezvani/claude-skills engineering-team/skills/code-reviewer | reviews a change for correctness, design and risk, and answers feedback |
+| code-review | reviewer | — | cbrock84/headcount plugins/technology/skills/code-review; anthropics/knowledge-work-plugins engineering/skills/code-review; alirezarezvani/claude-skills engineering-team/skills/code-reviewer; DietrichGebert/ponytail skills/ponytail-review | reviews a change for correctness, design and risk, and answers feedback |
 | completion-verification | reviewer | — | cbrock84/headcount plugins/technology/skills/completion-verification | verifies work is complete by running its checks and reading the output |
 | data-migration | builder | — | cbrock84/headcount plugins/technology/skills/data-migration | moves data between systems without loss or corruption |
 | implementation-planning | aide | — | cbrock84/headcount plugins/technology/skills/implementation-planning | turns a spec into an executable plan and drives it through review |
@@ -2105,7 +2105,7 @@ No source yet.
 | spec-driven-workflow | builder | — | alirezarezvani/claude-skills engineering/skills/spec-driven-workflow | writes a specification with acceptance criteria and extracts its tests |
 | sql-database-assistant | builder | — | alirezarezvani/claude-skills engineering/skills/sql-database-assistant | writes, fixes and speeds up SQL and ORM migrations |
 | tc-tracker | scribe | — | alirezarezvani/claude-skills engineering/skills/tc-tracker | creates and validates records of technical changes and hands them between sessions |
-| tech-debt-tracker | reviewer | — | alirezarezvani/claude-skills engineering/skills/tech-debt-tracker | finds, ranks and tracks technical debt in a codebase |
+| tech-debt-tracker | reviewer | — | alirezarezvani/claude-skills engineering/skills/tech-debt-tracker; DietrichGebert/ponytail skills/ponytail-debt (lists only the shortcuts skills/ponytail marks) | finds, ranks and tracks technical debt in a codebase |
 | agent-harness | builder | — | alirezarezvani/claude-skills engineering/agent-harness/skills/agent-harness | compiles a goal into a task plan and drives it to a verified close |
 | agenthub | builder | — | alirezarezvani/claude-skills engineering/agenthub/skills/agenthub | runs several agents on one task and keeps the best result |
 | autoresearch-agent | builder | — | alirezarezvani/claude-skills engineering/autoresearch-agent/skills/autoresearch-agent | improves a file against a metric by trial, keeping what wins |
@@ -2118,7 +2118,7 @@ No source yet.
 | human-gate | reviewer | — | alirezarezvani/claude-skills engineering/human-gate/skills/human-gate | puts a change on a review page and holds it until a person signs off |
 | llm-wiki | builder | — | alirezarezvani/claude-skills engineering/llm-wiki/skills/llm-wiki | keeps a linked notes vault current from the sources it ingests |
 | memory-engineering | builder | — | alirezarezvani/claude-skills engineering/memory-engineering/skills/memory-engineering | chooses an agent's memory design and prices what keeping it costs |
-| minimalist | builder | — | alirezarezvani/claude-skills engineering/minimalist | writes the least code, climbing a ladder from YAGNI to reuse and stdlib |
+| minimalist | builder | — | alirezarezvani/claude-skills engineering/minimalist; DietrichGebert/ponytail skills/ponytail | writes the least code, climbing a ladder from YAGNI to reuse and stdlib |
 | prompt-governance | builder | — | alirezarezvani/claude-skills engineering/prompt-governance/skills/prompt-governance | versions and releases production prompts with tests and an eval pipeline |
 | readme-polish | scribe | — | alirezarezvani/claude-skills engineering/readme-polish | makes an existing README scannable with badges, sections and examples |
 | skill-retro | reviewer | — | alirezarezvani/claude-skills engineering/skill-retro/skills/skill-retro | grades installed skills from real session history and backs the edits it proposes |
@@ -2132,6 +2132,7 @@ No source yet.
 | stage-launch | builder | — | alirezarezvani/claude-skills agent-launcher/skills/stage-launch | validates a finished build sheet and launches the agent from it |
 | wrap-up | scribe | — | alirezarezvani/claude-skills agent-launcher/skills/wrap-up | closes out a launched agent and lists what its owner now runs |
 | agent-decision-receipts | scribe | — | alirezarezvani/claude-skills ra-qm-team/skills/agent-decision-receipts | keeps a signed, tamper-evident receipt for each side-effecting action an agent takes |
+| ponytail-audit | reviewer | — | DietrichGebert/ponytail skills/ponytail-audit | audits a whole repository and ranks what to fix first |
 
 ### 15-2000 Mathematical Science Occupations
 
@@ -3035,9 +3036,9 @@ No source yet.
 | | |
 | --- | --- |
 | families | general + 98 minor groups in 23 major groups |
-| rows | 2501 (5 built, 2496 not) |
+| rows | 2502 (5 built, 2497 not) |
 | families with a row | 28 of 99 (general; 11-1000 Top Executives; 11-2000 Advertising, Marketing, Promotions, Public Relations, and Sales Managers; 11-3000 Operations Specialties Managers; 13-1000 Business Operations Specialists; 13-2000 Financial Specialists; 15-1200 Computer Occupations; 15-2000 Mathematical Science Occupations; 17-2000 Engineers; 19-1000 Life Scientists; 19-2000 Physical Scientists; 19-3000 Social Scientists and Related Workers; 21-1000 Counselors, Social Workers, and Other Community and Social Service Specialists; 23-1000 Lawyers, Judges, and Related Workers; 23-2000 Legal Support Workers; 25-3000 Other Teachers and Instructors; 25-4000 Librarians, Curators, and Archivists; 27-1000 Art and Design Workers; 27-3000 Media and Communication Workers; 27-4000 Media and Communication Equipment Workers; 29-9000 Other Healthcare Practitioners and Technical Occupations; 33-3000 Law Enforcement Workers; 39-7000 Tour and Travel Guides; 39-9000 Other Personal Care and Service Workers; 41-3000 Sales Representatives, Services; 43-3000 Financial Clerks; 43-4000 Information and Record Clerks; 43-6000 Secretaries and Administrative Assistants) |
-| sources assessed | 38 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills, cathrynlavery/diagram-design, coreyhaines31/marketingskills, blader/humanizer, charlie947/social-media-skills, mvanhorn/last30days-skill, wondelai/skills, heygen-com/hyperframes, abdiraimov-otabek/dashboard-design-skill, cth9191/animate; 2026-11-20) |
+| sources assessed | 39 (mattpocock/skills, karpathy/autoresearch, morluto/rea, cbrock84/headcount, The-Swarm-Corporation/AutoHedge, wheresryan22/anatomy, affaan-m/ECC, browser-use/video-use, AgriciDaniel/claude-seo, TauricResearch/TradingAgents, sickn33/agentic-awesome-skills, Donchitos/Claude-Code-Game-Studios, video-db/call.md, soumatheusgomes/editonny, Tejashmakwana/Motionmaxxing, Jakeschincariol/day-trader, mukul975/Anthropic-Cybersecurity-Skills, Owl-Listener/designer-skills, anthropics/skills, anthropics/knowledge-work-plugins, pbakaus/impeccable, Leonxlnx/taste-skill, nextlevelbuilder/ui-ux-pro-max-skill, VoltAgent/awesome-design-md, AgriciDaniel/claude-blog, AgriciDaniel/claude-ads, AgriciDaniel/claude-youtube, zubair-trabzada/geo-seo-claude, alirezarezvani/claude-skills, cathrynlavery/diagram-design, coreyhaines31/marketingskills, blader/humanizer, charlie947/social-media-skills, mvanhorn/last30days-skill, wondelai/skills, heygen-com/hyperframes, abdiraimov-otabek/dashboard-design-skill, cth9191/animate, DietrichGebert/ponytail; 2026-11-20) |
 
 Which rows are built, and in what order, follows his word and the
 Blueprints being built; the registry only says what exists and what does not.
