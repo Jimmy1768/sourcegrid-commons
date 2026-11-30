@@ -292,11 +292,11 @@ move a session from outside.
 reason against it where the work argues otherwise.* There are three kinds of
 session, and the model follows the kind rather than the lane.
 
-Discussion — Planning — runs on Opus 5.5 at high effort by default. Strategy
-and Recovery, in the workspace, run on Fable 5.2 at maximum, and Planning takes a
-hard question to Recovery under 2.3 — a spec for a new layer, anything that
-changes a contract — rather than reasoning past it alone. Implementation —
-Control — runs on Opus 5.5 at extra. Handler runs on Sonnet 5.5 at extra: it
+Discussion — Planning — runs on Sonnet 5.5 at medium. Strategy and Recovery,
+in the workspace, run on Fable 5.2 at medium, and act as preview and review:
+Planning sends every plan and spec to Recovery, or to Strategy on Strategy's
+track, under 2.3, before it is built. Implementation — Control — runs on Opus
+5.5 at high. Handler runs on Sonnet 5.5 at high: it
 carries a message and must not read or decide, and a less capable model is the
 safer one in the lane whose purpose is not to interpret what it holds. It is
 also the one lane where "this needs a bigger model" should never arise; if it
