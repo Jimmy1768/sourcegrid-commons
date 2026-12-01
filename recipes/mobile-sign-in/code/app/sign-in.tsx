@@ -2,7 +2,8 @@ import { useState } from "react";
 import { ActivityIndicator, Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { useRouter } from "expo-router";
 
-import { ApiError, createSession } from "../src/api";
+import { ApiError } from "../src/api";
+import { createSession } from "../src/sign-in";
 import { saveToken } from "../src/session";
 
 // The sign-in screen: the same email address and password the person uses on

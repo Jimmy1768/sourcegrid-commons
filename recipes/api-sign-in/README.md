@@ -4,7 +4,7 @@ Token sign-in for the api-service base: sign in, sign out, the current person, a
 
 ## What it is
 
-Sign-in for callers that are not browsers, laid on the api-service base and made a whole feature. The Expo `mobile-app` base signs in against it with the same email address and password a person uses on the web, and so can any other client that holds a token.
+Sign-in for callers that are not browsers, laid on the api-service base and made a whole feature. The phone half is the `mobile-sign-in` feature laid on the bare `mobile-app` base; it signs in against this API with the same email address and password a person uses on the web, and so can any other client that holds a token.
 
 What it gives:
 

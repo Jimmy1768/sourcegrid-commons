@@ -1,42 +1,13 @@
-import { useEffect, useState } from "react";
 import { ActivityIndicator, StyleSheet, Text, View } from "react-native";
-import { Link, Redirect } from "expo-router";
+import { Link } from "expo-router";
 
-import { ApiError, fetchMe, type User } from "../src/api";
-import { clearToken, useSession } from "../src/session";
+import { useSession } from "../src/session";
 
-// The home screen, and the app's first screen. With no token stored on this
-// phone it sends the person to the sign-in screen. With one, it shows who is
-// signed in, asking the API with the token, and a link to the settings screen.
-// A token the API no longer accepts, revoked on another device or by signing
-// out, is forgotten and the person is sent to sign in again.
+// The home screen, and the app's first screen. It makes no call to the API:
+// with no credential stored on this phone it says so; with one it says a
+// credential is held and offers a link to the settings screen.
 export default function HomeScreen() {
   const { loading, token } = useSession();
-  const [user, setUser] = useState<User | null>(null);
-  const [expired, setExpired] = useState(false);
-  const [problem, setProblem] = useState<string | null>(null);
-
-  useEffect(() => {
-    if (!token) return;
-    let active = true;
-
-    fetchMe(token)
-      .then((person) => {
-        if (active) setUser(person);
-      })
-      .catch(async (error: unknown) => {
-        if (error instanceof ApiError && error.status === 401) {
-          await clearToken();
-          if (active) setExpired(true);
-        } else if (active) {
-          setProblem(error instanceof Error ? error.message : "Something went wrong.");
-        }
-      });
-
-    return () => {
-      active = false;
-    };
-  }, [token]);
 
   if (loading) {
     return (
@@ -46,20 +17,22 @@ export default function HomeScreen() {
     );
   }
 
-  if (!token || expired) {
-    return <Redirect href="/sign-in" />;
-  }
-
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Home</Text>
-      <Text style={styles.text}>
-        {user ? `Signed in as ${user.email_address}` : "Signed in"}
-      </Text>
-      {problem ? <Text style={styles.problem}>{problem}</Text> : null}
-      <Link href="/settings" style={styles.link}>
-        Settings
-      </Link>
+      {token ? (
+        <>
+          <Text style={styles.text}>A credential is held on this device</Text>
+          <Link href="/settings" style={styles.link}>
+            Settings
+          </Link>
+        </>
+      ) : (
+        <>
+          <Text style={styles.text}>No credential on this device</Text>
+          <Text style={styles.text}>A layer puts one there.</Text>
+        </>
+      )}
     </View>
   );
 }
@@ -69,6 +42,5 @@ const styles = StyleSheet.create({
   container: { flex: 1, padding: 24, gap: 12 },
   title: { fontSize: 28, fontWeight: "700" },
   text: { fontSize: 16 },
-  problem: { fontSize: 14, color: "#b00020" },
   link: { fontSize: 18, color: "#0a60d8", marginTop: 12 },
 });
