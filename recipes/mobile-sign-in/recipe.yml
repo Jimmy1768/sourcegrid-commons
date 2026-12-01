@@ -1,0 +1,7 @@
+id: mobile-sign-in
+kind: feature
+fits: [mobile-app]
+# Token sign-in on the phone, laid on the mobile-app base. It replaces the
+# base's home and settings screens with signed-in views and adds the sign-in
+# screen and the sign-in, sign-out and who-is-signed-in calls. The README's
+# What to wire names the files this layer replaces.

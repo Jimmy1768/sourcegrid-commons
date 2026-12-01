@@ -1,51 +1,15 @@
-import { useEffect, useState } from "react";
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from "react-native";
-import { Redirect, useRouter } from "expo-router";
+import { useRouter } from "expo-router";
 
-import { apiBaseUrl, destroySession, fetchMe, type User } from "../src/api";
+import { apiBaseUrl } from "../src/api";
 import { clearToken, useSession } from "../src/session";
 
-// The settings screen: who is signed in, which server the app talks to, and
-// the Sign out button. Signing out asks the API to revoke the token, then
-// forgets it on this phone. The token is forgotten even when the API cannot be
-// reached, so the person is never stuck signed in; a token left unrevoked is
-// the cost, and the API's own sign-out is the only way to revoke it.
+// The settings screen: which server the app talks to, and the Forget this
+// device button. Forgetting clears the credential on the phone and goes to the
+// first screen. This screen makes no call to the API.
 export default function SettingsScreen() {
   const router = useRouter();
-  const { loading, token } = useSession();
-  const [user, setUser] = useState<User | null>(null);
-  const [busy, setBusy] = useState(false);
-
-  useEffect(() => {
-    if (!token) return;
-    let active = true;
-
-    fetchMe(token)
-      .then((person) => {
-        if (active) setUser(person);
-      })
-      .catch(() => {
-        // The home screen is where a refused token is handled; this screen
-        // simply shows no email address.
-      });
-
-    return () => {
-      active = false;
-    };
-  }, [token]);
-
-  async function signOut() {
-    if (busy || !token) return;
-    setBusy(true);
-    try {
-      await destroySession(token);
-    } catch {
-      // A 401 means the token was already revoked; any other failure still
-      // signs the person out of this phone.
-    }
-    await clearToken();
-    router.replace("/sign-in");
-  }
+  const { loading } = useSession();
 
   if (loading) {
     return (
@@ -55,18 +19,14 @@ export default function SettingsScreen() {
     );
   }
 
-  if (!token) {
-    return <Redirect href="/sign-in" />;
+  async function forgetDevice() {
+    await clearToken();
+    router.replace("/");
   }
 
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Settings</Text>
-
-      <View style={styles.row}>
-        <Text style={styles.label}>Signed in as</Text>
-        <Text style={styles.value}>{user ? user.email_address : "..."}</Text>
-      </View>
 
       <View style={styles.row}>
         <Text style={styles.label}>Server</Text>
@@ -75,11 +35,10 @@ export default function SettingsScreen() {
 
       <Pressable
         accessibilityRole="button"
-        style={[styles.button, busy && styles.buttonBusy]}
-        onPress={signOut}
-        disabled={busy}
+        style={styles.button}
+        onPress={forgetDevice}
       >
-        {busy ? <ActivityIndicator color="#ffffff" /> : <Text style={styles.buttonText}>Sign out</Text>}
+        <Text style={styles.buttonText}>Forget this device</Text>
       </Pressable>
     </View>
   );
@@ -99,6 +58,5 @@ const styles = StyleSheet.create({
     alignItems: "center",
     marginTop: 12,
   },
-  buttonBusy: { opacity: 0.7 },
   buttonText: { color: "#ffffff", fontSize: 16, fontWeight: "600" },
 });

@@ -4,7 +4,7 @@ An API-only Rails base: JSON under /api/v1, a paging concern, one error shape an
 
 ## What it is
 
-The base every API feature is laid on: a Rails 8.1 app in API-only mode, on PostgreSQL, that answers JSON and never a page. It is the other half of the phone app: the Expo `mobile-app` base talks to it, and so can any other client.
+The base every API feature is laid on: a Rails 8.1 app in API-only mode, on PostgreSQL, that answers JSON and never a page. It is the other half of the phone app: the Expo `mobile-app` base talks to it, with `mobile-sign-in` as its sign-in half, and so can any other client.
 
 What it holds:
 

@@ -1,9 +1,9 @@
 import Constants from "expo-constants";
 
-// The small client for the API the phone app signs in against: the api-service
-// base with api-sign-in laid on it. One function for each call the app makes.
-// Every function takes the token it needs as an argument, so this file keeps
-// no state; src/session.ts keeps the token.
+// The small client for the API the phone app talks to: the api-service base,
+// with or without a feature laid on it. One function for each call the app
+// makes. Every function takes the credential it needs as an argument, so this
+// file keeps no state; src/session.ts keeps the credential.
 
 export type User = { id: number; email_address: string };
 export type Item = { id: number; name: string };
@@ -45,7 +45,10 @@ function parse(text: string): unknown {
   }
 }
 
-async function request(
+// The one request helper underneath every call. Exported so a feature laid on
+// this base can make calls whose verbs are not POST, without keeping its own
+// copy of the error handling.
+export async function request(
   method: string,
   path: string,
   options: { token?: string; body?: unknown } = {}
@@ -84,31 +87,16 @@ export async function fetchStatus(): Promise<{ status: string; version: string }
   return (await request("GET", "/status")) as { status: string; version: string };
 }
 
-// POST /api/v1/sessions: sign in. Answers the token and the person. A wrong
-// email address or password throws an ApiError with status 401.
-export async function createSession(
-  emailAddress: string,
-  password: string,
-  deviceName: string
-): Promise<{ token: string; user: User }> {
-  const body = { email_address: emailAddress, password, device_name: deviceName };
-  return (await request("POST", "/sessions", { body })) as { token: string; user: User };
+// POST to an API path with a JSON body, reading the API's one error shape.
+// The body is sent as JSON and the answer is returned parsed; a failed call
+// throws ApiError with the HTTP status and the API's code.
+export async function postJson(path: string, body: unknown, token?: string): Promise<unknown> {
+  return request("POST", path, { body, token });
 }
 
-// DELETE /api/v1/sessions: sign out. The server revokes the token.
-export async function destroySession(token: string): Promise<void> {
-  await request("DELETE", "/sessions", { token });
-}
-
-// GET /api/v1/me: the person the token belongs to. A revoked or unknown token
-// throws an ApiError with status 401.
-export async function fetchMe(token: string): Promise<User> {
-  const data = (await request("GET", "/me", { token })) as { user: User };
-  return data.user;
-}
-
-// GET /api/v1/items?page=&size=: one page of the list, and how many pages
-// there are. The API holds a size above its ceiling to the ceiling.
-export async function fetchItems(token: string, page = 1, size = 25): Promise<Page<Item>> {
-  return (await request("GET", `/items?page=${page}&size=${size}`, { token })) as Page<Item>;
+// GET one page of a paged API list. The answer has the same shape for every
+// list: { items, page, size, total, pages }.
+export async function getPage<T>(path: string, page = 1, token?: string): Promise<Page<T>> {
+  const separator = path.includes("?") ? "&" : "?";
+  return (await request("GET", `${path}${separator}page=${page}`, { token })) as Page<T>;
 }
