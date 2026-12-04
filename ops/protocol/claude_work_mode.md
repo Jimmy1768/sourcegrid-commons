@@ -236,6 +236,10 @@ Director and says it is asking.
 **9.3** `ADVICE` may point at a file under `advice/<repo>/`. That file is
 Recovery's own work product, not an archived message.
 
+**9.4** `ADVICE` on design names the design files Recovery read for it in its
+current context. After its context is summarised, it reads them again before
+advising. Design `ADVICE` that names none is a note.
+
 ## 10. Claude Code mechanics
 
 Verified behaviour of the harness. Not rules — what you need in order to read a
@@ -339,3 +343,30 @@ The move itself waits for a turn boundary. The tool grants access at once and
 moves the working directory — Bash, relative paths, project settings — when the
 current turn ends. So the check belongs in a later turn: a `pwd` in the same
 turn still shows the old directory, and that is not the failure above.
+
+## 11. A session whose word is withdrawn
+
+**11.1** Only the Director withdraws a session's word. He names the session and
+the period. No session declares it of a peer.
+
+**11.2** Strategy sends his sentence, verbatim, as a `NOTICE` to every Planning.
+
+**11.3** Each Planning replies `ACK` and reads, changing nothing, what entered
+its repository or its plans on that session's word in the period: advice acted
+on, reviews passed, handoffs, findings and decisions recorded, and anything
+built or assigned from them. Each is checked against the repository's own
+files.
+
+**11.4** The result goes to the Director in three lists: agrees with the
+repository; rests only on that session's relay of his words; not read.
+
+**11.5** From the notice until he restores it, that session's `ADVICE`, review
+and relayed quotes count for nothing new. A review that would have gone to it
+goes to Strategy.
+
+**11.6** A repair is a separate step and needs his word. A decision recorded on
+a relayed quote is confirmed or struck by him alone.
+
+**11.7** The withdrawn session gives no design advice, re-reads the design
+files its repository context names, and tells the Director what it re-read. It
+does not restore itself.
