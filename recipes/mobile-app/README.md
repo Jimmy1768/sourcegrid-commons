@@ -31,7 +31,7 @@ Left out, each its own feature or a later version: push notifications, deep link
 
 ## The files
 
-- `package.json`: the app's scripts (`start`, `android`, `ios`, `test`, `lint`), Expo SDK 54 with `expo-router`, `expo-secure-store`, `expo-constants`, `expo-linking`, `expo-status-bar`, `react-native-screens` and `react-native-safe-area-context`; for development and test `jest` with the `jest-expo` preset (set in its `jest` field), `@testing-library/react-native`, `react-test-renderer`, `eslint` with `eslint-config-expo`, and `typescript`. `main` is `expo-router/entry`.
+- `package.json`: the app's scripts (`start`, `android`, `ios`, `test`, `lint`), Expo SDK 54 with `expo-router`, `expo-secure-store`, `expo-constants`, `expo-linking`, `expo-status-bar`, `react-native-screens` and `react-native-safe-area-context`, and `expo-camera` and `@react-native-async-storage/async-storage` for features that use them; for development and test `jest` with the `jest-expo` preset (set in its `jest` field), `@testing-library/react-native`, `react-test-renderer`, `eslint` with `eslint-config-expo`, and `typescript`. `main` is `expo-router/entry`.
 - `app.json`: the app's name, slug and URL scheme, the `expo-router` and `expo-secure-store` plugins, typed routes. It holds no server address and asks for no camera, push or other phone permission.
 - `tsconfig.json`: extends Expo's base, strict.
 - `babel.config.js`: Expo's own Babel preset. Metro finds it on its own, but Jest's transform only reads this file, so without it the tests cannot read the app's JSX and TypeScript.
@@ -68,7 +68,7 @@ The tests are the reviewer's, written under `__tests__/` and run by Jest with Ex
 - With a credential stored, the first screen says a credential is held on this device.
 - `Forget this device` clears the credential and goes to the first screen.
 
-The house check runs this Recipe through four steps in its assembled folder: `npm ci`, `npx jest --ci`, `npx expo lint` and `npm audit`. `npm ci` installs from the `package-lock.json` this Recipe carries; with `--offline`, from the local cache only. Its record of the run says the Node version and the Expo SDK it tested against.
+The house check runs this Recipe through four steps in its assembled folder: `npm ci`, `npx jest --ci`, `npx expo lint` and `npx audit-ci@7.1.0`, which is skipped under `--offline`. `npm ci` installs from the `package-lock.json` this Recipe carries; with `--offline`, from the local cache only. Its record of the run says the Node version and the Expo SDK it tested against.
 
 ## Checks it meets
 
