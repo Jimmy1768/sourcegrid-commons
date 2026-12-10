@@ -25,7 +25,7 @@ No app store is involved. The app opens through a local preview, in the simulato
 
 Where the API is: when `EXPO_PUBLIC_API_URL` is set, in the shell that starts Expo, it names the API whole, for instance `EXPO_PUBLIC_API_URL=http://192.168.1.20:3000 npx expo start`. When it is not set, the app takes the API to run on the computer that serves the app to the phone, at port 3000. An Android emulator reaches the computer at `10.0.2.2` and may need the variable. The calls go over plain http on the local network; an API on a server needs https.
 
-`package-lock.json` is not carried: nothing here can resolve one. `npm ci` needs it, so whoever first builds from this Recipe runs `npm install` once, which makes it, and keeps it. The version ranges in `package.json` are Expo SDK 54's; `npx expo install --check` confirms them.
+`package-lock.json` is carried, and `npm ci` installs exactly what it pins; where nothing can be fetched, `npm ci --offline` installs it from the local cache. The version ranges in `package.json` are Expo SDK 54's; `npx expo install --check` confirms them. `package.json` also holds `expo-camera` and `@react-native-async-storage/async-storage`, at the versions `npx expo install` picks for SDK 54, for features that use them; the base itself uses neither, and a project that uses the camera adds its `app.json` plugin and permission texts by hand.
 
 Left out, each its own feature or a later version: push notifications, deep links, camera, offline sync, store builds and updates, sign-up, password reset on the phone, sign-in through outside providers, and deployment. Sign-in itself is the `mobile-sign-in` feature.
 
@@ -68,7 +68,7 @@ The tests are the reviewer's, written under `__tests__/` and run by Jest with Ex
 - With a credential stored, the first screen says a credential is held on this device.
 - `Forget this device` clears the credential and goes to the first screen.
 
-The house check runs this Recipe through four steps in its assembled folder: `npm ci`, `npx jest --ci`, `npx expo lint` and `npm audit`. Because this Recipe carries no `package-lock.json`, the check first runs `npm install` once to make it, then `npm ci`. Its record of the run says the Node version and the Expo SDK it tested against.
+The house check runs this Recipe through four steps in its assembled folder: `npm ci`, `npx jest --ci`, `npx expo lint` and `npm audit`. `npm ci` installs from the `package-lock.json` this Recipe carries; with `--offline`, from the local cache only. Its record of the run says the Node version and the Expo SDK it tested against.
 
 ## Checks it meets
 

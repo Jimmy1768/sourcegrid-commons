@@ -14,7 +14,9 @@
     "preset": "jest-expo"
   },
   "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
     "expo": "~54.0.37",
+    "expo-camera": "~17.0.10",
     "expo-constants": "~18.0.0",
     "expo-linking": "~8.0.0",
     "expo-router": "~6.0.24",
