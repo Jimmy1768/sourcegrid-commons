@@ -51,6 +51,7 @@ What this feature changes in the base, and where:
 - `app/settings.tsx`: replaced whole with the signed-in settings screen. It shows who is signed in and the server, and its Sign out button revokes the token through the API and then clears it on the phone.
 - `app/sign-in.tsx`: added; expo-router makes its `/sign-in` route.
 - `src/sign-in.ts`: added; the API calls use the base's `postJson` and its token argument. The base's `src/api.ts` keeps no sign-in calls.
+- `__tests__/home-screen.test.js`: replaced whole with this feature's test of the signed-in first screen, because the base's test of the bare first screen would fail on it.
 
 The base's `src/session.ts`, `src/api.ts` and other files are not changed.
 
@@ -58,8 +59,9 @@ The base's `src/session.ts`, `src/api.ts` and other files are not changed.
 
 The tests are the reviewer's, written under this feature's test folder and run by Jest with Expo's own `jest-expo` preset. They prove:
 
-- With no token stored, the app shows the sign-in screen.
-- With a token stored, the app shows Home and "Signed in as".
+- With no token stored, the first screen sends the person to `/sign-in`.
+- With a token stored, it shows "Home" and "Signed in as <email>".
+- A token the API refuses with 401 is forgotten and the person is sent to sign in.
 
 The home-screen smoke test this feature carries is the reviewer's copy of the base's smoke test shape, against the signed-in home screen.
 
