@@ -4,4 +4,4 @@ fits: [mobile-app]
 # A runtime permission prompt with its fallbacks, laid on the mobile-app base:
 # the four states of an Expo permission answer, an ask-once controller, a hook
 # that takes any Expo permission hook, and a gate that shows a notice for each
-# state. It adds files only and changes none of the base's.
+# state. It adds files, and replaces the base's app.json whole with one that adds the expo-camera plugin and its permission text.

@@ -56,7 +56,7 @@ What a project connects to this feature, and where:
 - A way to the screen: a link or button to `/pair` from a screen of the project's own.
 - A choice of Dependent: a list from `listPairings`, with `choose` and `forget`, on a screen of the project's own.
 - The header: if the project's API serves one device for several Dependents on one credential, send `DEPENDENT_HEADER` with the chosen `dependent_id`, and set its value.
-- `app.json`: add the `expo-camera` plugin, with the text the system shows when it asks for the camera, by hand.
+- `app.json`: the `expo-camera` plugin and its camera permission text come with app-permissions, laid beneath this Recipe, whose README says which sentence to replace.
 
 No package is added. The base already holds `expo-camera`, so its `package.json` and `package-lock.json` are laid unchanged.
 
