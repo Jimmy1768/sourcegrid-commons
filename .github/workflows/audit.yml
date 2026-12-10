@@ -1,0 +1,41 @@
+# The weekly online audit of every Recipe that carries packages. All the work
+# is in ops/audit-recipes.mjs, which finds the Recipes with a lockfile and
+# audits each: npm lockfiles with audit-ci at the version recipes/check pins,
+# Gemfile.locks with bundler-audit at the version the script pins. A red run
+# is the notice; its log names each red Recipe and each advisory.
+#
+# It needs no secret and only reads the repository. Each action is pinned by
+# its full commit hash, with the tag it was read from in a comment.
+name: audit
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Monday 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "24"
+
+      # The runner's own Ruby; bundler-audit at the version the script pins,
+      # installed into a folder of the run's own so no root is needed.
+      - name: Install bundler-audit
+        env:
+          GEM_HOME: ${{ runner.temp }}/gems
+        run: gem install bundler-audit --version "$(node ops/audit-recipes.mjs --bundler-audit-version)" --no-document
+
+      - name: Audit every Recipe
+        env:
+          GEM_HOME: ${{ runner.temp }}/gems
+        run: node ops/audit-recipes.mjs
