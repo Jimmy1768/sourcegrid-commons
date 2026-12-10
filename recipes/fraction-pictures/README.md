@@ -84,7 +84,7 @@ The rest of `code/` is the base's and stays as it is. `__tests__/` is the review
 
 What a project connects to this feature, and where:
 
-- `package.json`: this Recipe's file replaces the base's, whole. It is the base's with one line added, `react-native-svg` at `15.12.1`, the version Expo SDK 54 asks for; `npx expo install --check` confirms it. The base carries no `package-lock.json`, and neither does this Recipe, so whoever first builds from it runs `npm install` once, which makes the lock file, and keeps it.
+- `package.json`: this Recipe's file replaces the base's, whole. It is the base's with one line added, `react-native-svg` at `15.12.1`, the version Expo SDK 54 asks for; `npx expo install --check` confirms it. This Recipe carries its own `package-lock.json`, as the base does, and `npm ci` installs exactly what it pins; where nothing can be fetched, `npm ci --offline` installs it from the local cache.
 - Where a reply's text is drawn: this Recipe changes no screen, because only the project knows where a Tutor reply is drawn. Wherever that is, for each fenced block call `rendererFor(blockText)`; when it gives a renderer, draw `<Renderer text={blockText} question={...} choices={...} onAnswer={...} active={...} picked={...} theme={...} />`, and when it gives `null`, draw the text as it is. `question` and `choices` are the reply's own question and list. `active` is true only for the newest question, and `picked` is the words the child picked once it is past.
 - The theme: pass the project's colours as `theme`, using the names in *Generic names*. Any value left out takes its default.
 - The answer: `onAnswer` receives the button's words, exactly as the Tutor wrote them, and the project sends them as the child's reply.
@@ -100,7 +100,7 @@ The tests are the reviewer's, written under `__tests__/` and run by Jest with Ex
 - The component: the labels, the fading of an older question, the marking of the picked button, and a tap sending the button's words.
 - The table: the word `fraction` finds the fraction renderer, and an unknown word finds nothing.
 
-The house check runs this Recipe through four steps on the base with this feature laid over it: `npm ci`, `npx jest --ci`, `npx expo lint` and `npm audit`. The Jest tests are proven by that check on the person's own machine, which has the network; no check inside a build installs anything. A build's own tests look only at the tree: the files are there, `package.json` pins react-native-svg, `recipe.yml` fits mobile-app, this README has its sections in order, and `DESIGN.md` is there.
+The house check runs this Recipe through four steps on the base with this feature laid over it: `npm ci`, `npx jest --ci`, `npx expo lint` and `npx audit-ci@7.1.0`, which is skipped under `--offline`. The Jest tests are proven by that check on the person's own machine, which has the network; no check inside a build installs anything. A build's own tests look only at the tree: the files are there, `package.json` pins react-native-svg, `recipe.yml` fits mobile-app, this README has its sections in order, and `DESIGN.md` is there.
 
 ## Checks it meets
 
