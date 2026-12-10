@@ -59,6 +59,10 @@ Added, each under `code/src/permissions/`:
 - `usePermission.ts`: a hook that takes an Expo permission hook's answer and its request function, and returns the state, an `ask` that follows the controller, and a `retry`. The screen asks once when it opens.
 - `PermissionGate.tsx`: one component that shows its children when ready and a notice for each other state, with `DEFAULT_WORDS` for the words.
 
+Replaced whole, at `code/`:
+
+- `app.json`: the base's, with the `expo-camera` plugin added to its plugins, asking for the camera only (its microphone options are off), and the camera permission text "Allow this app to use the camera.", which the project replaces with its own sentence.
+
 The tests are under `code/__tests__/`; see *The tests*.
 
 ## Generic names
@@ -74,7 +78,7 @@ What a project connects to this feature, and where:
 - The permission: pass the Expo hook's answer and request function to `usePermission`, from the screen that needs it: `useCameraPermissions` for the camera, and the matching permission hook of expo-media-library, expo-location or expo-notifications for the others; a package the base does not hold is the project's to add.
 - The gate: wrap the thing that needs the permission in `PermissionGate`, with the hook's `state` and `retry`.
 - The words: pass the project's own words as `words`. Any word left out takes its default.
-- `app.json`: the permission's plugin and the text the system shows when it asks (on iOS, the usage description) are the project's own, written by hand. This Recipe adds none and changes no base file.
+- `app.json`: replaced whole by this Recipe's, which is the base's with the `expo-camera` plugin added and the text the system shows when it asks for the camera (on iOS, the usage description). Replace that sentence, "Allow this app to use the camera.", with the project's own. Any other permission's plugin and text are the project's to add.
 
 It uses `expo-linking`, which the base already holds, for "Open settings". It adds no package, so the base's `package.json` and `package-lock.json` are laid unchanged.
 
