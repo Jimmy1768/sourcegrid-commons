@@ -10,25 +10,25 @@ An event raises one notification for the account holder. The notification keeps 
 
 Added:
 
-- app/models/notification.rb: the notification, its event, its message in full, its holder, and its three deliveries in order, and the one way to raise one for an event.
-- app/models/delivery.rb: one delivery, its channel (console, email or push), its status, and why it did not go when it did not; it performs its own channel.
-- app/models/push_subscription.rb: the push subscription a holder keeps.
-- app/services/push_service.rb: the push service, generically named, standing in locally.
-- app/mailers/notification_mailer.rb: the email delivery, through ActionMailer.
-- app/views/notification_mailer/notification.html.erb: the email, carrying the message in full.
-- app/controllers/notifications_controller.rb: the console: a holder's own messages and no one else's.
-- app/views/notifications/index.html.erb: the list, each message shown in full.
-- db/migrate/20261015120000_create_notifications.rb: the notifications table.
-- db/migrate/20261015120001_create_deliveries.rb: the deliveries table.
-- db/migrate/20261015120002_create_push_subscriptions.rb: the push subscriptions table.
-- test/models/notification_test.rb: the model tests.
-- test/controllers/notifications_controller_test.rb: the console test.
+- `app/models/notification.rb`: the notification, its event, its message in full, its holder, and its three deliveries in order, and the one way to raise one for an event.
+- `app/models/delivery.rb`: one delivery, its channel (console, email or push), its status, and why it did not go when it did not; it performs its own channel.
+- `app/models/push_subscription.rb`: the push subscription a holder keeps.
+- `app/services/push_service.rb`: the push service, generically named, standing in locally.
+- `app/mailers/notification_mailer.rb`: the email delivery, through ActionMailer.
+- `app/views/notification_mailer/notification.html.erb`: the email, carrying the message in full.
+- `app/controllers/notifications_controller.rb`: the console: a holder's own messages and no one else's.
+- `app/views/notifications/index.html.erb`: the list, each message shown in full.
+- `db/migrate/20261015120000_create_notifications.rb`: the notifications table.
+- `db/migrate/20261015120001_create_deliveries.rb`: the deliveries table.
+- `db/migrate/20261015120002_create_push_subscriptions.rb`: the push subscriptions table.
+- `test/models/notification_test.rb`: the model tests.
+- `test/controllers/notifications_controller_test.rb`: the console test.
 
 Changed, whole, each described under What to wire:
 
-- app/models/user.rb: the holder's messages and their push subscription.
-- config/routes.rb: the console's route.
-- db/seeds.rb: one holder with one message.
+- `app/models/user.rb`: the holder's messages and their push subscription.
+- `config/routes.rb`: the console's route.
+- `db/seeds.rb`: one holder with one message.
 
 ## Generic names
 
