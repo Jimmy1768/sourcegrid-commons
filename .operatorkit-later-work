@@ -1,0 +1,2 @@
+# The commons' stand-in of later work, for the Floor's check of a reviewer's tests.
+node ops/registry-later-work.mjs --in-copy skills/REGISTRY.md tools/REGISTRY.md
