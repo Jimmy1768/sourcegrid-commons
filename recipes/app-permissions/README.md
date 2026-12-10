@@ -21,7 +21,7 @@ When the prompt is asked:
 
 The screen has one view for each state. While loading it shows a spinner. When denied it shows a message and a retry button. When blocked it shows a message and an "Open settings" button, which opens the phone's Settings for the app, and no retry. When ready it shows the thing itself. Every word on these views is the project's to replace.
 
-The states and the ask-once controller were taken from shengfukung-wenfu/mobile, app/tenant/camera_session.js lines 1 to 21 and camera_surface.js lines 13 to 35. That app's words, notice and button components, and its scan lock are not taken.
+The states and the ask-once controller were taken from shengfukung-wenfu/mobile, camera_session.js lines 1 to 21 and camera_surface.js lines 13 to 35, in its camera screen code. That app's words, notice and button components, and its scan lock are not taken.
 
 ### How to run it
 
