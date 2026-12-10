@@ -52,7 +52,7 @@ The tests are under `code/__tests__/`; see *The tests*.
 
 What a project connects to this feature, and where:
 
-- The server: the redeem route `POST /api/v1/device_links`, taking `{ code, device_name, platform }` and answering 200 with `{ credential, dependent_id, display_name }`, or 404 for a code that is used, expired or unknown. That is the server half's (see *Not in this version*).
+- The server: the redeem route `POST /api/v1/device_links`, taking `{ code, device_name, platform }` and answering 200 with `{ credential, dependent_id, display_name }`, or 404 for a code that is used, expired or unknown. That is the server half's, `recipes/device-pairing-server`, laid on api-service with api-sign-in beneath it.
 - A way to the screen: a link or button to `/pair` from a screen of the project's own.
 - A choice of Dependent: a list from `listPairings`, with `choose` and `forget`, on a screen of the project's own.
 - The header: if the project's API serves one device for several Dependents on one credential, send `DEPENDENT_HEADER` with the chosen `dependent_id`, and set its value.
@@ -79,7 +79,7 @@ The house check runs this Recipe on the base with app-permissions beneath it, th
 
 ## Not in this version, the server half
 
-This is the phone half alone. It does not include the server half, which is a later Recipe:
+This is the phone half alone. It does not include the server half, which is its own Recipe, `recipes/device-pairing-server`:
 
 - the console's QR and the one-time code;
 - the redeem route itself;
