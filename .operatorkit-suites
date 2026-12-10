@@ -1,0 +1,2 @@
+# The commons' own suites, which the Floor runs before a change, at its check and at its landing. Only suites green on main are listed.
+. node --test tests/mobile-recipes-contract.test.cjs
