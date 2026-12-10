@@ -1,0 +1,9 @@
+id: device-pairing
+kind: feature
+fits: [mobile-app]
+builds_on: [app-permissions]
+# The phone half of device pairing, laid on the mobile-app base with
+# app-permissions beneath it: scan a one-time code, redeem it with the API for
+# a credential of the device's own, and keep the Dependents this device holds.
+# It adds files only; the base's package.json, which holds expo-camera, is laid
+# unchanged. The server half is a later Recipe.
