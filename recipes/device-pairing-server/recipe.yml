@@ -1,0 +1,9 @@
+id: device-pairing-server
+kind: feature
+fits: [api-service]
+builds_on: [api-sign-in]
+# The server half of device pairing, laid on the api-service base with
+# api-sign-in beneath it: a signed-in User asks for a one-time code for one of
+# their Dependents, a phone redeems the code for a credential of its own, and
+# the User lists the devices that hold the Dependent and removes any of them.
+# The phone half is device-pairing, laid on mobile-app.
