@@ -203,7 +203,7 @@ of a Recipe, never copied as a list.
 | camera-upload | camera and photo upload to file-uploads | 3 | — | expo-camera, expo-image-picker |
 | in-app-purchase | store purchases and subscriptions | 3 | — | RevenueCat or react-native-iap |
 | ota-updates | over-the-air updates | 3 | — | expo-updates |
-| app-permissions | runtime permission prompts with fallbacks | 3 | — | Expo guides |
+| app-permissions | runtime permission prompts with fallbacks | 3 | built | Expo guides; shengfukung-wenfu/mobile |
 | store-release | facts about managing the Apple and Google developer consoles and store review, each with its source and the date read, given when a person asks and re-read from time to time; the Workshop gives these facts and does not submit, publish or distribute an app | 3 | — | Apple's and Google's own developer pages, in our words; Expo guides |
 | fraction-pictures | fraction circles and strips drawn from a block in the Tutor's reply, with answer buttons and arrows to the shapes (react-native-svg) | 3 | built | react-native-svg; Khan Academy's Perseus label-image in spirit |
 | mobile-sign-in | token sign-in on the phone — the sign-in screen and the signed-in views — against api-service with api-sign-in laid on it (fits mobile-app) | 3 | built | Expo templates; DojoMate-Expo |
@@ -274,6 +274,6 @@ enforcement landscape is.
 
 ## Counts
 
-Built: 13 of 116 rows (three bases, ten features). Draft: 1. None: 102. By tier: 16, 40, 60; of the thirteen built, four are tier 1, six tier 2 and three tier 3. Which
+Built: 14 of 116 rows (three bases, eleven features). Draft: 1. None: 101. By tier: 16, 40, 60; of the fourteen built, four are tier 1, six tier 2 and four tier 3. Which
 rows are built, and in what order, follows his word and the Workshop's users' projects;
 the registry only says what exists and what does not.
