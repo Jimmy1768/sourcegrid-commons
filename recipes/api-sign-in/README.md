@@ -58,4 +58,4 @@ The tests are the reviewer's, written under `test/` with a `users` fixture. They
 
 ## Checks it meets
 
-`none`: the Map this Recipe was built under lists no checks. What the tests model: the four outcomes the spec names for signing in and out, and the test login that `db/seeds.rb` makes in development and this README lists.
+`none`: the Map this Recipe was built under lists no checks. What the tests model: the four outcomes the spec names for signing in and out.
