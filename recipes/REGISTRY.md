@@ -204,7 +204,7 @@ of a Recipe, never copied as a list.
 | in-app-purchase | store purchases and subscriptions | 3 | — | RevenueCat or react-native-iap |
 | ota-updates | over-the-air updates | 3 | — | expo-updates |
 | app-permissions | runtime permission prompts with fallbacks | 3 | — | Expo guides |
-| store-release | builds and store submission (EAS) | 3 | — | Expo guides |
+| store-release | facts about managing the Apple and Google developer consoles and store review, each with its source and the date read, given when a person asks and re-read from time to time; the Workshop gives these facts and does not submit, publish or distribute an app | 3 | — | Apple's and Google's own developer pages, in our words; Expo guides |
 | fraction-pictures | fraction circles and strips drawn from a block in the Tutor's reply, with answer buttons and arrows to the shapes (react-native-svg) | 3 | built | react-native-svg; Khan Academy's Perseus label-image in spirit |
 | mobile-sign-in | token sign-in on the phone — the sign-in screen and the signed-in views — against api-service with api-sign-in laid on it (fits mobile-app) | 3 | built | Expo templates; DojoMate-Expo |
 
