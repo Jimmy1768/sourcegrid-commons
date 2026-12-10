@@ -68,6 +68,9 @@ Which file each platform uses: the Expo phone app uses `FractionPicture.tsx` and
 Changed:
 
 - `package.json`: the base's file whole, with `react-native-svg` added to its dependencies.
+- `package-lock.json`: the base's lock whole, with `react-native-svg` and the packages it needs added.
+
+Left as the base has it: `.gitignore`, the same file.
 
 The rest of `code/` is the base's and stays as it is. `__tests__/` is the reviewer's; see *The tests*.
 

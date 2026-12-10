@@ -25,7 +25,7 @@ There are no credentials and no master key. Before production the app needs its 
 
 ## The files
 
-- `Gemfile`: Rails 8.1, `pg`, `puma`, `bcrypt`, `bootsnap` and `tzinfo-data`. For development and test, `debug`, `brakeman` and `rubocop-rails-omakase`. `bcrypt` is here, though nothing in this base uses it, so `api-sign-in` need not change the Gemfile.
+- `Gemfile`, `Gemfile.lock`: Rails 8.1, `pg`, `puma`, `bcrypt`, `bootsnap` and `tzinfo-data`. For development and test, `debug`, `brakeman` and `rubocop-rails-omakase`. `bcrypt` is here, though nothing in this base uses it, so `api-sign-in` need not change the Gemfile.
 - `.ruby-version`: the Ruby the app runs on.
 - `.gitignore`: Rails' own, with the schema dump added. What it excludes is never part of this Recipe.
 - `.rubocop.yml`: Rails' omakase style, which `bin/rubocop` checks.
@@ -45,7 +45,6 @@ There are no credentials and no master key. Before production the app needs its 
   - `puma.rb`: the web server.
 - `db/seeds.rb`: empty but for a comment, since the base has no tables.
 - `test/`: the reviewer's; see *The tests*.
-- `lib/tasks/`, `log/`, `tmp/`: empty but for Rails' keep files.
 
 ## Generic names
 

@@ -34,6 +34,7 @@ Where the API is: when `EXPO_PUBLIC_API_URL` is set, in the shell that starts Ex
 - `src/sign-in.ts`: the sign-in, sign-out and who-is-signed-in calls.
 - `app/index.tsx`: the base's home screen, replaced with the signed-in view and 401 handling.
 - `app/settings.tsx`: the base's settings screen, replaced with the Sign out button and the signed-in person.
+- `__tests__/home-screen.test.js`: the base's test of the first screen, replaced with this feature's test of the signed-in first screen.
 
 The base's other files stay as they are.
 

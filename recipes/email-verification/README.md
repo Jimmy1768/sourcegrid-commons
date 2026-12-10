@@ -29,6 +29,7 @@ Added:
 - `app/views/email_verification_mailer/change_notice.html.erb` and `change_notice.text.erb` - the note to the old address.
 - `db/migrate/20261117120000_add_email_verification_to_users.rb` - the three columns on the users table sign-in made.
 - `test/fixtures/users.yml` - this Recipe's own copy of sign-in's users fixture, with both users confirmed.
+- `test/integration/email_verification_test.rb` - the reviewer's test; see *The tests*.
 
 Changed, whole, each described under *What to wire*:
 

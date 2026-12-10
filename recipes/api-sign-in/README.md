@@ -27,6 +27,7 @@ Added:
 - `app/controllers/api/v1/sessions_controller.rb`: sign in and sign out.
 - `app/controllers/api/v1/me_controller.rb`: the current person.
 - `db/migrate/20261101120000_create_users.rb` and `db/migrate/20261101120001_create_api_tokens.rb`. Their stamps are this Recipe's generation; the person's app gets its own.
+- `test/fixtures/users.yml` and `test/integration/api_sign_in_test.rb`: the reviewer's; see *The tests*.
 
 Changed, whole, each described under *What to wire*: `app/controllers/api/v1/base_controller.rb`, `config/routes.rb`, `db/seeds.rb`.
 
