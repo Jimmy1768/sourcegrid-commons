@@ -1,0 +1,9 @@
+id: ota-updates
+kind: feature
+fits: [mobile-app]
+# Updates sent to installed phones without a store review, laid on the
+# mobile-app base: check for an update when the app comes to the foreground,
+# at most once in ten minutes, download it, and say it is ready; the app
+# applies it when it chooses. It replaces package.json and package-lock.json
+# whole, adding expo-updates, and app.json whole, adding the runtime version
+# and the updates address the project sets.
