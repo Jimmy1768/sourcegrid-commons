@@ -131,7 +131,7 @@ of a Recipe, never copied as a list.
 
 | id | one line | tier | status | source |
 | --- | --- | --- | --- | --- |
-| file-uploads | attachments to S3 with image variants and direct upload | 1 | — | Active Storage; Golden-Template, Spot-Rails |
+| file-uploads | attachments to S3 with image variants and direct upload | 1 | — | Active Storage; Golden-Template, Spot-Rails; API half: recipes/api-file-uploads |
 | rich-text | a rich-text editor with attachments | 2 | — | Action Text |
 | cms-pages | editable pages and a menu | 3 | — | open source |
 | media-gallery | albums of images and video | 3 | — | Active Storage |

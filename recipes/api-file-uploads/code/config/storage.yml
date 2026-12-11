@@ -1,0 +1,10 @@
+# Where Active Storage keeps the files: the server's own disk, under storage/,
+# and under tmp/storage/ in the tests, so a test run never touches the files
+# of development. config/application.rb names this service.
+#
+# S3 and the other cloud services are Active Storage's own: a project adds one
+# here with its gem (for S3, aws-sdk-s3, which this Recipe does not add) and
+# names it in config/application.rb or an environment file.
+local:
+  service: Disk
+  root: <%= Rails.root.join(Rails.env.test? ? "tmp/storage" : "storage") %>
