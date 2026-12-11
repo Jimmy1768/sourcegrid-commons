@@ -1,0 +1,12 @@
+id: device-pairing-console
+kind: feature
+fits: [web-app]
+builds_on: [linked-accounts]
+# The console of device pairing, laid on the web-app base with sign-in and
+# linked-accounts beneath it: a signed-in person's page for one of their
+# Dependents shows a one-time code as a QR to scan with the phone, lists the
+# phones paired, and removes one. It carries its own copy of the server
+# half's pairing tables and redeem route, under the same names, so a phone
+# built from device-pairing pairs with it unchanged. It adds rqrcode to the
+# Gemfile, and replaces the Gemfile, its lock, user.rb, dependent.rb and
+# routes.rb of the Recipes beneath it whole.

@@ -1,0 +1,32 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "#{@dependent.name}'s phones" %>
+
+<h1><%= @dependent.name %>'s phones</h1>
+
+<% if @code %>
+  <section id="pairing_code">
+    <p>Scan this with the phone, in the app's pairing screen. It works once, until <%= l @pairing_code.expires_at, format: :short %>.</p>
+    <div class="qr"><%= pairing_qr_svg(@code) %></div>
+    <p><code><%= @code %></code></p>
+  </section>
+<% end %>
+
+<%= button_to "Pair a phone", dependent_pairing_codes_path(@dependent) %>
+
+<h2>Paired phones</h2>
+
+<% if @device_links.any? %>
+  <ul id="device_links">
+    <% @device_links.each do |link| %>
+      <li>
+        <%= link.device_name %> (<%= link.platform %>), paired <%= l link.created_at, format: :short %>
+        <%= button_to "Remove", device_link_path(link), method: :delete %>
+      </li>
+    <% end %>
+  </ul>
+<% else %>
+  <p>No phone is paired.</p>
+<% end %>
+
+<%= link_to "Back to #{@dependent.name}", dependent_path(@dependent) %>
