@@ -1,0 +1,10 @@
+id: push
+kind: feature
+fits: [mobile-app]
+builds_on: [app-permissions]
+# The phone half of push notifications, laid on the mobile-app base with
+# app-permissions beneath it: ask for permission once, get the phone's Expo
+# push address, register it with the API, and show a notification that
+# arrives while the app is open. It replaces package.json and
+# package-lock.json whole, adding expo-notifications, and app-permissions'
+# app.json whole, adding its plugin. The server half is push-server.
