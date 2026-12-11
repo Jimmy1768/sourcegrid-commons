@@ -1,0 +1,9 @@
+id: deep-links
+kind: feature
+fits: [mobile-app]
+# Links into the app, laid on the mobile-app base: read a link that opens the
+# app into the screen it names and its parameters, refusing one that is not
+# the app's own, make a link to one of the app's own screens, and a screen
+# for a link that names none. It adds files only: the base's scheme, its
+# router and expo-linking already route a link, and its app.json and
+# package.json are laid unchanged.

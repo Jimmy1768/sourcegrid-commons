@@ -199,7 +199,7 @@ of a Recipe, never copied as a list.
 | --- | --- | --- | --- | --- |
 | push | push notifications with device tokens and a notify channel | 3 | — | expo-notifications; server half: recipes/push-server |
 | offline-sync | local cache and sync on reconnect | 3 | — | open source |
-| deep-links | universal links into screens | 3 | — | expo-router |
+| deep-links | universal links into screens | 3 | — | expo-router; recipes/deep-links |
 | camera-upload | camera and photo upload to file-uploads | 3 | — | expo-camera, expo-image-picker |
 | in-app-purchase | store purchases and subscriptions | 3 | — | RevenueCat or react-native-iap |
 | ota-updates | over-the-air updates | 3 | — | expo-updates |
