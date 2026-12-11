@@ -12,7 +12,7 @@ Token sign-in for the phone, laid on the `mobile-app` base and built on `api-sig
 
 The phone keeps one thing: the token, in the secure store under the key `api-token`, through the base's `src/session.ts`. Not the password, not the person's details.
 
-This feature holds exactly what the bare base loses. It replaces the base's `app/index.tsx` and `app/settings.tsx`, and adds `app/sign-in.tsx` and `src/sign-in.ts`. The base's other files stay. The API calls are made over the base's `postJson` and its token argument.
+This feature holds exactly what the bare base loses. It replaces the base's `app/index.tsx` and `app/settings.tsx`, and adds `app/sign-in.tsx` and `src/sign-in.ts`. The base's other files stay, but for `__tests__/home-screen.test.js`, which it replaces with its own test of the signed-in first screen. The API calls are made over the base's `postJson` and its token argument.
 
 Its own word for the home screen before the API answers: "Not signed in".
 
