@@ -1,0 +1,10 @@
+id: api-file-uploads
+kind: feature
+fits: [api-service]
+builds_on: [api-sign-in]
+# File uploads for the API, laid on the api-service base with api-sign-in
+# beneath it: a client with a token sends a file, lists its own, reads one's
+# details, downloads its bytes and deletes it, kept by Active Storage on the
+# server's own disk. Active Storage ships with Rails, so no gem is added; it
+# replaces the base's config/application.rb and .gitignore, and api-sign-in's
+# user.rb and routes.rb, whole.
