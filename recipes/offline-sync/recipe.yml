@@ -1,0 +1,8 @@
+id: offline-sync
+kind: feature
+fits: [mobile-app]
+# Working with no signal, laid on the mobile-app base: what the app last read
+# is kept and shown at once, a write made offline waits in an outbox and is
+# sent in order when a call next works, and a hook says whether the API was
+# reached. It adds files only, on AsyncStorage, which the base already holds;
+# the base's package.json is laid unchanged.
