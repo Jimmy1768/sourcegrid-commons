@@ -1,0 +1,10 @@
+id: camera-upload
+kind: feature
+fits: [mobile-app]
+builds_on: [app-permissions]
+# Taking or choosing a photo and sending it to the API, laid on the
+# mobile-app base with app-permissions beneath it: the camera sits behind
+# app-permissions' gate, and the photo goes to api-file-uploads' uploads call
+# with the base's credential. It replaces package.json and package-lock.json
+# whole, adding expo-image-picker, and app-permissions' app.json whole, adding
+# its plugin and permission texts.
