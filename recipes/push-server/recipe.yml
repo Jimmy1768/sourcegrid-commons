@@ -1,0 +1,9 @@
+id: push-server
+kind: feature
+fits: [api-service]
+builds_on: [api-sign-in]
+# Push to phones, laid on the api-service base with api-sign-in beneath it: a
+# signed-in phone registers the push address Expo gave it, and the project's
+# own code sends a notification to a person's phones through Expo's push
+# service. It adds files, and replaces api-sign-in's user.rb and routes.rb
+# whole. The phone half, asking for the address, is its own Recipe.

@@ -197,7 +197,7 @@ of a Recipe, never copied as a list.
 
 | id | one line | tier | status | source |
 | --- | --- | --- | --- | --- |
-| push | push notifications with device tokens and a notify channel | 3 | — | expo-notifications |
+| push | push notifications with device tokens and a notify channel | 3 | — | expo-notifications; server half: recipes/push-server |
 | offline-sync | local cache and sync on reconnect | 3 | — | open source |
 | deep-links | universal links into screens | 3 | — | expo-router |
 | camera-upload | camera and photo upload to file-uploads | 3 | — | expo-camera, expo-image-picker |
