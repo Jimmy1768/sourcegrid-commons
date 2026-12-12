@@ -1,0 +1,8 @@
+# The Conventions of mobile-app, read first: every feature on it adds to these and changes none.
+language: TypeScript
+runtime: Node, Expo
+runner: jest
+command: npx jest --ci
+test_dirs: [__tests__]
+file_pattern: "*.test.{ts,tsx,js,jsx}"
+frameworks: [jest-expo, "@testing-library/react-native"]

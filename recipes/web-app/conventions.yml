@@ -1,0 +1,8 @@
+# The Conventions of web-app, read first: every feature on it adds to these and changes none.
+language: Ruby
+runtime: Ruby, Rails
+runner: minitest
+command: bin/rails test
+test_dirs: [test]
+file_pattern: "*_test.rb"
+frameworks: [rails/test_help]

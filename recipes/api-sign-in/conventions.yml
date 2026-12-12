@@ -1,0 +1,3 @@
+# Read after the Conventions of: api-service. Adds to them; changes none.
+extends: [api-service]
+adds: none
