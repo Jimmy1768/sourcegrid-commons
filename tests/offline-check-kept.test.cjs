@@ -10,7 +10,7 @@ for (const lock of [false, true]) {
     assert.deepEqual(commands.slice(0, -1), [
       ['node', '-v'], ['npm', '-v'],
       ...(!lock ? [['npm', 'install']] : []),
-      ['npm', 'ci'], ['npx', 'jest', '--ci'], ['npx', 'expo', 'lint'],
+      ['npm', 'ci'], ['npx', 'jest', '--ci'], ['npx', 'jest', '--ci', '__tests__/conventions-probe.test.ts'], ['npx', 'expo', 'lint'],
     ]);
     assert.deepEqual(commands.at(-1).slice(0, 3), ['npx', 'audit-ci@7.1.0', '--config']);
     assert.match(commands.at(-1)[3], /recipes\/demo\/audit-ci\.jsonc$/);
@@ -36,7 +36,7 @@ for (const keep of [false, true]) {
     assert.match(result.output, /every step passed/);
     const steps = railsCommands(result);
     assert.deepEqual(steps.map(e => [e.tool, ...e.args]), [
-      ['setup', '--skip-server'], ['rails', 'test'], ['rubocop'], ['brakeman', '--no-pager'],
+      ['setup', '--skip-server'], ['rails', 'test'], ['rails', 'test', 'test/conventions_probe_test.rb'], ['rubocop'], ['brakeman', '--no-pager'],
     ]);
     const init = result.events.find(e => e.tool === 'initdb');
     assert.ok(init, 'a server is initialized');

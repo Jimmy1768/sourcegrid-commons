@@ -14,7 +14,7 @@ for (const lock of [false, true]) {
     assert.deepEqual(nodeCommands(result), [
       ['node', '-v'], ['npm', '-v'],
       ...(!lock ? [['npm', 'install', '--offline']] : []),
-      ['npm', 'ci', '--offline'], ['npx', 'jest', '--ci'], ['npx', 'expo', 'lint'],
+      ['npm', 'ci', '--offline'], ['npx', 'jest', '--ci'], ['npx', 'jest', '--ci', '__tests__/conventions-probe.test.ts'], ['npx', 'expo', 'lint'],
     ]);
     const lines = result.output.split('\n').filter(line => /audit/i.test(line) && /skip/i.test(line));
     assert.equal(lines.length, 1, 'one audit-skipped line is printed');
@@ -38,7 +38,7 @@ for (const flags of [['--offline', '--keep'], ['--keep', '--offline']]) {
     passed(result);
     assert.match(result.output, /--offline[^\n]*(?:no effect|nothing|does not|only|unchanged|ignor)/i, 'explain that offline changes nothing for Rails');
     assert.deepEqual(railsCommands(result).map(e => [e.tool, ...e.args]), [
-      ['setup', '--skip-server'], ['rails', 'test'], ['rubocop'], ['brakeman', '--no-pager'],
+      ['setup', '--skip-server'], ['rails', 'test'], ['rails', 'test', 'test/conventions_probe_test.rb'], ['rubocop'], ['brakeman', '--no-pager'],
     ]);
     assert.equal(result.events.some(e => e.tool === 'npm'), false);
     assert.equal(result.events.filter(e => e.tool === 'initdb').length, 1);
@@ -53,7 +53,7 @@ test('offline Rails without keep still stops and deletes its PostgreSQL', () => 
   const result = exercise(['demo', '--offline'], { rails: true });
   passed(result);
   assert.match(result.output, /--offline[^\n]*(?:no effect|nothing|does not|only|unchanged|ignor)/i);
-  assert.equal(railsCommands(result).length, 4);
+  assert.equal(railsCommands(result).length, 5);
   assert.equal(result.events.filter(e => e.tool === 'pg_ctl' && e.args.includes('stop')).length, 1);
   assert.equal(result.serverFolders.length, 0);
 });
