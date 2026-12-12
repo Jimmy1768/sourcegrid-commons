@@ -27,6 +27,20 @@
 # package the install fails and the check stops there. On a Rails app
 # --offline changes nothing, and the check says so. The flag may sit beside
 # --keep, in either order.
+#
+# Each Recipe carries recipes/<id>/conventions.yml, its Conventions: how work
+# built from it is tested (see recipes/README.md). After the README's first
+# line, the check stops, naming the cause, when the file of the Recipe, of its
+# base or of a feature beneath it is missing, does not parse, has a key outside
+# the closed set, lacks a key a base needs, has a feature state a key it may
+# not, or has a feature's extends differ from its recipe.yml. Once the app is
+# assembled it proves the Conventions true of the code, in the assembled copy
+# only: the declared command is the one this check runs for that kind; every
+# test file lies under a declared test folder and matches the declared name
+# pattern, and nothing else under a test folder looks like a test; and the
+# probe, one trivial passing test written at the first declared test folder,
+# named by the pattern, which the declared command, run on that file only,
+# must pass as exactly one test. The probe is removed before the next step.
 
 require "yaml"
 require "json"
@@ -80,6 +94,39 @@ NODE_STEPS = [
   %w[npx expo lint],
   NODE_AUDIT
 ].freeze
+
+# The test step of each kind: what a Recipe's Conventions must name as its
+# command, and what the probe runs.
+RAILS_TEST = STEPS[1]
+NODE_TEST = NODE_STEPS[1]
+
+# A Recipe's Conventions: the file, and its closed set of keys. A base states
+# every BASE key; a feature states only extends and adds, and adds is the word
+# none or additions to the ADDABLE keys.
+CONVENTIONS = "conventions.yml"
+CONVENTION_KEYS = %w[language runtime runner command test_dirs file_pattern frameworks].freeze
+FEATURE_CONVENTION_KEYS = %w[extends adds].freeze
+ADDABLE_CONVENTION_KEYS = %w[test_dirs file_pattern frameworks].freeze
+
+# The probe: one trivial passing test, for each kind, named by the stem and the
+# Conventions' file_pattern.
+PROBE_STEM = { rails: "conventions_probe", node: "conventions-probe" }.freeze
+PROBE_BODY = {
+  rails: <<~RB,
+    require "test_helper"
+
+    class ConventionsProbeTest < ActiveSupport::TestCase
+      test "the Conventions find this test" do
+        assert_equal 2, 1 + 1
+      end
+    end
+  RB
+  node: <<~JS
+    test("the Conventions find this test", () => {
+      expect(1 + 1).toBe(2);
+    });
+  JS
+}.freeze
 
 # The environment every step runs in. rbenv's shim, which started this
 # script, put its own Ruby first on the PATH and exported its choice, so a
@@ -147,6 +194,148 @@ def check_readme(id)
   return if lines[1].to_s.strip.empty?
 
   stop "recipes/#{id}/README.md: the second line is not blank, so the first line runs on"
+end
+
+# Step 2b: the Conventions of the Recipe, of its base and of each feature
+# beneath it, each in its closed form.
+def load_conventions(id, recipe)
+  where = "recipes/#{id}/#{CONVENTIONS}"
+  file = File.join(RECIPES, id, CONVENTIONS)
+  stop "#{where} is missing; every Recipe states its Conventions there (see recipes/README.md)" unless File.file?(file)
+  data = begin
+    YAML.safe_load(File.read(file))
+  rescue StandardError => e
+    stop "#{where} does not parse: #{e.message}"
+  end
+  stop "#{where} is not a map of keys" unless data.is_a?(Hash)
+  if recipe["kind"] == "base"
+    extra = data.keys - CONVENTION_KEYS
+    stop "#{where}: #{extra.join(', ')} is not a Conventions key" unless extra.empty?
+    missing = CONVENTION_KEYS - data.keys
+    stop "#{where}: a base needs #{missing.join(', ')}" unless missing.empty?
+    %w[test_dirs frameworks].each { |k| stop "#{where}: #{k} must be a list" unless data[k].is_a?(Array) }
+  else
+    forbidden = data.keys & CONVENTION_KEYS
+    stop "#{where}: a feature may not state #{forbidden.join(', ')}; only extends and adds" unless forbidden.empty?
+    extra = data.keys - FEATURE_CONVENTION_KEYS
+    stop "#{where}: #{extra.join(', ')} is not a Conventions key" unless extra.empty?
+    missing = FEATURE_CONVENTION_KEYS - data.keys
+    stop "#{where}: a feature needs #{missing.join(', ')}" unless missing.empty?
+    want = recipe["fits"] + recipe["builds_on"]
+    unless data["extends"] == want
+      stop "#{where}: extends #{data['extends'].inspect} differs from recipe.yml's fits then builds_on #{want.inspect}"
+    end
+    adds = data["adds"]
+    unless adds == "none" || (adds.is_a?(Hash) && !adds.empty?)
+      stop "#{where}: adds must be the word none or additions of #{ADDABLE_CONVENTION_KEYS.join(', ')}"
+    end
+    if adds.is_a?(Hash)
+      wrong = adds.keys - ADDABLE_CONVENTION_KEYS
+      stop "#{where}: adds may not state #{wrong.join(', ')}; only #{ADDABLE_CONVENTION_KEYS.join(', ')}" unless wrong.empty?
+    end
+  end
+  data
+end
+
+# The merged view of a Recipe on its base: the base's keys, then each feature
+# beneath in the order it is laid, then the Recipe's own adds, appended.
+def merged_conventions(base, chain, conventions)
+  view = conventions[base].dup
+  view["test_dirs"] = Array(view["test_dirs"]).dup
+  view["file_pattern"] = Array(view["file_pattern"]).dup
+  view["frameworks"] = Array(view["frameworks"]).dup
+  chain.each do |d|
+    adds = conventions[d]["adds"]
+    next unless adds.is_a?(Hash)
+
+    ADDABLE_CONVENTION_KEYS.each { |k| view[k] |= Array(adds[k]) }
+  end
+  view
+end
+
+def fnmatch_any?(patterns, name)
+  patterns.any? { |p| File.fnmatch?(p, name, File::FNM_EXTGLOB) }
+end
+
+def under_any?(dirs, rel)
+  dirs.any? { |d| rel.start_with?("#{d.chomp('/')}/") }
+end
+
+# What looks like a test by each runner's own rule, and, for Rails, what may
+# sit under test/ without being one: helpers, fixtures, and mailer previews.
+def looks_like_test?(kind, rel)
+  if kind == :node
+    rel.match?(/\.[jt]sx?\z/) && (rel.split("/").include?("__tests__") || rel.match?(/\.(test|spec)\.[jt]sx?\z/))
+  else
+    rel.end_with?("_test.rb")
+  end
+end
+
+def test_support?(kind, rel)
+  return false unless kind == :rails
+
+  parts = rel.split("/")
+  parts.include?("fixtures") || parts.include?("test_helpers") || rel.end_with?("_helper.rb") ||
+    rel.match?(%r{(\A|/)mailers/previews/[^/]+_preview\.rb\z}) || !rel.end_with?(".rb")
+end
+
+# Proofs 1 and 2, on the assembled app.
+def prove_conventions(id, base, dir, kind, view)
+  want = (kind == :node ? NODE_TEST : RAILS_TEST).join(" ")
+  unless view["command"] == want
+    stop "recipes/#{base}/#{CONVENTIONS}: command #{view['command'].inspect} differs from #{want.inspect}, the command this check runs"
+  end
+  files = Dir.glob("**/*", File::FNM_DOTMATCH, base: dir).reject do |rel|
+    rel.split("/").include?("node_modules") || !File.file?(File.join(dir, rel))
+  end
+  files.each do |rel|
+    name = File.basename(rel)
+    if looks_like_test?(kind, rel)
+      unless under_any?(view["test_dirs"], rel)
+        stop "#{rel} is a test, and lies under none of #{id}'s Conventions test_dirs #{view['test_dirs'].inspect}"
+      end
+      unless fnmatch_any?(view["file_pattern"], name)
+        stop "#{rel} is a test, and its name matches none of #{id}'s Conventions file_pattern #{view['file_pattern'].inspect}"
+      end
+    elsif under_any?(view["test_dirs"], rel) && !test_support?(kind, rel) && (kind == :rails || rel.match?(/\.[cm]?[jt]sx?\z/))
+      stop "#{rel} lies under a Conventions test folder, matches none of #{view['file_pattern'].inspect}, and is no helper or fixture"
+    end
+  end
+  say "Conventions of #{id} on #{base}: command #{want}; #{files.count { |r| looks_like_test?(kind, r) }} test files, each under #{view['test_dirs'].join(', ')} and named #{view['file_pattern'].join(' or ')}"
+end
+
+# The probe's file name: the stem in place of the pattern's *, and the first
+# choice of each {a,b} group.
+def probe_name(kind, pattern)
+  name = pattern.sub("*", PROBE_STEM[kind]).gsub(/\{([^},]*)[^}]*\}/) { Regexp.last_match(1) }
+  stop "the Conventions file_pattern #{pattern.inspect} names no file the probe can be" if name.match?(/[*?\[{]/)
+  name
+end
+
+# Proof 3: write the probe, run the declared command on it alone, require exit
+# 0 and exactly one test found, then remove it.
+def probe_conventions(dir, kind, view, env)
+  rel = File.join(view["test_dirs"].first, probe_name(kind, view["file_pattern"].first))
+  path = File.join(dir, rel)
+  stop "the probe #{rel} would replace a file of the app" if File.exist?(path)
+  FileUtils.mkdir_p(File.dirname(path))
+  File.write(path, PROBE_BODY[kind])
+  command = view["command"].split + [rel]
+  say "Conventions probe: #{command.join(' ')}  (in #{dir})"
+  out, status = Open3.capture2e(env, *command, chdir: dir)
+  out = out.dup.force_encoding(Encoding::UTF_8).scrub
+  puts out
+  found = if kind == :node
+            out[/^Tests:.*?(\d+) total/, 1]&.to_i
+          else
+            out[/(\d+) runs?, \d+ assertions?/, 1]&.to_i
+          end
+  unless status.success? && found == 1
+    stop "the Conventions probe failed: #{command.join(' ')} exited #{status.exitstatus.inspect} and found #{found || "no"} tests, not exactly 1; its own output is above"
+  end
+  say "Conventions probe passed: one test found and passed"
+ensure
+  FileUtils.rm_f(path) if path
 end
 
 def wire_section(id)
@@ -383,6 +572,9 @@ end
 
 check_readme(id)
 
+conventions = {}
+([id] + bases + below).uniq.each { |r| conventions[r] = load_conventions(r, recipes[r]) }
+
 bases.each do |base|
   dir = Dir.mktmpdir("commons-#{id}-on-#{base}-")
   say "assembling #{base} in #{dir}"
@@ -395,8 +587,10 @@ bases.each do |base|
 
   # An Expo app: four Node steps in place of the four Rails ones, and a record
   # that says the Node version and the Expo SDK it tested against.
-  if node_app?(dir)
-    facts = check_node(dir)
+view = merged_conventions(base, recipe["kind"] == "feature" ? below + [id] : [], conventions)
+if node_app?(dir)
+  prove_conventions(id, base, dir, :node, view)
+  facts = check_node(dir)
     NODE_STEPS.each do |command|
       # --offline: audit-ci needs the network, so it is not run, and the check says so.
       if offline && command == NODE_AUDIT
@@ -417,12 +611,14 @@ bases.each do |base|
       end
       run(dir, offline && command == NODE_CI ? command + NODE_OFFLINE : command, NODE_ENV)
       installed_sdk(dir, facts) if command == NODE_CI
+      probe_conventions(dir, :node, view, NODE_ENV) if command == NODE_TEST
     end
     say "#{id} on #{base}: every step passed; tested on Node #{facts[:node]} (npm #{facts[:npm]}) and Expo SDK #{facts[:sdk]}; the app is at #{dir} (npm ci, then expo start, starts it there)"
     next
   end
 
   say "--offline changes nothing for a Rails app; it runs as without the flag" if offline
+  prove_conventions(id, base, dir, :rails, view)
   check_ruby(dir)
   server = nil
   begin
@@ -433,7 +629,10 @@ bases.each do |base|
       start_postgresql(server)
       env = CHILD_ENV.merge(postgresql_env(server))
     end
-    STEPS.each { |command| run(dir, command, env) }
+STEPS.each do |command|
+  run(dir, command, env)
+  probe_conventions(dir, :rails, view, env) if command == RAILS_TEST
+end
     # Step 5: keep the folder and say where it is.
     if server && !keep
       say "#{id} on #{base}: every step passed; the app is at #{dir} (its PostgreSQL goes with this run; with --keep, bin/dev starts it there)"

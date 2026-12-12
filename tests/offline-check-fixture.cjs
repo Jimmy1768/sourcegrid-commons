@@ -53,12 +53,19 @@ if (tool === 'pg_ctl') {
   if (args.includes('stop')) fs.rmSync(pid, { force: true });
 }
 if (tool === 'psql') console.log('17.4');
+// The Conventions probe: the test command run on one file finds that one test.
+if (tool === 'npx' && args[0] === 'jest' && args.length > 2) console.error('Tests:       1 passed, 1 total');
+if (tool === 'rails' && args[0] === 'test' && args.length > 1) console.log('1 runs, 1 assertions, 0 failures, 0 errors, 0 skips');
 `;
   function executable(file) {
     fs.writeFileSync(file, stub);
     fs.chmodSync(file, 0o755);
   }
   for (const tool of ['rsync', 'node', 'npm', 'npx', 'ruby', 'initdb', 'pg_ctl', 'psql']) executable(path.join(tools, tool));
+  const conventions = options.rails
+    ? 'language: Ruby\nruntime: Ruby, Rails\nrunner: minitest\ncommand: bin/rails test\ntest_dirs: [test]\nfile_pattern: "*_test.rb"\nframeworks: [rails/test_help]\n'
+    : 'language: TypeScript\nruntime: Node, Expo\nrunner: jest\ncommand: npx jest --ci\ntest_dirs: [__tests__]\nfile_pattern: "*.test.{ts,tsx,js,jsx}"\nframeworks: [jest-expo]\n';
+  fs.writeFileSync(path.join(root, 'recipes/demo/conventions.yml'), options.conventions ?? conventions);
   if (options.rails) {
     fs.writeFileSync(path.join(code, '.ruby-version'), '4.0.7\n');
     fs.mkdirSync(path.join(code, 'bin'));
