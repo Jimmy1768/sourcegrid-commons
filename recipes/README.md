@@ -12,7 +12,11 @@ while writing the spec, and the spec names the Recipes a build uses, as many
 as it needs. The builder adapts what it reads; it does not paste it in: "each
 Delegate will use excel-sheet differently, that's why they do not
 direct-copy the code — it's a read, which is the boost."
-The reviewer reads none: its standard stays the Map's checks and the spec.
+The reviewer reads a Recipe's Conventions, its `conventions.yml`, and nothing
+else of it; the builder reads both, the Conventions and the code. The
+Conventions are read in order, base first: a feature's file is meaningless
+without its base's, which carries the runner and the command for every
+feature on it.
 
 The size test: if the builder would have to write code rather than adapt
 it, the Recipe is too small.
@@ -42,6 +46,23 @@ first.
   `feature`. A feature adds `fits`, the bases it is laid on, and
   `builds_on`, the features laid beneath it first, in order, or leaves
   `builds_on` out.
+- **`conventions.yml`.** The Recipe's Conventions: how work built from it is
+  tested, apart from its code, so the reviewer can be handed this file and
+  nothing else. A closed set of keys, each value a short plain word or a
+  list of them. A base states all seven: `language`; `runtime`, names only,
+  no version; `runner`; `command`, exactly the test step `recipes/check` runs
+  for that kind; `test_dirs`, the folders tests live in; `file_pattern`, the
+  names the command finds; `frameworks`, the libraries the tests use. A
+  feature adds and never changes: its first line is `# Read after the
+  Conventions of: <its base>, <its builds_on>. Adds to them; changes none.`,
+  then `extends`, its base and then its `builds_on`, in order, and `adds`,
+  the word `none` or additions to `test_dirs`, `file_pattern` and
+  `frameworks`. It holds no code and nothing of what a correct build
+  contains. The files are read in order, base first, and a feature's file
+  is meaningless without its base's. The check stops on a file out of this
+  form, and proves the Conventions true of the code: the command is the check's
+  own, every test lies under its folders and matches its pattern, and one
+  probe test written there is found and passes.
 - **`code/`.** For a base, the whole app, runnable: `bin/setup`, then
   `bin/dev`. A base can also be an Expo app, a phone app: it holds a
   `package.json`, and is started with `npm ci`, then `expo start`. The
