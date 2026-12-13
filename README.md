@@ -113,9 +113,6 @@ these are infra questions."
 - `tools/<id>/README.md`: one entry per tool, a document, never the tool's
   code.
 - Sources: where a Recipe's code or a Skill comes from is written in its registry row's source, never in the Recipe itself.
-- `ops/protocol/`: the session protocol and work mode, received from the
-  workspace; `repo_context.md`, this repository's own.
-- `CLAUDE.md`: the session rules every lane reads before anything else.
 - Plans are not kept here. Each lives on a branch of its own on the
   Director's machine until its work lands as one commit.
 
