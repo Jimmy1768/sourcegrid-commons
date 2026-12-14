@@ -1,0 +1,10 @@
+id: device-builds
+kind: feature
+fits: [mobile-app]
+# Builds of the app for phones, made by the person with Expo's build service,
+# laid on the mobile-app base: eas.json with three build profiles
+# (development, testflight, production), the app's store identifiers as
+# placeholders the person replaces, and app.config.js, which gives a
+# development build its own identifiers and refuses a store build while a
+# placeholder remains. It replaces package.json and package-lock.json whole,
+# adding expo-dev-client, and app.json whole, adding the two identifiers.

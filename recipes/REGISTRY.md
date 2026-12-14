@@ -37,7 +37,7 @@ own apps confirm.
   web-app, sign-in, user-kinds, profile-settings, email-verification, transactional-email, file-uploads, admin, observability, backups, dev-environment, ci, deployment, system-tests, security-hardening, ui-kit.
 - **Tier 2 (40 rows)** — what most products with customers need:
   api-service, social-sign-in, two-factor, account-export-delete, api-sign-in, impersonation, linked-accounts, kinds-and-linked-accounts, teams, invitations, permissions, audit-log, plan-limits, payments, subscriptions, invoices, billing-portal, notify, in-app-notifications, rich-text, spreadsheet-import, export, marketing-pages, search, filters-tables, field-encryption, api-keys, webhooks-in, scheduling, rate-limiting, timezones, health-status, consent-privacy, analytics, seo, llm-call, lint-format, caching, sign-up-bot-check, account-suspension.
-- **Tier 3 (60 rows)** — by kind of project or domain, when the first of
+- **Tier 3 (61 rows)** — by kind of project or domain, when the first of
   its kind comes: the other bases and every row not named above.
 
 ## Prior art (the reference set the categories come from)
@@ -203,6 +203,7 @@ of a Recipe, never copied as a list.
 | camera-upload | camera and photo upload to file-uploads | 3 | — | expo-camera, expo-image-picker; recipes/camera-upload |
 | in-app-purchase | store purchases and subscriptions | 3 | — | RevenueCat or react-native-iap |
 | ota-updates | over-the-air updates | 3 | — | expo-updates; recipes/ota-updates |
+| device-builds | builds of the app for phones by the person with Expo's build service: three profiles (development, testflight, production), the store identifiers as placeholders and a guard that stops a store build while one remains | 3 | — | expo-dev-client, EAS Build; recipes/device-builds |
 | app-permissions | runtime permission prompts with fallbacks | 3 | built | Expo guides; shengfukung-wenfu/mobile |
 | store-release | facts about managing the Apple and Google developer consoles and store review, each with its source and the date read, given when a person asks and re-read from time to time; the Workshop gives these facts and does not submit, publish or distribute an app | 3 | — | Apple's and Google's own developer pages, in our words; Expo guides |
 | fraction-pictures | fraction circles and strips drawn from a block in the Tutor's reply, with answer buttons and arrows to the shapes (react-native-svg) | 3 | built | react-native-svg; Khan Academy's Perseus label-image in spirit |
@@ -274,6 +275,6 @@ enforcement landscape is.
 
 ## Counts
 
-Built: 14 of 116 rows (three bases, eleven features). Draft: 1. None: 101. By tier: 16, 40, 60; of the fourteen built, four are tier 1, six tier 2 and four tier 3. Which
+Built: 14 of 117 rows (three bases, eleven features). Draft: 1. None: 102. By tier: 16, 40, 61; of the fourteen built, four are tier 1, six tier 2 and four tier 3. Which
 rows are built, and in what order, follows his word and the Workshop's users' projects;
 the registry only says what exists and what does not.
