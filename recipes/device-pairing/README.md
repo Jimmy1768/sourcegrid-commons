@@ -79,7 +79,7 @@ The house check runs this Recipe on the base with app-permissions beneath it, th
 
 ## Not in this version, the server half
 
-This is the phone half alone. It does not include the server half, which is its own Recipe, `recipes/device-pairing-server`:
+This is the phone half alone. It does not include the server half, which is in Recipes of its own: `recipes/device-pairing-server` on an API, and `recipes/device-pairing-console`, the console with the QR, on the web app with the same redeem:
 
 - the console's QR and the one-time code;
 - the redeem route itself;
