@@ -6,3 +6,5 @@ command: npx jest --ci
 test_dirs: [__tests__]
 file_pattern: "*.test.{ts,tsx,js,jsx}"
 frameworks: [jest-expo, "@testing-library/react-native"]
+setup_files: [jest.setup.js]
+fakes: ["expo/fetch: rejects under test; a test that needs an answer mocks it itself"]

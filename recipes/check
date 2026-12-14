@@ -106,7 +106,10 @@ NODE_TEST = NODE_STEPS[1]
 CONVENTIONS = "conventions.yml"
 CONVENTION_KEYS = %w[language runtime runner command test_dirs file_pattern frameworks].freeze
 FEATURE_CONVENTION_KEYS = %w[extends adds].freeze
-ADDABLE_CONVENTION_KEYS = %w[test_dirs file_pattern frameworks].freeze
+ADDABLE_CONVENTION_KEYS = %w[test_dirs file_pattern frameworks fakes].freeze
+# What an Expo base may also state: the files its runner loads before every
+# test, and the modules they fake. A Rails base states neither.
+OPTIONAL_CONVENTION_KEYS = %w[setup_files fakes].freeze
 
 # The probe: one trivial passing test, for each kind, named by the stem and the
 # Conventions' file_pattern.
@@ -209,13 +212,17 @@ def load_conventions(id, recipe)
   end
   stop "#{where} is not a map of keys" unless data.is_a?(Hash)
   if recipe["kind"] == "base"
-    extra = data.keys - CONVENTION_KEYS
+    expo = File.file?(File.join(RECIPES, id, "code", "package.json"))
+    only_expo = data.keys & OPTIONAL_CONVENTION_KEYS
+    stop "#{where}: only an Expo base may state #{only_expo.join(', ')}" unless expo || only_expo.empty?
+    extra = data.keys - CONVENTION_KEYS - OPTIONAL_CONVENTION_KEYS
     stop "#{where}: #{extra.join(', ')} is not a Conventions key" unless extra.empty?
     missing = CONVENTION_KEYS - data.keys
     stop "#{where}: a base needs #{missing.join(', ')}" unless missing.empty?
     %w[test_dirs frameworks].each { |k| stop "#{where}: #{k} must be a list" unless data[k].is_a?(Array) }
+    (data.keys & OPTIONAL_CONVENTION_KEYS).each { |k| stop "#{where}: #{k} must be a list" unless data[k].is_a?(Array) }
   else
-    forbidden = data.keys & CONVENTION_KEYS
+    forbidden = data.keys & (CONVENTION_KEYS + OPTIONAL_CONVENTION_KEYS)
     stop "#{where}: a feature may not state #{forbidden.join(', ')}; only extends and adds" unless forbidden.empty?
     extra = data.keys - FEATURE_CONVENTION_KEYS
     stop "#{where}: #{extra.join(', ')} is not a Conventions key" unless extra.empty?
@@ -244,6 +251,8 @@ def merged_conventions(base, chain, conventions)
   view["test_dirs"] = Array(view["test_dirs"]).dup
   view["file_pattern"] = Array(view["file_pattern"]).dup
   view["frameworks"] = Array(view["frameworks"]).dup
+  view["setup_files"] = Array(view["setup_files"]).dup
+  view["fakes"] = Array(view["fakes"]).dup
   chain.each do |d|
     adds = conventions[d]["adds"]
     next unless adds.is_a?(Hash)
@@ -285,7 +294,16 @@ def prove_conventions(id, base, dir, kind, view)
   unless view["command"] == want
     stop "recipes/#{base}/#{CONVENTIONS}: command #{view['command'].inspect} differs from #{want.inspect}, the command this check runs"
   end
-  files = Dir.glob("**/*", File::FNM_DOTMATCH, base: dir).reject do |rel|
+  # An Expo app: the files Jest loads first are exactly the declared setup_files.
+  if kind == :node
+    loaded = Array(read_package(File.join(dir, "package.json")).dig("jest", "setupFiles")).map { |f| f.delete_prefix("./") }
+    unless loaded == view["setup_files"]
+      stop "package.json's jest.setupFiles #{loaded.inspect} differs from #{id}'s Conventions setup_files #{view['setup_files'].inspect}"
+    end
+    missing = loaded.reject { |f| File.file?(File.join(dir, f)) }
+    stop "the setup file #{missing.join(', ')} is missing from the assembled app" unless missing.empty?
+  end
+  files =Dir.glob("**/*", File::FNM_DOTMATCH, base: dir).reject do |rel|
     rel.split("/").include?("node_modules") || !File.file?(File.join(dir, rel))
   end
   files.each do |rel|

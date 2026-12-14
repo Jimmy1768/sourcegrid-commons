@@ -37,6 +37,7 @@ Left out, each its own feature or a later version: push notifications, deep link
 - `tsconfig.json`: extends Expo's base, strict.
 - `babel.config.js`: Expo's own Babel preset. Metro finds it on its own, but Jest's transform only reads this file, so without it the tests cannot read the app's JSX and TypeScript.
 - `eslint.config.js`: Expo's own flat lint config, which `npx expo lint` runs, with Jest's names known to the tests.
+- `jest.setup.js`: the fakes for modules `jest-expo` cannot load in Node, which Jest loads before every test (`package.json`'s `jest.setupFiles`); see *The tests*.
 - `.gitignore`: Expo's own. What it excludes (`node_modules/`, `.expo/`, local env files) is never part of this Recipe.
 - `app/`: `_layout.tsx`, the stack and the status bar; `index.tsx`, the home screen; `settings.tsx`.
 - `src/`: `api.ts`, the API client and `ApiError`; `session.ts`, the credential in the secure store and `useSession`.
@@ -81,6 +82,14 @@ The tests are the reviewer's, written under `__tests__/` and run by Jest with Ex
 - With no credential stored, the app's first screen says no credential is on this device.
 - With a credential stored, the first screen says a credential is held on this device.
 - `Forget this device` clears the credential and goes to the first screen.
+- `expo/fetch`'s `fetch` is faked: it rejects and reaches no network; a test file's own `jest.mock` replaces the fake (`setup-fakes.test.js`, `setup-fakes-own-mock.test.js`).
+
+The shared setup, `jest.setup.js`, holds the fakes for modules `jest-expo` cannot load in Node.
+Today it fakes one: `expo/fetch`, which exports `fetch` alone under test, and that `fetch` rejects.
+A test that needs an answer from such a module mocks it itself, in its own file.
+A feature that adds a module `jest-expo` cannot load adds its fake to `jest.setup.js`.
+It names that fake under `adds: fakes` in its `conventions.yml`.
+Writing that fake is the reviewer's work, as the tests are.
 
 The house check runs this Recipe through four steps in its assembled folder: `npm ci`, `npx jest --ci`, `npx expo lint` and `npx audit-ci@7.1.0`, which is skipped under `--offline`. `npm ci` installs from the `package-lock.json` this Recipe carries; with `--offline`, from the local cache only. Its record of the run says the Node version and the Expo SDK it tested against.
 

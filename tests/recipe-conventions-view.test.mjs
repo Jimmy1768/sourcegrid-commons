@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { parse, merged, render, beneath } from '../ops/recipe-conventions.mjs';
+import { parse, merged, render, beneath, problems } from '../ops/recipe-conventions.mjs';
 
 // ops/recipe-conventions.mjs: its reader agrees with Ruby's YAML on every file
 // in the repository, and its merged view appends each feature's adds in the
@@ -80,5 +80,54 @@ test('every Recipe in the repository prints a merged view', () => {
     const r = spawnSync(process.execPath, ['ops/recipe-conventions.mjs', id], { encoding: 'utf8' });
     assert.equal(r.status, 0, `${id}: ${r.stderr}`);
     assert.match(r.stdout, /^command: /m, id);
+  }
+});
+
+// An Expo base: setup_files and fakes, which only an Expo base may state, and
+// a feature that adds a fake.
+const expoRepo = (baseExtra) => fixture({
+  'recipes/e/recipe.yml': 'id: e\nkind: base\n',
+  'recipes/e/code/package.json': '{}\n',
+  'recipes/e/code/jest.setup.js': '',
+  'recipes/e/conventions.yml': `language: TypeScript\nruntime: Node, Expo\nrunner: jest\ncommand: npx jest --ci\ntest_dirs: [__tests__]\nfile_pattern: "*.test.ts"\nframeworks: [jest-expo]\n${baseExtra}`,
+  'recipes/f/recipe.yml': 'id: f\nkind: feature\nfits: [e]\n',
+  'recipes/f/conventions.yml': `${header(['e'])}extends: [e]\nadds:\n  fakes: ["expo-thing: rejects under test"]\n`,
+});
+
+test('an Expo base states setup_files and fakes, a feature adds a fake, and the view prints both', () => {
+  const root = expoRepo('setup_files: [jest.setup.js]\nfakes: ["expo/fetch: rejects under test"]\n');
+  try {
+    assert.deepEqual(problems(root, 'e'), []);
+    assert.deepEqual(problems(root, 'f'), []);
+    const { view } = merged(root, 'f');
+    assert.deepEqual(view.setup_files, ['jest.setup.js']);
+    assert.deepEqual(view.fakes, ['expo/fetch: rejects under test', 'expo-thing: rejects under test']);
+    assert.match(render(merged(root, 'f'), 'f'), /^setup_files: \[jest\.setup\.js\]$/m);
+    assert.match(render(merged(root, 'f'), 'f'), /^fakes: \["expo\/fetch: rejects under test", "expo-thing: rejects under test"\]$/m);
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('the form stays closed: setup_files not a list, a setup file code/ lacks, a Rails base with fakes, and an unknown key each fail', () => {
+  const cases = [
+    ['setup_files: jest.setup.js\n', /setup_files must be a list/],
+    ['setup_files: [jest.missing.js]\n', /setup_files names jest\.missing\.js, which code\/ does not hold/],
+    ['notes: [fast]\n', /notes is not a Conventions key/],
+  ];
+  for (const [extra, want] of cases) {
+    const root = expoRepo(extra);
+    try {
+      assert.match(problems(root, 'e').join('\n'), want);
+    } finally {
+      fs.rmSync(root, { recursive: true, force: true });
+    }
+  }
+  const rails = repo();
+  try {
+    fs.appendFileSync(path.join(rails, 'recipes/b/conventions.yml'), 'fakes: ["x: y"]\n');
+    assert.match(problems(rails, 'b').join('\n'), /only an Expo base may state fakes/);
+  } finally {
+    fs.rmSync(rails, { recursive: true, force: true });
   }
 });

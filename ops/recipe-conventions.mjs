@@ -26,8 +26,13 @@ import { fileURLToPath } from 'node:url';
 export const FILE = 'conventions.yml';
 export const BASE_KEYS = ['language', 'runtime', 'runner', 'command', 'test_dirs', 'file_pattern', 'frameworks'];
 export const FEATURE_KEYS = ['extends', 'adds'];
-export const ADDABLE_KEYS = ['test_dirs', 'file_pattern', 'frameworks'];
-export const LIST_KEYS = ['test_dirs', 'frameworks', 'extends'];
+// Two keys an Expo base may state and a Rails base does not: the files its
+// runner loads before every test, and the modules those files fake, each as a
+// one-line sentence. A feature adds to fakes when it adds a module the runner
+// cannot load.
+export const OPTIONAL_BASE_KEYS = ['setup_files', 'fakes'];
+export const ADDABLE_KEYS = ['test_dirs', 'file_pattern', 'frameworks', 'fakes'];
+export const LIST_KEYS = ['test_dirs', 'frameworks', 'extends', 'setup_files', 'fakes'];
 export const MAX_VALUE = 80;
 export const CODE_PATHS = ['app/', 'src/', 'lib/', 'config/', 'db/'];
 
@@ -207,10 +212,12 @@ export function problems(root, id) {
   }
   const { text, data } = file;
   const out = [];
-  const allowed = manifest.kind === 'base' ? BASE_KEYS : FEATURE_KEYS;
+  const expo = fs.existsSync(path.join(root, 'recipes', id, 'code/package.json'));
+  const allowed = manifest.kind === 'base' ? [...BASE_KEYS, ...(expo ? OPTIONAL_BASE_KEYS : [])] : FEATURE_KEYS;
   for (const key of Object.keys(data)) {
     if (allowed.includes(key)) continue;
-    if (manifest.kind === 'feature' && BASE_KEYS.includes(key)) out.push(`${where}: a feature may not state ${key}; only extends and adds`);
+    if (manifest.kind === 'feature' && [...BASE_KEYS, ...OPTIONAL_BASE_KEYS].includes(key)) out.push(`${where}: a feature may not state ${key}; only extends and adds`);
+    else if (manifest.kind === 'base' && OPTIONAL_BASE_KEYS.includes(key)) out.push(`${where}: only an Expo base may state ${key}`);
     else out.push(`${where}: ${key} is not a Conventions key`);
   }
   for (const key of allowed) if (!(key in data)) out.push(`${where}: a ${manifest.kind} needs ${key}`);
@@ -222,9 +229,12 @@ export function problems(root, id) {
   }
   if (manifest.kind === 'base') {
     if (typeof data.runtime === 'string' && /\d/.test(data.runtime)) out.push(`${where}: runtime holds a digit; names only, no version`);
+    for (const f of Array.isArray(data.setup_files) ? data.setup_files : []) {
+      if (typeof f === 'string' && !fs.existsSync(path.join(root, 'recipes', id, 'code', f))) out.push(`${where}: setup_files names ${f}, which code/ does not hold`);
+    }
     try {
       const commands = checkCommands(root);
-      const want = fs.existsSync(path.join(root, 'recipes', id, 'code/package.json')) ? commands.node : commands.rails;
+      const want = expo ? commands.node : commands.rails;
       if (data.command !== want) out.push(`${where}: command ${JSON.stringify(data.command)} differs from recipes/check's ${JSON.stringify(want)}`);
     } catch (e) {
       out.push(e.message);
@@ -275,6 +285,8 @@ export function merged(root, id, base) {
   view.test_dirs = [...view.test_dirs];
   view.file_pattern = [view.file_pattern];
   view.frameworks = [...view.frameworks];
+  view.setup_files = [...(view.setup_files ?? [])];
+  view.fakes = [...(view.fakes ?? [])];
   const chain = manifest.kind === 'base' ? [] : [...beneath(root, id), id];
   for (const d of chain) {
     const adds = read(root, d).data.adds;
@@ -291,7 +303,7 @@ const quote = (v) => (/^[\w./-]+$/.test(v) && !/^\d/.test(v) ? v : JSON.stringif
 export function render({ base, chain, view }, id) {
   const order = [base, ...chain].join(', then ');
   const lines = [`# The Conventions of ${id} on ${base}, merged: ${order}.`];
-  for (const key of BASE_KEYS) {
+  for (const key of [...BASE_KEYS, ...OPTIONAL_BASE_KEYS.filter((k) => view[k].length)]) {
     const v = view[key];
     if (Array.isArray(v)) lines.push(`${key}: ${key === 'file_pattern' && v.length === 1 ? quote(v[0]) : `[${v.map(quote).join(', ')}]`}`);
     else lines.push(`${key}: ${v}`);

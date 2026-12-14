@@ -52,17 +52,20 @@ first.
   list of them. A base states all seven: `language`; `runtime`, names only,
   no version; `runner`; `command`, exactly the test step `recipes/check` runs
   for that kind; `test_dirs`, the folders tests live in; `file_pattern`, the
-  names the command finds; `frameworks`, the libraries the tests use. A
-  feature adds and never changes: its first line is `# Read after the
+  names the command finds; `frameworks`, the libraries the tests use. An
+  Expo base may also state `setup_files`, the files its runner loads before
+  every test, and `fakes`, one line for each module they fake and what the
+  fake does; a Rails base states neither. A feature adds and never changes: its first line is `# Read after the
   Conventions of: <its base>, <its builds_on>. Adds to them; changes none.`,
   then `extends`, its base and then its `builds_on`, in order, and `adds`,
-  the word `none` or additions to `test_dirs`, `file_pattern` and
-  `frameworks`. It holds no code and nothing of what a correct build
+  the word `none` or additions to `test_dirs`, `file_pattern`,
+  `frameworks` and `fakes`. It holds no code and nothing of what a correct build
   contains. The files are read in order, base first, and a feature's file
   is meaningless without its base's. The check stops on a file out of this
   form, and proves the Conventions true of the code: the command is the check's
-  own, every test lies under its folders and matches its pattern, and one
-  probe test written there is found and passes.
+  own, the setup files are the ones the runner loads, every test lies under
+  its folders and matches its pattern, and one probe test written there is
+  found and passes.
 - **`code/`.** For a base, the whole app, runnable: `bin/setup`, then
   `bin/dev`. A base can also be an Expo app, a phone app: it holds a
   `package.json`, and is started with `npm ci`, then `expo start`. The
