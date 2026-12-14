@@ -139,7 +139,7 @@ of a Recipe, never copied as a list.
 | export | CSV and PDF export of a list | 2 | — | open source |
 | qr-codes | generated and scanned codes for a record | 3 | — | rqrcode; Spot-Rails, wenfu |
 | blog | posts, tags, feeds, on the web app | 3 | — | ShipFast names it; open source |
-| marketing-pages | landing, pricing, FAQ, terms and privacy pages | 2 | — | ShipFast names it |
+| marketing-pages | landing, pricing, FAQ, terms and privacy pages | 2 | — | ShipFast names it; a second source to build from, nexu-io/open-design design-templates/ (Apache-2.0; some folders keep their own licence, such as MIT): the templates expect OpenDesign's own design-system files, so they are not drop-ins |
 | image-generation | images made by a model, stored as attachments | 3 | — | Pegasus names it |
 
 ### B6. Data and search
