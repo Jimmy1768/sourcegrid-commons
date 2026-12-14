@@ -33,14 +33,27 @@ Left out, each its own feature or a later version: push notifications, deep link
 
 - `package.json`: the app's scripts (`start`, `android`, `ios`, `test`, `lint`), Expo SDK 54 with `expo-router`, `expo-secure-store`, `expo-constants`, `expo-linking`, `expo-status-bar`, `react-native-screens` and `react-native-safe-area-context`, and `expo-camera` and `@react-native-async-storage/async-storage` for features that use them; for development and test `jest` with the `jest-expo` preset (set in its `jest` field), `@testing-library/react-native`, `react-test-renderer`, `eslint` with `eslint-config-expo`, and `typescript`. `main` is `expo-router/entry`.
 - `package-lock.json`: pins every package `package.json` names; `npm ci` installs exactly what it holds.
-- `app.json`: the app's name, slug and URL scheme, the `expo-router` and `expo-secure-store` plugins, typed routes. It holds no server address and asks for no camera, push or other phone permission.
+- `app.json`: the app's name, slug and URL scheme, its icon, Android adaptive icon and splash from `assets/`, the `expo-router` and `expo-secure-store` plugins, typed routes. It holds no server address and asks for no camera, push or other phone permission.
 - `tsconfig.json`: extends Expo's base, strict.
 - `babel.config.js`: Expo's own Babel preset. Metro finds it on its own, but Jest's transform only reads this file, so without it the tests cannot read the app's JSX and TypeScript.
 - `eslint.config.js`: Expo's own flat lint config, which `npx expo lint` runs, with Jest's names known to the tests.
 - `.gitignore`: Expo's own. What it excludes (`node_modules/`, `.expo/`, local env files) is never part of this Recipe.
 - `app/`: `_layout.tsx`, the stack and the status bar; `index.tsx`, the home screen; `settings.tsx`.
 - `src/`: `api.ts`, the API client and `ApiError`; `session.ts`, the credential in the secure store and `useSession`.
+- `assets/`: `icon.png` and `adaptive-icon.png`, placeholders from SourceGrid's own mark; see *Assets the person supplies*.
 - `__tests__/`: the reviewer's; see *The tests*.
+
+### Assets the person supplies
+
+Each is a placeholder from SourceGrid's own mark, replaced by overwriting the same file name at the same size.
+
+- `assets/icon.png`: the app icon, a PNG 1024 by 1024 with no alpha channel, which the app stores require.
+- `assets/adaptive-icon.png`: Android's adaptive icon foreground, a PNG 1024 by 1024 with transparency, the mark inside the centre two-thirds; Android may crop the outer third and fills behind it with `#031222`.
+- `assets/icon.png`, again: the splash image, which `app.json`'s `splash` shows whole on `#031222`.
+
+The mark is SourceGrid's own, and is replaced before an app is submitted to a store.
+
+The splash is set by the top-level `splash` key, which Expo SDK 54's own prebuild reads when `expo-splash-screen` is not installed; found by reading its code, not shown by running a prebuild.
 
 ## Generic names
 

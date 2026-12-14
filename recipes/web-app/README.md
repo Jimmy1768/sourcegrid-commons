@@ -92,12 +92,19 @@ app needs its own, made with `bin/rails credentials:edit`, or a
 - `db/`: `seeds.rb`, empty; `cache_schema.rb`, `queue_schema.rb` and
   `cable_schema.rb`, the Solid gems' tables. The app's own `schema.rb` is
   written by `bin/setup` once a feature adds a migration.
-- `public/`: the error pages, the icons and `robots.txt`.
+- `public/`: the error pages, the icons and `robots.txt`; the icons are placeholders from SourceGrid's own mark, see *Assets the person supplies*.
 - `test/`: `test_helper.rb`; `controllers/home_controller_test.rb`; and
   Rails' empty folders for fixtures, helpers, integration, mailers and
   models.
 - `lib/tasks/`, `log/`, `script/`, `storage/`, `tmp/`, `vendor/`: empty but
   for Rails' keep files.
+
+### Assets the person supplies
+
+Each is a placeholder from SourceGrid's own mark, replaced by overwriting the same file name at the same size.
+
+- `public/icon.png`: the page icon, the Apple touch icon and the web app manifest's icon, a PNG 512 by 512.
+- `public/icon.svg`: the page icon for browsers that take SVG, 96 by 96.
 
 ## Generic names
 
