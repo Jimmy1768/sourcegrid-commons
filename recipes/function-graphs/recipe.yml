@@ -1,0 +1,4 @@
+id: function-graphs
+kind: feature
+fits: [mobile-app]
+builds_on: [fraction-pictures]
