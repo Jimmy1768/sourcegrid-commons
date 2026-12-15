@@ -11,7 +11,7 @@
 //     already named, and a button that has no free side, stay in the row. The
 //     worst case is a plain button, never a wrong one or a lost answer.
 //   - A callout sits on the side nearest its shape: left, right, top or bottom.
-//     Buttons are BUTTON_WIDTH by BUTTON_HEIGHT points, never under 48.
+//     Buttons are BUTTON_WIDTH wide and at least BUTTON_HEIGHT tall.
 //   - Arrows are straight, horizontal or vertical, and every one is checked: it
 //     crosses no other arrow, passes through no other shape or label and no other
 //     button, and no two buttons overlap. A side that fails is skipped for the
@@ -37,8 +37,6 @@ export type Side = 'left' | 'right' | 'top' | 'bottom';
 
 // The order a tie between two equally near sides is settled in.
 const SIDES: Side[] = ['left', 'right', 'top', 'bottom'];
-
-const TOP_BAND = ARROW_GAP + BUTTON_HEIGHT; // room above the layout for a button
 
 // An arrow runs from its button (x1, y1) to its shape (x2, y2). It is always
 // horizontal or vertical.
@@ -140,28 +138,28 @@ function distance(layout: Layout, box: Box, side: Side): number {
 }
 
 // Where the button and its arrow go for a shape on a side.
-function position(layout: Layout, box: Box, side: Side): { button: Box; arrow: Arrow } {
+function position(layout: Layout, box: Box, side: Side, height: number): { button: Box; arrow: Arrow } {
   const cx = box.x + box.width / 2;
   const cy = box.y + box.height / 2;
   switch (side) {
     case 'left':
       return {
-        button: { x: -SIDE_BAND, y: cy - BUTTON_HEIGHT / 2, width: BUTTON_WIDTH, height: BUTTON_HEIGHT },
+        button: { x: -SIDE_BAND, y: cy - height / 2, width: BUTTON_WIDTH, height },
         arrow: { x1: -ARROW_GAP, y1: cy, x2: box.x, y2: cy },
       };
     case 'right':
       return {
         button: {
           x: layout.width + ARROW_GAP,
-          y: cy - BUTTON_HEIGHT / 2,
+          y: cy - height / 2,
           width: BUTTON_WIDTH,
-          height: BUTTON_HEIGHT,
+          height,
         },
         arrow: { x1: layout.width + ARROW_GAP, y1: cy, x2: box.x + box.width, y2: cy },
       };
     case 'top':
       return {
-        button: { x: cx - BUTTON_WIDTH / 2, y: -TOP_BAND, width: BUTTON_WIDTH, height: BUTTON_HEIGHT },
+        button: { x: cx - BUTTON_WIDTH / 2, y: -ARROW_GAP - height, width: BUTTON_WIDTH, height },
         arrow: { x1: cx, y1: -ARROW_GAP, x2: cx, y2: box.y },
       };
     case 'bottom':
@@ -170,7 +168,7 @@ function position(layout: Layout, box: Box, side: Side): { button: Box; arrow: A
           x: cx - BUTTON_WIDTH / 2,
           y: layout.height + ARROW_GAP,
           width: BUTTON_WIDTH,
-          height: BUTTON_HEIGHT,
+          height,
         },
         arrow: { x1: cx, y1: layout.height + ARROW_GAP, x2: cx, y2: box.y + box.height },
       };
@@ -207,6 +205,7 @@ function placeAll(
   choices: readonly string[],
   targets: readonly number[],
   fractions: readonly Fraction[],
+  height: number,
 ): Callout[] {
   const placed: Callout[] = [];
   const used: Record<Side, number> = { left: 0, right: 0, top: 0, bottom: 0 };
@@ -231,7 +230,7 @@ function placeAll(
       );
 
     for (const { side } of candidates) {
-      const { button, arrow } = position(layout, box, side);
+      const { button, arrow } = position(layout, box, side, height);
       if (!fits(layout, target, placed, button, arrow)) continue;
       placed.push({ choice, words, target, fraction, side, button, arrow });
       used[side] += 1;
@@ -252,13 +251,15 @@ export function planAnswers(input: {
   fractions: readonly Fraction[];
   choices: readonly string[];
   available: number;
+  target?: number;
 }): Plan {
   const { model, fractions, choices, available } = input;
+  const height = Math.max(BUTTON_HEIGHT, input.target ?? BUTTON_HEIGHT);
   const targets = matchChoices(choices, fractions);
   const wantsArrows = targets.some((t) => t >= 0);
 
   let layout = layoutPictures(model, fractions.length, available, wantsArrows);
-  const callouts = wantsArrows ? placeAll(layout, choices, targets, fractions) : [];
+  const callouts = wantsArrows ? placeAll(layout, choices, targets, fractions, height) : [];
   if (wantsArrows && callouts.length === 0) {
     // Nothing could be placed: do not keep room for buttons that are not there.
     layout = layoutPictures(model, fractions.length, available, false);

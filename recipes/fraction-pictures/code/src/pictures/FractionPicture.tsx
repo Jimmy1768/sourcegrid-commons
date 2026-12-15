@@ -3,8 +3,7 @@
 // labels it, and a screen-reader text on each picture.
 //
 // It draws what it is given and decides nothing: format.ts reads the block,
-// geometry.ts and callouts.ts place things. On the phone it draws natively; in
-// plain React on the web, react-native-svg draws the same SVG.
+// geometry.ts and callouts.ts place things. The browser drawing lives in FractionPicture.web.tsx.
 //
 // Colours come from the theme passed in. Every value has a plain default, so the
 // picture draws with no theme at all.
@@ -25,6 +24,9 @@ import {
 } from './geometry';
 
 export interface PictureTheme {
+  target: number;
+  fontSize: number;
+  buttonRadius: number;
   shaded: string; // the shaded parts
   unshaded: string; // the parts left clear
   outline: string; // the lines between parts and round the whole
@@ -37,6 +39,9 @@ export interface PictureTheme {
 }
 
 export const defaultTheme: PictureTheme = {
+  target: 48,
+  fontSize: 16,
+  buttonRadius: 10,
   shaded: '#4f8cff',
   unshaded: '#ffffff',
   outline: '#1f2937',
@@ -51,10 +56,11 @@ export const defaultTheme: PictureTheme = {
 // The defaults, with any value the caller passed laid over them.
 export function resolveTheme(theme: Partial<PictureTheme> = {}): PictureTheme {
   const resolved = { ...defaultTheme };
-  for (const key of Object.keys(theme) as (keyof PictureTheme)[]) {
+  function apply<K extends keyof PictureTheme>(key: K) {
     const value = theme[key];
-    if (value) resolved[key] = value;
+    if (value !== undefined) resolved[key] = value;
   }
+  (Object.keys(defaultTheme) as (keyof PictureTheme)[]).forEach(apply);
   return resolved;
 }
 
@@ -152,9 +158,11 @@ export function FractionPicture({
             <Shape model={model} fraction={fraction} box={box} index={index} theme={colours} />
             {named[index] ? null : (
               <Text
+                numberOfLines={1}
+                adjustsFontSizeToFit
                 style={[
                   styles.label,
-                  { top: box.height, width: box.width, color: colours.text },
+                  { top: box.height, width: box.width, color: colours.text, fontSize: colours.fontSize },
                 ]}
               >
                 {fractionText(fraction)}

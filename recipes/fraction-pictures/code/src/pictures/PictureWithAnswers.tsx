@@ -40,7 +40,7 @@ export interface AnswerProps {
   picked?: string;
   // The question, drawn between the picture and the row of buttons that have no
   // shape. Leave it out when the caller already draws the question itself.
-  question?: string;
+  question?: ReactNode;
   // The width the pictures and their buttons may take, in points.
   width?: number;
   theme?: Partial<PictureTheme>;
@@ -89,6 +89,9 @@ function ChoiceButton({
         styles.button,
         place,
         {
+          minWidth: Math.max(MIN_TARGET, theme.target),
+          minHeight: Math.max(MIN_TARGET, theme.target),
+          borderRadius: theme.buttonRadius,
           backgroundColor: picked ? theme.pickedBackground : theme.buttonBackground,
           borderColor: theme.buttonBorder,
           borderWidth: picked ? 3 : 1.5,
@@ -97,8 +100,9 @@ function ChoiceButton({
       ]}
     >
       <Text
+        adjustsFontSizeToFit={oneLine}
         numberOfLines={oneLine ? 1 : undefined}
-        style={[styles.buttonText, { color: theme.buttonText }]}
+        style={[styles.buttonText, { color: theme.buttonText, fontSize: theme.fontSize }]}
       >
         {words}
       </Text>
@@ -158,9 +162,10 @@ function ChoiceRow({ choices, indices, active, pickedIndex, theme, send }: Choic
   );
 }
 
-function Question({ text, colour }: { text?: string; colour: string }): ReactNode {
+function Question({ text, theme }: { text?: ReactNode; theme: PictureTheme }): ReactNode {
   if (!text) return null;
-  return <Text style={[styles.question, { color: colour }]}>{text}</Text>;
+  if (typeof text !== 'string') return text;
+  return <Text style={[styles.question, { color: theme.text, fontSize: theme.fontSize }]}>{text}</Text>;
 }
 
 export function PictureWithAnswers({
@@ -175,7 +180,7 @@ export function PictureWithAnswers({
   theme,
 }: PictureWithAnswersProps) {
   const colours = resolveTheme(theme);
-  const plan = planAnswers({ model, fractions, choices, available: width });
+  const plan = planAnswers({ model, fractions, choices, available: width, target: colours.target });
   const extent = extentOf(plan.layout, plan.callouts);
   const canvasWidth = plan.layout.width + extent.left + extent.right;
   const canvasHeight = plan.layout.height + extent.top + extent.bottom;
@@ -259,7 +264,7 @@ export function PictureWithAnswers({
         ))}
       </View>
 
-      <Question text={question} colour={colours.text} />
+      <Question text={question} theme={colours} />
       <ChoiceRow
         choices={choices}
         indices={plan.row}
@@ -292,13 +297,22 @@ export function FractionBlock({ text, ...answers }: FractionBlockProps) {
     );
   }
 
+  return (
+    <View testID="fraction-block-text" style={styles.container}>
+      <Text style={{ color: resolveTheme(answers.theme).text }}>{text}</Text>
+      <Answers {...answers} />
+    </View>
+  );
+}
+
+// For blocks whose answers all belong below the drawing or fallback text.
+export function Answers(answers: AnswerProps) {
   const { choices = NO_CHOICES, onAnswer, active = true, picked, question, theme } = answers;
   const colours = resolveTheme(theme);
   const pickedWords = picked === undefined ? null : normalizeWords(picked);
   return (
-    <View testID="fraction-block-text" style={styles.container}>
-      <Text style={{ color: colours.text }}>{text}</Text>
-      <Question text={question} colour={colours.text} />
+    <>
+      <Question text={question} theme={colours} />
       <ChoiceRow
         choices={choices}
         indices={choices.map((_, i) => i)}
@@ -311,7 +325,7 @@ export function FractionBlock({ text, ...answers }: FractionBlockProps) {
           if (active && onAnswer) onAnswer(words);
         }}
       />
-    </View>
+    </>
   );
 }
 
@@ -332,13 +346,11 @@ const styles = StyleSheet.create({
   },
   rowButton: {
     paddingHorizontal: 14,
+    maxWidth: '100%',
   },
   button: {
-    minWidth: MIN_TARGET,
-    minHeight: MIN_TARGET,
     alignItems: 'center',
     justifyContent: 'center',
-    borderRadius: 10,
     paddingHorizontal: 4,
   },
   buttonText: {

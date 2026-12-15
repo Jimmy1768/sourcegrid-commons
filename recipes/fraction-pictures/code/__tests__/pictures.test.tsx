@@ -1,5 +1,5 @@
 import React from 'react';
-import { StyleSheet } from 'react-native';
+import { StyleSheet, Text } from 'react-native';
 import { fireEvent, render, screen, within } from '@testing-library/react-native';
 
 import { FractionBlock } from '../src/pictures/PictureWithAnswers';
@@ -129,4 +129,22 @@ describe('fraction pictures with answers', () => {
     expect(onAnswer).toHaveBeenCalledTimes(1);
     expect(onAnswer).toHaveBeenCalledWith('The quarter');
   });
+});
+
+it.each(['circle', 'strip'])('fits %s callouts above and below a narrow drawing and keeps the formatted question', model => {
+  const words = 'A longer choice that needs to wrap inside the available width';
+  render(
+    <FractionBlock text={`fraction ${model}\n11/12`} width={180}
+      theme={{ target: 60, buttonRadius: 0, fontSize: 20 }}
+      question={<Text testID="formatted">Compare</Text>} choices={['11 / 12', words]} />,
+  );
+  expect(screen.getByTestId('formatted')).toBeVisible();
+  const canvas = StyleSheet.flatten(screen.getByTestId('picture-canvas').props.style);
+  expect(canvas.width).toBeLessThanOrEqual(180);
+  const button = StyleSheet.flatten(screen.getByTestId('callout-0').props.style);
+  expect(button).toMatchObject({ width: 60, height: 60, borderRadius: 0, top: 0 });
+  expect(screen.getByText('11 / 12').props.adjustsFontSizeToFit).toBe(true);
+  expect(StyleSheet.flatten(screen.getByText(words).props.style).fontSize).toBe(20);
+  expect(StyleSheet.flatten(screen.getByTestId('choice-1').props.style))
+    .toMatchObject({ minHeight: 60, minWidth: 60, maxWidth: '100%', borderRadius: 0 });
 });

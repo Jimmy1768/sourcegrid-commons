@@ -16,18 +16,18 @@ import type { Fraction, Model } from './format';
 export const OUTLINE_WIDTH = 2;
 export const LABEL_HEIGHT = 22; // the fraction under a picture
 export const MIN_TARGET = 48; // the least a button may be, high or wide
-export const BUTTON_WIDTH = 56;
+export const BUTTON_WIDTH = 60;
 export const BUTTON_HEIGHT = 48;
 export const ARROW_GAP = 20; // between a button and its shape, where the arrow runs
 export const SIDE_BAND = ARROW_GAP + BUTTON_WIDTH; // room for a button left or right
 
 const GAP = 8; // between shapes in a row
 const ROW_GAP = 8; // between a label and the next row of shapes
-const MIN_CIRCLE = 56; // not under a button's width, so buttons above never overhang
+const MIN_CIRCLE = BUTTON_WIDTH; // buttons above must never overhang
 const MAX_CIRCLE = 112;
 const MAX_SIDE_ROW = 3; // most circles in a row that has buttons at its left and right
 const STRIP_HEIGHT = 30;
-const STRIP_PITCH = STRIP_HEIGHT + LABEL_HEIGHT + ROW_GAP; // 60: room for a 48 button beside each strip
+const STRIP_PITCH = STRIP_HEIGHT + LABEL_HEIGHT + ROW_GAP; // room for the largest tablet target
 const MIN_STRIP_WIDTH = 120;
 const MAX_STRIP_WIDTH = 360;
 
@@ -148,7 +148,7 @@ function layoutCircles(count: number, available: number, reserveSides: boolean):
   const wide = fitCircles(count, available);
   const narrow = fitCircles(count, available - 2 * SIDE_BAND);
   // Buttons at the left and right need the circles in one short row.
-  const sideBands = reserveSides && count <= MAX_SIDE_ROW && narrow.columns === count;
+  const sideBands = reserveSides && available >= 2 * SIDE_BAND + MIN_CIRCLE && count <= MAX_SIDE_ROW && narrow.columns === count;
   const { columns, size } = sideBands ? narrow : wide;
   const rows = Math.ceil(count / columns);
   const stride = size + LABEL_HEIGHT + ROW_GAP;
@@ -168,8 +168,10 @@ function layoutCircles(count: number, available: number, reserveSides: boolean):
 }
 
 function layoutStrips(count: number, available: number, reserveSides: boolean): Layout {
-  const room = reserveSides ? available - 2 * SIDE_BAND : available;
-  const width = Math.min(MAX_STRIP_WIDTH, Math.max(MIN_STRIP_WIDTH, Math.floor(room)));
+  // On narrow screens let the planner use the top and bottom instead.
+  const sideBands = reserveSides && available >= 2 * SIDE_BAND + MIN_STRIP_WIDTH;
+  const room = sideBands ? available - 2 * SIDE_BAND : available;
+  const width = Math.min(MAX_STRIP_WIDTH, Math.max(BUTTON_WIDTH, Math.floor(room)));
   const boxes = Array.from({ length: count }, (_, i) => ({
     x: 0,
     y: i * STRIP_PITCH,
@@ -181,7 +183,7 @@ function layoutStrips(count: number, available: number, reserveSides: boolean): 
     boxes,
     width,
     height: (count - 1) * STRIP_PITCH + STRIP_HEIGHT + LABEL_HEIGHT,
-    sideBands: reserveSides,
+    sideBands,
   };
 }
 
