@@ -1,3 +1,4 @@
 # Read after the Conventions of: mobile-app, fraction-pictures. Adds to them; changes none.
 extends: [mobile-app, fraction-pictures]
-adds: none
+adds:
+  frameworks: [react-dom/client, jest-environment-jsdom]

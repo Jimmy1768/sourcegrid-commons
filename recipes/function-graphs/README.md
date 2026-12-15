@@ -4,7 +4,7 @@ Draw a line, parabola, sine or cosine and let a child change one coefficient to 
 
 ## What it is
 
-A phone feature for a tutor who wants a child to predict what one number does. “A visual exists where the topic has one; having it is not the default.” Choose a graph when it helps this child with this question. Start with a still curve and ask for a prediction. Then let the child try a change and explain what happened. The control is a helper, not the gimmick.
+A phone and web feature for a tutor who wants a child to predict what one number does. “A visual exists where the topic has one; having it is not the default.” Choose a graph when it helps this child with this question. Start with a still curve and ask for a prediction. Then let the child try a change and explain what happened. The control is a helper, not the gimmick.
 
 ### The block
 
@@ -54,16 +54,25 @@ import { GraphBlock } from '../src/pictures/GraphBlock';
 
 In the assembled folder run `npm ci`, then `npx expo start`. Press `i` or `a` for a simulator or emulator, or scan the QR code with Expo Go. Lower m through zero. The line turns around its crossing at −1. Tap the answer to see the new assignment in the log.
 
+### On the web
+
+In a Next.js client component, import `{ rendererFor }` from `./pictures/renderers.web`. The web table explicitly selects the browser drawings for both words, so no extension settings or native packages are needed. For a graph alone, import `{ GraphBlock }` from `./pictures/GraphBlock.web`.
+
+Drag sideways on the number or formula with a finger or mouse. Vertical swipes can still scroll the page. Tab to the number and use Left or Right for one step, Home or End for the limits. The labelled slider exposes the current value and range. The SVG's accessible name follows the formula. Only the separate answer button reports the final number.
+
 ### Left out
 
-There is no web drawing (`*.web.tsx`) for graphs. Keep the original fraction table on the web. This feature supplies no screen, conversation history, teaching prompts, tangent, second live coefficient, automatic animation, pan, zoom or chart library.
+This feature supplies no screen, conversation history, teaching prompts, tangent, second live coefficient, automatic animation, pan, zoom or chart library.
 
 ## The files
 
 - `src/pictures/graph.ts` reads the block, formats formulas, steps the number and evaluates the four functions.
 - `src/pictures/graphGeometry.ts` sets the scale, ticks and SVG paths.
 - `src/pictures/GraphBlock.tsx` draws the native graph, handles touch and accessibility, and sends the answer.
-- `src/pictures/renderers.ts` replaces the fraction table with both entries.
+- `src/pictures/renderers.ts` replaces the native fraction table with both entries.
+- `src/pictures/GraphBlock.web.tsx` draws browser SVG and handles pointer, button and keyboard input.
+- `src/pictures/renderers.web.ts` selects the two web drawings by first word.
+- `__tests__/graphs-web.test.jsx` runs the browser components in Jest with jsdom.
 - `__tests__/graphs.test.jsx` exercises the format, drawing and interaction.
 
 ## Generic names
@@ -72,13 +81,15 @@ There is no web drawing (`*.web.tsx`) for graphs. Keep the original fraction tab
 
 ## What to wire
 
-Replace `src/pictures/renderers.ts` whole. Call `rendererFor(text)` for each block and show the original text if the lookup returns null. Give each message its own component key. Pass the measured column width and supply `question` and `choices` for predictions. Connect `onAnswer` to the usual reply action. A live graph supplies its own answer button.
+For the web, put `graph.ts`, `graphGeometry.ts`, `GraphBlock.web.tsx` and `renderers.web.ts` beside the fraction feature's `format.ts`, `geometry.ts`, `callouts.ts`, `FractionPicture.web.tsx` and `PictureWithAnswers.web.tsx`. Use the web table directly. Pass CSS colour values through the same theme as fractions, for example `theme={{ text: 'var(--ink)', buttonText: 'var(--accent)', target: 52 }}`. The caller chooses the CSS variable names. The grid and labels use `text`. Buttons use `buttonBackground`, `buttonBorder`, `buttonText` and `pickedBackground`. Numeric web sizes are in CSS pixels and default to 48 for the target, 16 for text and 10 for the corner radius.
+
+On the phone, replace `src/pictures/renderers.ts` whole. Call `rendererFor(text)` for each block and show the original text if the lookup returns null. Give each message its own component key. Pass the measured column width and supply `question` and `choices` for predictions. Connect `onAnswer` to the usual reply action. A live graph supplies its own answer button.
 
 Set `active` only for the newest question while no turn is running. An inactive graph keeps the last edit. When reopening a past message, pass its saved assignment as `picked` to restore a matching value on first render. Unsent edits live only in the mounted graph. The fraction feature already supplies the theme, answer components and react-native-svg.
 
 ## The tests
 
-Run `npx jest --ci` in the assembled app. The graph tests cover lookup, all four families, invalid text, signs and defaults, fixed scales, decimal steps and bounds, the original curve, screen-reader controls, touch sizes, prediction choices, sending once and restoring a saved answer. The fraction and base tests run alongside them.
+Run `npx jest --ci` in the assembled app. The graph tests cover lookup, all four families, invalid text, signs and defaults, fixed scales, decimal steps and bounds, the original curve, screen-reader controls, touch sizes, prediction choices, sending once and restoring a saved answer. The web tests exercise both table entries, prediction and fallback choices, focus, pointer capture requests, cancellation, keyboard and button steps, clamping, the ghost, freezing and a single submission. The fraction and base tests run alongside them.
 
 ## Checks it meets
 
