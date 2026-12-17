@@ -9,7 +9,11 @@ import fs from 'node:fs';
 // fails. Rows not built are not counted, even when their folder exists.
 const words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten',
   'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
-const plural = (n, noun) => `${words[n] ?? n} ${noun}${n === 1 ? '' : 's'}`;
+// Past nineteen, as tests/fraction-pictures-registry.test.cjs spells it: the
+// tens, then a hyphen and the unit (twenty, twenty-three), to ninety-nine.
+const tens = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+const spell = (n) => (n < 20 ? words[n] : n < 100 ? tens[Math.floor(n / 10)] + (n % 10 ? `-${words[n % 10]}` : '') : undefined);
+const plural = (n, noun) => `${spell(n) ?? n} ${noun}${n === 1 ? '' : 's'}`;
 
 test('the Counts line names the built bases and features the rows hold', () => {
   const registry = fs.readFileSync('recipes/REGISTRY.md', 'utf8');
