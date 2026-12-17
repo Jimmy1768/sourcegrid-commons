@@ -164,7 +164,7 @@ def load_recipe(id)
   end
   stop "recipes/#{id}/code is missing" unless Dir.exist?(File.join(dir, "code"))
   manifest = begin
-    YAML.safe_load(File.read(File.join(dir, "recipe.yml")))
+    YAML.safe_load(File.read(File.join(dir, "recipe.yml"), encoding: "UTF-8"))
   rescue StandardError => e
     stop "recipes/#{id}/recipe.yml does not parse: #{e.message}"
   end
@@ -185,7 +185,7 @@ end
 
 # Step 2: the index line.
 def check_readme(id)
-  lines = File.read(File.join(RECIPES, id, "README.md")).lines.map(&:chomp)
+  lines = File.read(File.join(RECIPES, id, "README.md"), encoding: "UTF-8").lines.map(&:chomp)
   first = lines[0].to_s
   stop "recipes/#{id}/README.md: the first line is empty" if first.strip.empty?
   if first.start_with?("#")
@@ -206,7 +206,7 @@ def load_conventions(id, recipe)
   file = File.join(RECIPES, id, CONVENTIONS)
   stop "#{where} is missing; every Recipe states its Conventions there (see recipes/README.md)" unless File.file?(file)
   data = begin
-    YAML.safe_load(File.read(file))
+    YAML.safe_load(File.read(file, encoding: "UTF-8"))
   rescue StandardError => e
     stop "#{where} does not parse: #{e.message}"
   end
@@ -357,7 +357,7 @@ ensure
 end
 
 def wire_section(id)
-  lines = File.read(File.join(RECIPES, id, "README.md")).lines
+  lines = File.read(File.join(RECIPES, id, "README.md"), encoding: "UTF-8").lines
   start = lines.index { |l| l.strip == "## What to wire" }
   stop "recipes/#{id}/README.md: a feature needs a '## What to wire' section" unless start
   rest = lines[(start + 1)..]
@@ -405,7 +405,7 @@ end
 def check_ruby(dir)
   file = File.join(dir, ".ruby-version")
   stop "the assembled app has no .ruby-version, so it names no Ruby to run on" unless File.file?(file)
-  wanted = File.read(file).strip.delete_prefix("ruby-")
+  wanted = File.read(file, encoding: "UTF-8").strip.delete_prefix("ruby-")
   say "ruby -v  (in #{dir}; .ruby-version names #{wanted})"
   out, status = begin
     Open3.capture2e(CHILD_ENV, "ruby", "-v", chdir: dir)
@@ -431,7 +431,7 @@ end
 NODE_ENV = CHILD_ENV.merge("CI" => "1", "EXPO_NO_TELEMETRY" => "1").freeze
 
 def read_package(path)
-  JSON.parse(File.read(path))
+  JSON.parse(File.read(path, encoding: "UTF-8"))
 rescue JSON::ParserError, SystemCallError => e
   stop "#{path} does not read: #{e.message}"
 end
@@ -501,7 +501,7 @@ AUDIT_FAILED = "; audit-ci's own output above names the finding that is not allo
 # port on 127.0.0.1 with no socket file, so nothing reaches any other server.
 # It sorts with the C collation (initdb --no-locale).
 def postgresql?(dir)
-  File.read(File.join(dir, "config/database.yml")).match?(/^\s*adapter:\s*postgresql\b/)
+  File.read(File.join(dir, "config/database.yml"), encoding: "UTF-8").match?(/^\s*adapter:\s*postgresql\b/)
 rescue Errno::ENOENT
   false
 end
