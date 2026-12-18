@@ -21,6 +21,7 @@ The Recipe leaves out a toolbar, focus handling across several inputs, attachmen
 - `src/chat/ChatScreen.tsx` lays out the column and applies both safe-area insets.
 - `src/chat/ChatInput.tsx` supplies a multiline field and a Send button.
 - `__tests__/chat.test.jsx` checks rendering, sending and the screen's public props.
+- `package.json`, `package-lock.json`, `.gitignore` and `jest.setup.js` replace the ones beneath; see *What to wire*.
 
 ## Generic names
 
@@ -42,6 +43,13 @@ Make one change to the base's `app/_layout.tsx`. Import `KeyboardRoot` and repla
 -    </>
 +    </KeyboardRoot>
 ```
+
+Changed, whole, each a file beneath that this feature replaces:
+
+- `package.json`: the one `device-builds` lays, with `react-native-keyboard-controller` 1.18.5, `react-native-reanimated` ~4.1.1 and `react-native-worklets` 0.5.1 added to its dependencies. No other dependency moves.
+- `package-lock.json`: the lock `device-builds` lays, with those three and the packages they need added. One version already in it moves: `@babel/helper-plugin-utils` 7.29.7 to 7.29.17, which the `@babel/plugin-transform-template-literals` that worklets needs asks for.
+- `.gitignore`: the base's, the same file, carried because a Recipe that carries a `package.json` carries its `.gitignore`.
+- `jest.setup.js`: the base's, with the library's own mock added, because `jest-expo` cannot load the library in Node. It is named under `adds: fakes` in `conventions.yml`.
 
 Keep the screen at the top edge. Put anything above the messages in `header` inside the screen. The sample sets `headerShown: false` and leaves `topOffset` at zero. The only exception is a navigator header drawn outside the screen. In that case pass its height from the navigator's own hook as `topOffset`. Never type a number by hand. The screen forwards it unchanged to `keyboardVerticalOffset`.
 
