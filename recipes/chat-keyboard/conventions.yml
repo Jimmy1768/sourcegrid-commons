@@ -1,0 +1,4 @@
+# Read after the Conventions of: mobile-app, device-builds. Adds to them; changes none.
+extends: [mobile-app, device-builds]
+adds:
+  frameworks: [react-native-keyboard-controller, react-native-reanimated, react-native-worklets]

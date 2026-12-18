@@ -1,0 +1,4 @@
+id: chat-keyboard
+kind: feature
+fits: [mobile-app]
+builds_on: [device-builds]
