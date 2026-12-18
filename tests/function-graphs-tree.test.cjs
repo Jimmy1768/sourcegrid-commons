@@ -21,7 +21,7 @@ test('function graphs extend the fraction renderer table on mobile without anoth
 
 test('the mobile registry lists the graph Recipe once as built', () => {
   const registry = fs.readFileSync('recipes/REGISTRY.md', 'utf8');
-  const mobile = registry.split(/^### B10\..*$/m)[1].split(/^### /m)[0];
+  const mobile = registry.split(/^### B17\..*$/m)[1].split(/^### /m)[0];
   assert.match(mobile, /^\| function-graphs \|[^|]+\| 3 \| built \|/m);
   assert.equal(registry.match(/^\| function-graphs \|/gm)?.length, 1);
 });

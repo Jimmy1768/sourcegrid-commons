@@ -37,7 +37,7 @@ own apps confirm.
   web-app, sign-in, user-kinds, profile-settings, email-verification, transactional-email, file-uploads, api-file-uploads, admin, observability, backups, dev-environment, ci, deployment, system-tests, security-hardening, ui-kit.
 - **Tier 2 (40 rows)** — what most products with customers need:
   api-service, social-sign-in, two-factor, account-export-delete, api-sign-in, impersonation, linked-accounts, kinds-and-linked-accounts, teams, invitations, permissions, audit-log, plan-limits, payments, subscriptions, invoices, billing-portal, notify, in-app-notifications, rich-text, spreadsheet-import, export, marketing-pages, search, filters-tables, field-encryption, api-keys, webhooks-in, scheduling, rate-limiting, timezones, health-status, consent-privacy, analytics, seo, llm-call, lint-format, caching, sign-up-bot-check, account-suspension.
-- **Tier 3 (65 rows)** — by kind of project or domain, when the first of
+- **Tier 3 (71 rows)** — by kind of project or domain, when the first of
   its kind comes: the other bases and every row not named above.
 
 ## Prior art (the reference set the categories come from)
@@ -210,8 +210,6 @@ of a Recipe, never copied as a list.
 | device-builds | builds of the app for phones by the person with Expo's build service: three profiles (development, testflight, production), the store identifiers as placeholders and a guard that stops a store build while one remains | 3 | built | expo-dev-client, EAS Build; recipes/device-builds |
 | app-permissions | runtime permission prompts with fallbacks | 3 | built | Expo guides; shengfukung-wenfu/mobile |
 | store-release | facts about managing the Apple and Google developer consoles and store review, each with its source and the date read, given when a person asks and re-read from time to time; the Workshop gives these facts and does not submit, publish or distribute an app | 3 | — | Apple's and Google's own developer pages, in our words; Expo guides |
-| fraction-pictures | fraction circles and strips drawn from a block in the Tutor's reply, with answer buttons and arrows to the shapes (react-native-svg) | 3 | built | react-native-svg; Khan Academy's Perseus label-image in spirit |
-| function-graphs | line, parabola, sine and cosine graphs with one optional adjustable coefficient | 3 | built | the phone graph renderer and its fixed formulas, drawn with react-native-svg |
 | mobile-sign-in | token sign-in on the phone — the sign-in screen and the signed-in views — against api-service with api-sign-in laid on it (fits mobile-app) | 3 | built | Expo templates; DojoMate-Expo |
 
 ### B11. Automation and reports (fits automation)
@@ -262,6 +260,76 @@ of a Recipe, never copied as a list.
 | --- | --- | --- | --- | --- |
 | isometric-figures | a drawing kit the builder copies: Node scripts with no npm packages that draw isometric SVG figures, standalone HTML or React components, checked in headless Chrome | 3 | — | wheresryan22/anatomy kit/ and scripts/ |
 
+### B17. Pictures
+
+Decision 202, 2026-12-18. A diagram is shown when a relationship is easier
+to see than to read. The model names a shape and supplies its data, and the
+app draws it from a Recipe. The model never draws and never invents a
+format.
+
+The shapes are one Recipe family in the commons, listed in the registry
+whether built or not. There are eight: the divided strip or circle, the line
+with points and spans, the graph, bars, the table, steps with arrows, the
+tree, and the figure. Two are built: fraction-pictures and function-graphs.
+
+A shape is chosen by the relationship the person cannot see, whatever the
+subject:
+
+| Relationship | Shape |
+| --- | --- |
+| Part of a whole | Strip or circle |
+| Order or position along one dimension | Line |
+| One quantity depending on another | Graph |
+| Amounts compared across groups | Bars |
+| Two attributes crossed; two things compared | Table |
+| What leads to what; cause and effect | Steps with arrows |
+| Kind-of; part-of | Tree |
+| Shape and space | Figure |
+
+This table is kept with the family in the commons. Each Delegate's Blueprint
+names the shapes that Delegate may use, and when.
+
+What the two built shapes have in common (Observed in
+recipes/fraction-pictures and recipes/function-graphs): the model writes a
+fenced block whose first word names the shape (`fraction`, `graph`) and
+supplies data only; the Recipe's code draws it and holds the formulas;
+`renderers.ts` is the table from that first word to the renderer and
+`rendererFor` is the lookup; a first word not in the table, or a block that
+does not read, finds nothing and the caller shows the block as plain text,
+so it breaks nothing; each shape has a phone file and a web file and takes
+the block's text, the question and answers, and a theme of shared colours
+and sizes.
+
+Where they differ: the grammar of the block (a `fraction circle` or
+`fraction strip` header and `a/b` lines; a `graph` family header,
+`KEY = NUMBER` lines with an optional live range, and an x window); the
+child's part (answer buttons with arrows that send the button's words; a
+live control that sends nothing, and an answer button that sends the
+assignment once); and how the web files are brought in (named files copied;
+the web table).
+
+A limit: a shape's Recipe today replaces the table of renderers whole, as
+function-graphs does with fraction-pictures', so a third shape, or two
+shapes laid on one app separately, lose an entry. The first new shape's plan
+must settle this, without editing the two built Recipes (Recipes are added,
+not edited; decision 168).
+
+The graph's Recipe keeps its id, function-graphs, which is off the
+`<shape>-pictures` pattern. isometric-figures (B16) is a kit a builder
+copies and not a block a model fills; it stays where it is, and is a
+possible source for the figure row.
+
+| id | one line | tier | status | source |
+| --- | --- | --- | --- | --- |
+| fraction-pictures | fraction circles and strips drawn from a block in the Tutor's reply, with answer buttons and arrows to the shapes (react-native-svg) | 3 | built | react-native-svg; Khan Academy's Perseus label-image in spirit |
+| function-graphs | line, parabola, sine and cosine graphs with one optional adjustable coefficient | 3 | built | the phone graph renderer and its fixed formulas, drawn with react-native-svg |
+| line-pictures | the line with points and spans: order or position along one dimension | 3 | — | — |
+| bars-pictures | bars: amounts compared across groups | 3 | — | — |
+| table-pictures | the table: two attributes crossed, or two things compared; the data is a Markdown table in the reply, with no block of its own; a Recipe would hold the drawing of it; an app that already draws Markdown tables needs nothing | 3 | — | — |
+| steps-pictures | steps with arrows: what leads to what, cause and effect | 3 | — | — |
+| tree-pictures | the tree: kind-of and part-of | 3 | — | — |
+| figure-pictures | the figure: shape and space | 3 | — | — ; possible source: isometric-figures |
+
 ## Coverage check, 2026-10-17
 
 Checked against the named sources' own pages, each fetched and listed by
@@ -280,6 +348,6 @@ enforcement landscape is.
 
 ## Counts
 
-Built: 26 of 122 rows (three bases, twenty-three features). Draft: 1. None: 95. By tier: 17, 40, 65; of the twenty-six built, five are tier 1, six tier 2 and fifteen tier 3. Which
+Built: 26 of 128 rows (three bases, twenty-three features). Draft: 1. None: 101. By tier: 17, 40, 71; of the twenty-six built, five are tier 1, six tier 2 and fifteen tier 3. Which
 rows are built, and in what order, follows his word and the Workshop's users' projects;
 the registry only says what exists and what does not.
