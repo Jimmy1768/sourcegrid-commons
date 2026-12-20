@@ -37,7 +37,7 @@ own apps confirm.
   web-app, sign-in, user-kinds, profile-settings, email-verification, transactional-email, file-uploads, api-file-uploads, admin, observability, backups, dev-environment, ci, deployment, system-tests, security-hardening, ui-kit.
 - **Tier 2 (40 rows)** — what most products with customers need:
   api-service, social-sign-in, two-factor, account-export-delete, api-sign-in, impersonation, linked-accounts, kinds-and-linked-accounts, teams, invitations, permissions, audit-log, plan-limits, payments, subscriptions, invoices, billing-portal, notify, in-app-notifications, rich-text, spreadsheet-import, export, marketing-pages, search, filters-tables, field-encryption, api-keys, webhooks-in, scheduling, rate-limiting, timezones, health-status, consent-privacy, analytics, seo, llm-call, lint-format, caching, sign-up-bot-check, account-suspension.
-- **Tier 3 (72 rows)** — by kind of project or domain, when the first of
+- **Tier 3 (73 rows)** — by kind of project or domain, when the first of
   its kind comes: the other bases and every row not named above.
 
 ## Prior art (the reference set the categories come from)
@@ -320,6 +320,9 @@ The graph's Recipe keeps its id, function-graphs, which is off the
 copies and not a block a model fills; it stays where it is, and is a
 possible source for the figure row.
 
+fraction-looks gives the strip and the circle looks; it is not a ninth
+shape.
+
 | id | one line | tier | status | source |
 | --- | --- | --- | --- | --- |
 | fraction-pictures | fraction circles and strips drawn from a block in the Tutor's reply, with answer buttons and arrows to the shapes (react-native-svg) | 3 | built | react-native-svg; Khan Academy's Perseus label-image in spirit |
@@ -330,6 +333,7 @@ possible source for the figure row.
 | steps-pictures | steps with arrows: what leads to what, cause and effect | 3 | — | — |
 | tree-pictures | the tree: kind-of and part-of | 3 | — | — |
 | figure-pictures | the figure: shape and space | 3 | — | — ; possible source: isometric-figures |
+| fraction-looks | a pizza look for the circle and a chocolate bar look for the strip, chosen by the project and not the model; plain stays the default, so an app that wants no food pictures uses fraction-pictures alone (fits mobile-app; builds on fraction-pictures) | 3 | — | the Tutor's wish for looks, 2026-12-20 |
 
 ## Coverage check, 2026-10-17
 
@@ -349,6 +353,6 @@ enforcement landscape is.
 
 ## Counts
 
-Built: 26 of 129 rows (three bases, twenty-three features). Draft: 1. None: 102. By tier: 17, 40, 72; of the twenty-six built, five are tier 1, six tier 2 and fifteen tier 3. Which
+Built: 26 of 130 rows (three bases, twenty-three features). Draft: 1. None: 103. By tier: 17, 40, 73; of the twenty-six built, five are tier 1, six tier 2 and fifteen tier 3. Which
 rows are built, and in what order, follows his word and the Workshop's users' projects;
 the registry only says what exists and what does not.
