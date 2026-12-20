@@ -1,0 +1,4 @@
+id: fraction-looks
+kind: feature
+fits: [mobile-app]
+builds_on: [fraction-pictures]
